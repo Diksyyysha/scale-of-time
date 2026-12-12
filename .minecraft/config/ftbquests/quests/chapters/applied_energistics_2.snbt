@@ -26,8 +26,8 @@
 				" Блуждая по миру вы можете найти метеорит, но если удача не на вашей стороне стоит сделать метеоритный компас."
 				""
 				""
-				"{image:ftbquests:textures/item/meteorite.png width:190 height:100 align:1}"
-				"{image:ftbquests:textures/item/meteorite2.png width:190 height:100 align:1}"
+				"{image:kubejs:textures/quests/meteorite.png width:190 height:100 align:1}"
+				"{image:kubejs:textures/quests/meteorite2.png width:190 height:100 align:1}"
 			]
 			icon: "ae2:mysterious_cube"
 			id: "3E18770ED40D7F18"
@@ -666,7 +666,7 @@
 			description: [
 				" Самая простая мэ сеть."
 				""
-				"{image:ftbquests:textures/item/me.png width:190 height:100 align:1}"
+				"{image:kubejs:textures/quests/me.png width:190 height:100 align:1}"
 			]
 			icon: "rftoolsbase:manual"
 			id: "58F658F40936C903"
@@ -745,7 +745,7 @@
 			description: [
 				" Тут представлен простейший автокрафт верстака и максимально возможная мэ сеть."
 				""
-				"{image:ftbquests:textures/item/me2.png width:190 height:100 align:1}"
+				"{image:kubejs:textures/quests/me2.png width:190 height:100 align:1}"
 			]
 			icon: "rftoolsbase:manual"
 			id: "07310CC937B4EC70"

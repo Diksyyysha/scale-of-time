@@ -18,7 +18,7 @@
 			dev: false
 			height: 2.3d
 			hover: [ ]
-			image: "ftbquests:textures/item/terraplita.png"
+			image: "kubejs:textures/quests/terraplita.png"
 			rotation: 0.0d
 			width: 4.5d
 			x: 19.0d
@@ -42,7 +42,7 @@
 			dev: false
 			height: 2.3d
 			hover: [ ]
-			image: "ftbquests:textures/item/mana_infuser.png"
+			image: "kubejs:textures/quests/mana_infuser.png"
 			rotation: 0.0d
 			width: 4.5d
 			x: 27.5d
@@ -55,7 +55,7 @@
 			dev: false
 			height: 2.3d
 			hover: [ ]
-			image: "ftbquests:textures/item/alfheim_portal.png"
+			image: "kubejs:textures/quests/alfheim_portal.png"
 			rotation: 0.0d
 			width: 4.5d
 			x: 16.0d

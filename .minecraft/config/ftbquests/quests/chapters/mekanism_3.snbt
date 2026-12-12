@@ -24,8 +24,8 @@
 		description: [
 			" На первой фотографии показано как выглядит сама структура. А на второй фотографии как выглядит внутри."
 			""
-			"{image:ftbquests:textures/item/reactor.png width:190 height:100 align:1}"
-			"{image:ftbquests:textures/item/reactor2.png width:190 height:100 align:1}"
+			"{image:kubejs:textures/quests/reactor.png width:190 height:100 align:1}"
+			"{image:kubejs:textures/quests/reactor2.png width:190 height:100 align:1}"
 			""
 			"&a В дальнейшем можно увеличить в длину, ширину и в высоту."
 			""

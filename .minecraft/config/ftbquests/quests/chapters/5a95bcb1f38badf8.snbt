@@ -12,7 +12,7 @@
 			dev: false
 			height: 12.0d
 			hover: [ ]
-			image: "ftbquests:textures/item/scale_of_time.png"
+			image: "kubejs:textures/quests/scale_of_time.png"
 			rotation: 0.0d
 			width: 12.0d
 			x: -0.4d
@@ -493,7 +493,7 @@
 			dev: false
 			height: 3.2d
 			hover: ["Наш дискорд сервер"]
-			image: "ftbquests:textures/item/discord.png"
+			image: "kubejs:textures/quests/discord.png"
 			rotation: 0.0d
 			width: 4.2d
 			x: 5.5d
@@ -505,7 +505,7 @@
 			dev: false
 			height: 2.5d
 			hover: ["Наш телеграм канал"]
-			image: "ftbquests:textures/item/telegram.png"
+			image: "kubejs:textures/quests/telegram.png"
 			rotation: 0.0d
 			width: 2.5d
 			x: -6.0d
