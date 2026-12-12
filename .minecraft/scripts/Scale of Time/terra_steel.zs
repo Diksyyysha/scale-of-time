@@ -1,5 +1,5 @@
 //Терралезвие / Terrasteel Sword
-mods.extendedcrafting.TableCrafting.addShaped("terrasteel_sword", 0, <item:botania:terra_sword>, [
+<recipetype:extendedcrafting:table>.addShaped("terrasteel_sword", 0, <item:botania:terra_blade>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:botania:terrasteel_ingot>, <item:botania:terrasteel_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:botania:terrasteel_ingot>, <item:botania:manasteel_ingot>, <item:botania:terrasteel_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:botania:terrasteel_ingot>, <item:botania:manasteel_ingot>, <item:botania:terrasteel_ingot>, <item:minecraft:air>], 
@@ -10,7 +10,7 @@ mods.extendedcrafting.TableCrafting.addShaped("terrasteel_sword", 0, <item:botan
 ]);
 
 //Землекрушитель / Terrasteel Pickaxe
-mods.extendedcrafting.TableCrafting.addShaped("terrasteel_pickaxe", 0, <item:botania:terra_pick>, [
+<recipetype:extendedcrafting:table>.addShaped("terrasteel_pickaxe", 0, <item:botania:terra_shatterer>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:botania:terrasteel_ingot>, <item:botania:terrasteel_ingot>, <item:botania:terrasteel_ingot>, <item:botania:mana_tablet>, <item:minecraft:netherite_pickaxe>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:botania:livingwood_twig>, <item:botania:mana_tablet>, <item:minecraft:air>], 
@@ -21,5 +21,5 @@ mods.extendedcrafting.TableCrafting.addShaped("terrasteel_pickaxe", 0, <item:bot
 ]);
 
 //Удаление старых рецептов / Deleting old recipes
-craftingTable.remove(<item:botania:terra_sword>);
-craftingTable.remove(<item:botania:terra_pick>);
+craftingTable.remove(<item:botania:terra_blade>);
+craftingTable.remove(<item:botania:terra_shatterer>);
