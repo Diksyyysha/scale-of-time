@@ -1,13 +1,13 @@
-filename = 'ars_nouveau-1.19.2-3.23.0.jar'
+filename = 'ars_nouveau-1.21.1-5.14.0.jar'
 name = 'Ars Nouveau'
 side = 'both'
 
 [download]
-hash = 'dfb3539c47355499835e0ef7357d53373f3c8292'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'b0b378a1178cd339f0278cce2352a950300738510efb3070b9c91cd3df420948fd35f7c6a0dfec5937cb1f39680bf744b1936928054e130cb99ec670c73bf62a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar'
 
-[update.curseforge]
-file-id = 5171729
-project-id = 401955
+[update.modrinth]
+mod-id = 'TKB6INcv'
+version = 'QdnXYimH'

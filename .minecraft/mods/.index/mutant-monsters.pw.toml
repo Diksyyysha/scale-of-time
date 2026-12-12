@@ -1,16 +1,13 @@
-filename = 'MutantMonsters-v4.0.6-1.19.2-Forge.jar'
-name = 'Mutant Monsters [Forge & Fabric]'
+filename = 'MutantMonsters-v21.1.1-1.21.1-NeoForge.jar'
+name = 'Mutant Monsters'
 side = 'both'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'release'
 
 [download]
-hash = '007fa9422c96aad74b8b0edc5a4ee36fcc5fc324'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '4d969c457a01e49a242ebc03112031bd338be08fc4ab36540b222b0a64e72a778a6534ad2be7c5cf72a5a74e1ce58e66e2999957f68c189c868dbc48bef44708'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/derP0ten/versions/dauEcrnZ/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar'
 
-[update.curseforge]
-file-id = 4569847
-project-id = 852665
+[update.modrinth]
+mod-id = 'derP0ten'
+version = 'dauEcrnZ'

@@ -1,13 +1,13 @@
-filename = 'mekanismtweaks-1.1.jar'
-name = 'Mekanism Tweaks'
+filename = 'mekanismtweaks-1.21.1-1.2.jar'
+name = 'MekanismTweaks'
 side = 'both'
 
 [download]
-hash = '233543883d81ba7d0767b7784a6861cda1f4ecd3'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '3222a1a10a12f945c52767a1ed5108a5f057aff0bb198591ddfb8870902bd0ded3cf93152564a3c92c9630b1ea620812bc4bb12c7bb2bde58dc78134296d27db'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZQaUJHDe/versions/lplDFCY1/mekanismtweaks-1.21.1-1.2.jar'
 
-[update.curseforge]
-file-id = 4427733
-project-id = 686055
+[update.modrinth]
+mod-id = 'ZQaUJHDe'
+version = 'lplDFCY1'

@@ -1,13 +1,13 @@
-filename = 'badpackets-forge-0.2.3.jar'
+filename = 'badpackets-neo-0.8.2.jar'
 name = 'bad packets'
 side = 'both'
 
 [download]
-hash = '22d57703594013418aeed69563d9b1018efe5cd5'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '9f09fbb8fe9d98b3813bee81695f7eb36521deb94bd7804e6e96b130038425c7b2e1ae2072eeb8e8d70bf424a28468b63180dbf4136c0117d7cc607afc9ec421'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ftdbN0KK/versions/RNyYl9M3/badpackets-neo-0.8.2.jar'
 
-[update.curseforge]
-file-id = 4784364
-project-id = 615134
+[update.modrinth]
+mod-id = 'ftdbN0KK'
+version = 'RNyYl9M3'

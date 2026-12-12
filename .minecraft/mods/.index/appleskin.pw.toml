@@ -1,13 +1,13 @@
-filename = 'appleskin-forge-mc1.19-2.4.2.jar'
+filename = 'appleskin-neoforge-mc1.21-3.0.9.jar'
 name = 'AppleSkin'
 side = 'both'
 
 [download]
-hash = '20f4e36e5c78bdef303683ccb96d77b2036da3ce'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar'
 
-[update.curseforge]
-file-id = 3872808
-project-id = 248787
+[update.modrinth]
+mod-id = 'EsAfCjCV'
+version = 'uAKA6Laj'

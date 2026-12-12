@@ -1,13 +1,13 @@
-filename = 'rhino-forge-1902.2.3-build.284.jar'
+filename = 'rhino-2101.2.7-build.85.jar'
 name = 'Rhino'
 side = 'both'
 
 [download]
-hash = '964b684c5f94918be9fa2d4c77934dba8773c8cf'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar'
 
-[update.curseforge]
-file-id = 4953345
-project-id = 416294
+[update.modrinth]
+mod-id = 'sk9knFPE'
+version = 'cQ4POTah'

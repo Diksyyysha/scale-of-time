@@ -1,16 +1,13 @@
-filename = 'JustEnoughResources-1.19.2-1.2.3.243.jar'
+filename = 'JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar'
 name = 'Just Enough Resources (JER)'
-side = 'both'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'release'
+side = 'client'
 
 [download]
-hash = '8521ebceae0d10c7deceab3eb4811333f2465d32'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '2625d3ba42c0ab7ee52443c35cfc4cf256dc089e4fa8bfde5cdbb3f72621abf081d3718d9fda68d375921f618b719fddaa25a01ebf3229e19543d491094f8e5e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/uEfK2CXF/versions/A2G7NFcD/JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar'
 
-[update.curseforge]
-file-id = 4862430
-project-id = 240630
+[update.modrinth]
+mod-id = 'uEfK2CXF'
+version = 'A2G7NFcD'

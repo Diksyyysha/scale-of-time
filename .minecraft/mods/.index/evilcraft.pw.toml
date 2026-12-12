@@ -1,13 +1,13 @@
-filename = 'EvilCraft-1.19.2-1.2.41.jar'
+filename = 'evilcraft-1.21.1-neoforge-1.2.103.jar'
 name = 'EvilCraft'
 side = 'both'
 
 [download]
-hash = '0d1765fbc4b0a3d9f5e655c20878ae71f8fd32bd'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '10d3b323b695bcce153ef4dacad7c78c7589b03ddb5ef38c17463ec086b6066c033a84f243ecd4064dcc64ef8a8f9511d33a37b32050cc32dbd553353e032049'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3ANq2btA/versions/Xq3b1K2q/evilcraft-1.21.1-neoforge-1.2.103.jar'
 
-[update.curseforge]
-file-id = 5987303
-project-id = 74610
+[update.modrinth]
+mod-id = '3ANq2btA'
+version = 'Xq3b1K2q'

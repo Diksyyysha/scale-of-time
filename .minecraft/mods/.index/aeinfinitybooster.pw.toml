@@ -1,13 +1,13 @@
-filename = 'AEInfinityBooster-1.19.2-1.2.0+11.jar'
+filename = 'aeinfinitybooster-neoforge-2.1.2+mc1.21.1.jar'
 name = 'AEInfinityBooster'
 side = 'both'
 
 [download]
-hash = 'a8e80c74a53ef7526897c62c681cc354b41a7ed3'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'dcf516259f66ef322a8bd55aa448fe5e02d0cde466b72440a38bd15dc00f25de628f4550f0d445fe4d376ab24cbbbaf25b1a301e5c5bc21918eaf05885cf0d79'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VQhDBNs8/versions/o6wxxkpj/aeinfinitybooster-neoforge-2.1.2%2Bmc1.21.1.jar'
 
-[update.curseforge]
-file-id = 3940200
-project-id = 559313
+[update.modrinth]
+mod-id = 'VQhDBNs8'
+version = 'o6wxxkpj'

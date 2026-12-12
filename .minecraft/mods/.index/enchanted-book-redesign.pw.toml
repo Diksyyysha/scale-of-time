@@ -1,13 +1,13 @@
-filename = 'enchantedbookredesign-1.19.2-1.jar'
+filename = 'enchantedbookredesign-neoforge-1.21.1-0.jar'
 name = 'Enchanted Book Redesign'
-side = 'both'
+side = 'client'
 
 [download]
-hash = '8a8e3b5e22276d7d953ab280d2705c137f22e45a'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '0039f318ebb3745937d4d4d1d173837e055ca203df47404edb9640b2ca1a9e570594a890e1e1f77a5cd0ad95001f335d389ee0bc6f83a109608f0c94aca0bd11'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/M0M1YYz5/versions/JZB0vO23/enchantedbookredesign-neoforge-1.21.1-0.jar'
 
-[update.curseforge]
-file-id = 4693212
-project-id = 348076
+[update.modrinth]
+mod-id = 'M0M1YYz5'
+version = 'JZB0vO23'

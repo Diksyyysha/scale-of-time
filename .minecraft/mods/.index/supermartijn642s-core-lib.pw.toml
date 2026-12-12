@@ -1,13 +1,13 @@
-filename = 'supermartijn642corelib-1.1.18-forge-mc1.19.2.jar'
+filename = 'supermartijn642corelib-1.1.27-neoforge-mc1.21.jar'
 name = "SuperMartijn642's Core Lib"
 side = 'both'
 
 [download]
-hash = '05c586b43d0ff7cdd2cfff08e7324fc9dd6c1853'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '463b62a0f111392f5b564ef7797e0658bb7f4f06f6ede53e0114f2708d6b187170554792f0abfcf9d43e71929511c2d5bd9072b6ac21987e57718a7d05b42a77'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rOUBggPv/versions/wKQxWsDV/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar'
 
-[update.curseforge]
-file-id = 6034711
-project-id = 454372
+[update.modrinth]
+mod-id = 'rOUBggPv'
+version = 'wKQxWsDV'

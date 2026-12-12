@@ -1,0 +1,13 @@
+filename = 'wthit-1.21.1-neo-12.11.0.jar'
+name = 'WTHIT'
+side = 'both'
+
+[download]
+hash = '4c39f2049c44ce6c82b094f49d72f0da6d718f376174bf30b5adebce7fb1dba955f7c692cdb07e6057822d347dfa8c548315a65acc280b3a845392b9ab02076b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6AQIaxuO/versions/1MZXi2LH/wthit-1.21.1-neo-12.11.0.jar'
+
+[update.modrinth]
+mod-id = '6AQIaxuO'
+version = '1MZXi2LH'

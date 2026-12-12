@@ -1,13 +1,13 @@
-filename = 'FluxNetworks-1.19.2-7.1.4.13.jar'
+filename = 'FluxNetworks-1.21.1-8.0.0.jar'
 name = 'Flux Networks'
 side = 'both'
 
 [download]
-hash = '02a0c16c25806840ad1040feb7af6e230839a3a2'
+hash = '183342f454428084748f2784c8efd748664a9f9c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 4620438
+file-id = 6089446
 project-id = 248020

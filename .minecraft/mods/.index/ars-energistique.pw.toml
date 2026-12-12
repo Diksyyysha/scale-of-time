@@ -1,13 +1,13 @@
-filename = 'arseng-1.0.2.jar'
+filename = 'arseng-2.1.1-beta.jar'
 name = 'Ars Énergistique'
 side = 'both'
 
 [download]
-hash = 'c96f89ab5f290e426a6c05900ec5c28deffdd9be'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '4d6229c3c4f627e9804b2afdbeb58fedf172c70e8704b0fa91cfc4d5073bb13ede99b71cd35ee397a92b891a4f884b63bead4a7fbcbe8513fbc8f29c786f42c2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/IJI3QuK8/versions/Bdb8HLZ0/arseng-2.1.1-beta.jar'
 
-[update.curseforge]
-file-id = 5971141
-project-id = 905641
+[update.modrinth]
+mod-id = 'IJI3QuK8'
+version = 'Bdb8HLZ0'

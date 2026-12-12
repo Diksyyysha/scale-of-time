@@ -1,13 +1,13 @@
-filename = 'simplyswords-forge-1.47.0-1.19.2.jar'
-name = 'Simply Swords [Fabric & Forge]'
+filename = 'simplyswords-neoforge-1.70.2-1.21.1.jar'
+name = 'Simply Swords'
 side = 'both'
 
 [download]
-hash = '50749f3e3c730d1c0784c992979fc1086fcb3fc4'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '9a231c0068318e7f62e3d5dfd81660b3f8efdcae9bcf83cfc3637c897fed29aac1941ef8007e8b29f0badfdce0c8047cfb73cd1ea486f25c69197384adfc8dcd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar'
 
-[update.curseforge]
-file-id = 4553225
-project-id = 659887
+[update.modrinth]
+mod-id = 'bK3Ubu9p'
+version = 'nS0Yahr5'

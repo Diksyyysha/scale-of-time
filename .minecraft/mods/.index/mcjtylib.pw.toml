@@ -1,13 +1,13 @@
-filename = 'mcjtylib-1.19-7.2.8.jar'
+filename = 'mcjtylib-1.21-9.0.23.jar'
 name = 'McJtyLib'
 side = 'both'
 
 [download]
-hash = 'ea768c437ba347a088a44e7518e5fe7de25ac7a1'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'd13a181c91406ea966efd2c2a1a67053f71da50de96452baebb39fadb05eb70784980d90945f3863e19445eb1699e5c34c07e217f7399f07d7e274bfbe99f69f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1Zu0uTEE/versions/6g7v21eb/mcjtylib-1.21-9.0.23.jar'
 
-[update.curseforge]
-file-id = 5613229
-project-id = 233105
+[update.modrinth]
+mod-id = '1Zu0uTEE'
+version = '6g7v21eb'

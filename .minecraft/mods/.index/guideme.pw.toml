@@ -1,0 +1,13 @@
+filename = 'guideme-21.1.22.jar'
+name = 'GuideME'
+side = 'both'
+
+[download]
+hash = '2a7b29143c1bef18375f221c337c6e744d04b79bc3cc10cadac46b7d6bb217ad78c51a3c33cd802b221cc7b38ff04a3f7064bd63d292e53bf9f3e09047eeda24'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar'
+
+[update.modrinth]
+mod-id = 'Ck4E7v7R'
+version = 'QeYKsstN'

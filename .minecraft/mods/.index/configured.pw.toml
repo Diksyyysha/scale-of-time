@@ -1,13 +1,13 @@
-filename = 'configured-2.1.1-1.19.2.jar'
+filename = 'configured-neoforge-1.21.1-2.6.3.jar'
 name = 'Configured'
 side = 'both'
 
 [download]
-hash = '27e301553d9850386395bd199805999c3bd9184a'
+hash = 'e977d86eec39d49295df4e2c4265d6710ae065e8'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 4462837
+file-id = 7276577
 project-id = 457570

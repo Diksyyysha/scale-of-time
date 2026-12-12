@@ -1,13 +1,13 @@
-filename = 'titanium-1.19.2-3.7.4-31.jar'
+filename = 'titanium-1.21-4.0.57.jar'
 name = 'Titanium'
 side = 'both'
 
 [download]
-hash = '9af1d990c16e6eab96962ad950be62e8c947651f'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '45f70415737aa9da9c7d5c5975c020c041a549f3112fb7c454772ceaf9de738981ca242438734164fde92ed45104b77f71c2a93cb9c838932d1f2f3e486943c2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1Ro7m06l/versions/fsFYHbBa/titanium-1.21-4.0.57.jar'
 
-[update.curseforge]
-file-id = 5356458
-project-id = 287342
+[update.modrinth]
+mod-id = '1Ro7m06l'
+version = 'fsFYHbBa'
