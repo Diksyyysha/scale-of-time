@@ -1,0 +1,13 @@
+{
+  "name": "Ось Равновесия",
+  "icon": "kubejs:axis_of_balance",
+  "category": "patchouli:chronicle",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:axis_of_balance",
+      "text": "Ось держат древние чудовища. Нужны трофеи Игниса, Вестника, Стража Края, Левиафана, Маледиктуса, Древнего Остатка, Чудовища Незерита, Сциллы и боссов Mowzie. Собирается на Абсолютном столе 9x9."
+    }
+  ]
+}

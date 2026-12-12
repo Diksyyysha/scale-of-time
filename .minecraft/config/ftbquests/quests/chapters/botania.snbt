@@ -7,17 +7,13 @@
 		components: {
 			"botania:elven_unlock": { }
 		}
-		count: 1
 		id: "botania:lexica_botania"
 	}
 	id: "6C95664ADC69698A"
 	images: [
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 2.3d
-			hover: [ ]
+			id: "59DD634A741934BC"
 			image: "kubejs:textures/quests/terraplita.png"
 			rotation: 0.0d
 			width: 4.5d
@@ -25,11 +21,8 @@
 			y: 1.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "0EFDB9D80BB22943"
 			image: "botania:block/white_mystical_flower"
 			rotation: 0.0d
 			width: 1.0d
@@ -37,11 +30,8 @@
 			y: -0.8142857142857167d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 2.3d
-			hover: [ ]
+			id: "5F896D322B8E0565"
 			image: "kubejs:textures/quests/mana_infuser.png"
 			rotation: 0.0d
 			width: 4.5d
@@ -49,12 +39,9 @@
 			y: 1.5d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "6A9B7190D685F953"
-			dev: false
 			height: 2.3d
-			hover: [ ]
+			id: "28F03301F6312F12"
 			image: "kubejs:textures/quests/alfheim_portal.png"
 			rotation: 0.0d
 			width: 4.5d
@@ -62,11 +49,8 @@
 			y: 8.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "5C2BBB296B5C541C"
 			image: "botania:item/spark_augment_rune_dispersive"
 			rotation: 0.0d
 			width: 1.0d
@@ -74,11 +58,8 @@
 			y: -5.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "251D54C7E1CB130E"
 			image: "botania:item/spark_augment_rune_dominant"
 			rotation: 0.0d
 			width: 1.0d
@@ -86,11 +67,8 @@
 			y: -4.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2EF17A4B4D9631E6"
 			image: "botania:item/spark_augment_rune_isolated"
 			rotation: 0.0d
 			width: 1.0d
@@ -98,11 +76,8 @@
 			y: -3.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "42AD930433BAFFF6"
 			image: "botania:item/spark_augment_rune_recessive"
 			rotation: 0.0d
 			width: 1.0d
@@ -114,12 +89,12 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [" Блуждаю по миру вы можете наткнуться на магические цветы. &aОщущение будто я коснулся чего-то мистического?.."]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "botania:lexica_botania"
+			}
 			id: "3B59A583494E7FD9"
 			tasks: [{
 				id: "0D92BA6CC88506E3"
-				title: "Мистические растения!"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -127,11 +102,10 @@
 		}
 		{
 			dependencies: ["3B59A583494E7FD9"]
-			description: [" Хмм... Что можно с этим сделать? Возможно налить воды и смешать с лепестками разных цветочков??"]
 			id: "66CD3ED3E3E73CB7"
 			tasks: [{
 				id: "121F9F1B57FC107B"
-				item: "botania:petal_apothecary"
+				item: { count: 1, id: "botania:petal_apothecary" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -139,11 +113,10 @@
 		}
 		{
 			dependencies: ["66CD3ED3E3E73CB7"]
-			description: [" Выглядит очень странно и интересно... Попробую посадить его и обложить вокруг камнем/древесиной."]
 			id: "0563F0FE59623813"
 			tasks: [{
 				id: "315674D97AD62871"
-				item: "botania:pure_daisy"
+				item: { count: 1, id: "botania:pure_daisy" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -151,21 +124,19 @@
 		}
 		{
 			dependencies: ["0563F0FE59623813"]
-			description: ["Удивительно, но это сработало!!!"]
 			id: "151E8E326F1A0AD2"
 			tasks: [
 				{
 					id: "6486E53EB8CE7A08"
-					item: "botania:livingwood_log"
+					item: { count: 1, id: "botania:livingwood_log" }
 					type: "item"
 				}
 				{
 					id: "5C338E9D1484FAAF"
-					item: "botania:livingrock"
+					item: { count: 1, id: "botania:livingrock" }
 					type: "item"
 				}
 			]
-			title: "Жизнь!"
 			x: 6.0d
 			y: 0.0d
 		}
@@ -174,7 +145,7 @@
 			id: "74832169D8A0C025"
 			tasks: [{
 				id: "7505C282EB750913"
-				item: "botania:mana_pool"
+				item: { count: 1, id: "botania:mana_pool" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -185,7 +156,7 @@
 			id: "2B953A76843F445C"
 			tasks: [{
 				id: "2568C142C2AC577A"
-				item: "botania:mana_spreader"
+				item: { count: 1, id: "botania:mana_spreader" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -199,7 +170,7 @@
 			id: "3139D7850BF73AB9"
 			tasks: [{
 				id: "5F59015733461CCB"
-				item: "botania:manasteel_ingot"
+				item: { count: 1, id: "botania:manasteel_ingot" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -213,7 +184,7 @@
 			id: "219DE1D806843B96"
 			tasks: [{
 				id: "32DC9A31677370B5"
-				item: "botania:mana_powder"
+				item: { count: 1, id: "botania:mana_powder" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -227,7 +198,7 @@
 			id: "1FE8E3031230DFED"
 			tasks: [{
 				id: "42FFC29578ED157C"
-				item: "botania:mana_pearl"
+				item: { count: 1, id: "botania:mana_pearl" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -241,7 +212,7 @@
 			id: "5587C6E508CE916C"
 			tasks: [{
 				id: "31CB2FA6EDF1F90C"
-				item: "botania:mana_diamond"
+				item: { count: 1, id: "botania:mana_diamond" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -249,11 +220,10 @@
 		}
 		{
 			dependencies: ["00B8C79C4553F433"]
-			description: [" Цветок, который генерирует ману если будет рядом вода."]
 			id: "72B6D877A1591133"
 			tasks: [{
 				id: "3F1669801278B3A0"
-				item: "botania:hydroangeas"
+				item: { count: 1, id: "botania:hydroangeas" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -261,12 +231,12 @@
 		}
 		{
 			dependencies: ["66CD3ED3E3E73CB7"]
-			description: [" В это время была &bмана&f?.. Звучит сложно, но на деле оказалось все проще."]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "botania:lexica_botania"
+			}
 			id: "00B8C79C4553F433"
 			tasks: [{
 				id: "74BD072BCE434F1B"
-				title: "Цветы вырабатывающие ману!"
 				type: "checkmark"
 			}]
 			x: 2.5d
@@ -274,11 +244,10 @@
 		}
 		{
 			dependencies: ["0ECD571E3FF5629B"]
-			description: [" С помощью него можно управлять разными механизмами из этого мода."]
 			id: "4EE4A3E51D257631"
 			tasks: [{
 				id: "5B3D3536711A3437"
-				item: "botania:wand_of_the_forest"
+				item: { count: 1, id: "botania:wand_of_the_forest" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -289,7 +258,7 @@
 			id: "0ECD571E3FF5629B"
 			tasks: [{
 				id: "4433BD4A8EBA02AC"
-				item: "botania:livingwood_twig"
+				item: { count: 1, id: "botania:livingwood_twig" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -297,11 +266,10 @@
 		}
 		{
 			dependencies: ["00B8C79C4553F433"]
-			description: [" Цветок, который генерирует ману используя горящие предметы. (по типу уголь, доски, палки, бревна и т.п.)"]
 			id: "6DF255311B1EA37F"
 			tasks: [{
 				id: "4921D0D14D4AB808"
-				item: "botania:endoflame"
+				item: { count: 1, id: "botania:endoflame" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -315,11 +283,10 @@
 				"74832169D8A0C025"
 			]
 			dependency_requirement: "one_completed"
-			description: [" С помощью него можно сделать руны."]
 			id: "5263BD9D86087E68"
 			tasks: [{
 				id: "281D739F50292956"
-				item: "botania:runic_altar"
+				item: { count: 1, id: "botania:runic_altar" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -330,7 +297,7 @@
 			id: "6EDAE04B380C0512"
 			tasks: [{
 				id: "3995584436D5C90D"
-				item: "botania:rune_of_water"
+				item: { count: 1, id: "botania:rune_of_water" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -341,7 +308,7 @@
 			id: "585468B690E2C7EF"
 			tasks: [{
 				id: "1A673A2871E5BA3A"
-				item: "botania:rune_of_fire"
+				item: { count: 1, id: "botania:rune_of_fire" }
 				type: "item"
 			}]
 			x: 18.0d
@@ -352,7 +319,7 @@
 			id: "14BCD5A23E427E8A"
 			tasks: [{
 				id: "1F3F370F1CAB993F"
-				item: "botania:rune_of_earth"
+				item: { count: 1, id: "botania:rune_of_earth" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -363,7 +330,7 @@
 			id: "1972798BAA8205E4"
 			tasks: [{
 				id: "421DD2A6F2D682D3"
-				item: "botania:rune_of_air"
+				item: { count: 1, id: "botania:rune_of_air" }
 				type: "item"
 			}]
 			x: 20.0d
@@ -374,7 +341,7 @@
 			id: "29843E4006D1FB03"
 			tasks: [{
 				id: "4CC916921481C89F"
-				item: "botania:rune_of_mana"
+				item: { count: 1, id: "botania:rune_of_mana" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -388,24 +355,26 @@
 				"29843E4006D1FB03"
 				"585468B690E2C7EF"
 			]
-			icon: "botania:terrestrial_agglomeration_plate"
+			icon: {
+				id: "botania:terrestrial_agglomeration_plate"
+			}
 			id: "30D3C1DA13F8343F"
 			tasks: [
 				{
 					id: "15540CC789807F6E"
-					item: "botania:terrestrial_agglomeration_plate"
+					item: { count: 1, id: "botania:terrestrial_agglomeration_plate" }
 					type: "item"
 				}
 				{
 					count: 5L
 					id: "545D3271A8AE7AC5"
-					item: "botania:livingrock"
+					item: { count: 1, id: "botania:livingrock" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "709248F13CD4709A"
-					item: "minecraft:lapis_block"
+					item: { count: 1, id: "minecraft:lapis_block" }
 					type: "item"
 				}
 			]
@@ -418,11 +387,10 @@
 				"1A673A2871E5BA3A"
 				"39D379123631E4B8"
 			]
-			description: [" Цветок, который вырабатывает ману за счет того, что кушает разную еду."]
 			id: "0F49ED3CE506B789"
 			tasks: [{
 				id: "18BB440B39C596DC"
-				item: "botania:gourmaryllis"
+				item: { count: 1, id: "botania:gourmaryllis" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -436,7 +404,7 @@
 			id: "2F54B3CB04A68D70"
 			tasks: [{
 				id: "6DE14D354D6F34A5"
-				item: "botania:rune_of_spring"
+				item: { count: 1, id: "botania:rune_of_spring" }
 				type: "item"
 			}]
 			x: 26.5d
@@ -450,7 +418,7 @@
 			id: "0483F619541455E9"
 			tasks: [{
 				id: "39D379123631E4B8"
-				item: "botania:rune_of_summer"
+				item: { count: 1, id: "botania:rune_of_summer" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -464,7 +432,7 @@
 			id: "4195BB168BDF8989"
 			tasks: [{
 				id: "6728B21CF19D2B88"
-				item: "botania:rune_of_autumn"
+				item: { count: 1, id: "botania:rune_of_autumn" }
 				type: "item"
 			}]
 			x: 28.5d
@@ -478,7 +446,7 @@
 			id: "68B346C497251723"
 			tasks: [{
 				id: "56C7D9B1315EEEC8"
-				item: "botania:rune_of_winter"
+				item: { count: 1, id: "botania:rune_of_winter" }
 				type: "item"
 			}]
 			x: 27.5d
@@ -492,7 +460,7 @@
 			id: "613D4488B63B40BA"
 			tasks: [{
 				id: "425067D6AB65B2FA"
-				item: "botania:rune_of_lust"
+				item: { count: 1, id: "botania:rune_of_lust" }
 				type: "item"
 			}]
 			x: 33.0d
@@ -506,7 +474,7 @@
 			id: "34DD19C5F03AD389"
 			tasks: [{
 				id: "65CA658340509DFB"
-				item: "botania:rune_of_gluttony"
+				item: { count: 1, id: "botania:rune_of_gluttony" }
 				type: "item"
 			}]
 			x: 31.0d
@@ -520,7 +488,7 @@
 			id: "6311B106E551F9BB"
 			tasks: [{
 				id: "7E9286E6B876C7E9"
-				item: "botania:rune_of_greed"
+				item: { count: 1, id: "botania:rune_of_greed" }
 				type: "item"
 			}]
 			x: 32.0d
@@ -534,7 +502,7 @@
 			id: "66254B68F9D06C88"
 			tasks: [{
 				id: "195250495D3650CE"
-				item: "botania:rune_of_sloth"
+				item: { count: 1, id: "botania:rune_of_sloth" }
 				type: "item"
 			}]
 			x: 32.0d
@@ -548,7 +516,7 @@
 			id: "67D19071DDE7D3BC"
 			tasks: [{
 				id: "1CB61919EDAE7EB3"
-				item: "botania:rune_of_wrath"
+				item: { count: 1, id: "botania:rune_of_wrath" }
 				type: "item"
 			}]
 			x: 31.0d
@@ -562,7 +530,7 @@
 			id: "024BEB9EC433CC8E"
 			tasks: [{
 				id: "0531D38076321F8E"
-				item: "botania:rune_of_envy"
+				item: { count: 1, id: "botania:rune_of_envy" }
 				type: "item"
 			}]
 			x: 33.0d
@@ -576,7 +544,7 @@
 			id: "02AE428CA49A49FD"
 			tasks: [{
 				id: "536C97235071C0FC"
-				item: "botania:rune_of_pride"
+				item: { count: 1, id: "botania:rune_of_pride" }
 				type: "item"
 			}]
 			x: 31.0d
@@ -587,7 +555,7 @@
 			id: "6A9B7190D685F953"
 			tasks: [{
 				id: "0D342AAAB62AC0CA"
-				item: "botania:terrasteel_ingot"
+				item: { count: 1, id: "botania:terrasteel_ingot" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -609,23 +577,23 @@
 				{
 					count: 4L
 					id: "3B9AAACB94C83362"
-					item: "minecraft:gold_block"
+					item: { count: 1, id: "minecraft:gold_block" }
 					type: "item"
 				}
 				{
 					count: 5L
 					id: "62BDA24EA772C89A"
-					item: "botania:shimmerrock"
+					item: { count: 1, id: "botania:shimmerrock" }
 					type: "item"
 				}
 				{
 					id: "7B084063F6E81F88"
-					item: "botania:mana_spark"
+					item: { count: 1, id: "botania:mana_spark" }
 					type: "item"
 				}
 				{
 					id: "184B6988BC6D422D"
-					item: "botania:spark_augment_dominant"
+					item: { count: 1, id: "botania:spark_augment_dominant" }
 					type: "item"
 				}
 			]
@@ -634,11 +602,10 @@
 		}
 		{
 			dependencies: ["0D92BA6CC88506E3"]
-			description: [" Удобный способ переносить ману из бассейнов в механизмы."]
 			id: "15CF089C660EE431"
 			tasks: [{
 				id: "695C0475F87BED3A"
-				item: "botania:mana_spark"
+				item: { count: 1, id: "botania:mana_spark" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -646,40 +613,41 @@
 		}
 		{
 			dependencies: ["16CF62ACB876C7E3"]
-			icon: "botania:elven_gateway_core"
+			icon: {
+				id: "botania:elven_gateway_core"
+			}
 			id: "60E53E8E03525581"
 			tasks: [
 				{
 					id: "2F70A774A56FAC22"
-					item: "botania:elven_gateway_core"
+					item: { count: 1, id: "botania:elven_gateway_core" }
 					type: "item"
 				}
 				{
 					count: 3L
 					id: "59817FFD50406B3A"
-					item: "botania:glimmering_livingwood"
+					item: { count: 1, id: "botania:glimmering_livingwood" }
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "5486EDDF62393056"
-					item: "botania:livingwood"
+					item: { count: 1, id: "botania:livingwood" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "2EC9040BEACF885E"
-					item: "botania:natura_pylon"
+					item: { count: 1, id: "botania:natura_pylon" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "7F898F12EDA80D62"
-					item: "botania:mana_pool"
+					item: { count: 1, id: "botania:mana_pool" }
 					type: "item"
 				}
 			]
-			title: "Портал в Эльфхейм"
 			x: 19.0d
 			y: 8.0d
 		}
@@ -688,7 +656,7 @@
 			id: "1F516F2D191FA5BB"
 			tasks: [{
 				id: "56CE83650BA2AFB1"
-				item: "botania:elementium_ingot"
+				item: { count: 1, id: "botania:elementium_ingot" }
 				type: "item"
 			}]
 			x: 22.5d
@@ -699,7 +667,7 @@
 			id: "3120A82B72E1CB68"
 			tasks: [{
 				id: "134E73ADB51CB8E2"
-				item: "botania:dragonstone"
+				item: { count: 1, id: "botania:dragonstone" }
 				type: "item"
 			}]
 			x: 22.5d
@@ -710,7 +678,7 @@
 			id: "0FEEC08D1314C232"
 			tasks: [{
 				id: "7704F363946F047A"
-				item: "botania:pixie_dust"
+				item: { count: 1, id: "botania:pixie_dust" }
 				type: "item"
 			}]
 			x: 22.5d
@@ -724,7 +692,7 @@
 			id: "44AF60AEE14331E1"
 			tasks: [{
 				id: "1B07950DE7088CB8"
-				item: "botania:mana_pylon"
+				item: { count: 1, id: "botania:mana_pylon" }
 				type: "item"
 			}]
 			x: 18.0d
@@ -738,21 +706,18 @@
 			id: "16CF62ACB876C7E3"
 			tasks: [{
 				id: "03EB6CCF850A1828"
-				item: "botania:natura_pylon"
+				item: { count: 1, id: "botania:natura_pylon" }
 				type: "item"
 			}]
 			x: 19.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"2AE94FBBABC967DF"
-				"16CF62ACB876C7E3"
-			]
+			dependencies: ["16CF62ACB876C7E3"]
 			id: "1C0D7A45A8A1F07F"
 			tasks: [{
 				id: "7E1CA04A2F7D0EE6"
-				item: "botania:gaia_pylon"
+				item: { count: 1, id: "botania:gaia_pylon" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -763,7 +728,7 @@
 			id: "0626601491D4C027"
 			tasks: [{
 				id: "582104FC09BB005B"
-				item: "botania:gaia_spirit"
+				item: { count: 1, id: "botania:gaia_spirit" }
 				type: "item"
 			}]
 			x: 24.5d
@@ -776,11 +741,10 @@
 				"74832169D8A0C025"
 				"1FE8E3031230DFED"
 			]
-			description: [" Хранилище &bманы&r."]
 			id: "67953E8ACD48198E"
 			tasks: [{
 				id: "5E3355856CCD6E00"
-				item: "botania:mana_tablet"
+				item: { count: 1, id: "botania:mana_tablet" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -794,7 +758,7 @@
 			id: "3F61A38F8A47628E"
 			tasks: [{
 				id: "7EDB9222EAD1E57B"
-				item: "botania:band_of_mana"
+				item: { count: 1, id: "botania:band_of_mana" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -808,7 +772,7 @@
 			id: "2D32CDB40F2BC1B5"
 			tasks: [{
 				id: "204527A8B4EFB796"
-				item: "botania:greater_band_of_mana"
+				item: { count: 1, id: "botania:greater_band_of_mana" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -819,13 +783,13 @@
 				"1C0D7A45A8A1F07F"
 				"6A9B7190D685F953"
 			]
-			description: [" Чтобы призвать &4Стража Гайи&r, необходимо построить конструкцию, которую можно визуализировать с помощью &2лексикона Botania&r."]
 			id: "35FAF591C5DDCB8C"
 			tasks: [{
 				entity: "botania:gaia_guardian"
-				icon: "botania:gaia_head"
+				icon: {
+					id: "botania:gaia_head"
+				}
 				id: "1AFD44C4291DAB59"
-				title: "Убить стража Гайи"
 				type: "kill"
 				value: 1L
 			}]
@@ -838,7 +802,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "7DC26559BE25318B"
-				item: "botania:terra_truncator"
+				item: { count: 1, id: "botania:terra_truncator" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -850,7 +814,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "1D3AAD2D02C3D7C4"
-				item: "botania:terra_blade"
+				item: { count: 1, id: "botania:terra_blade" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -862,7 +826,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "441C83821B76B322"
-				item: "botania:terra_shatterer"
+				item: { count: 1, id: "botania:terra_shatterer" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -874,7 +838,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "463D66733B0332C1"
-				item: "botania:terrasteel_helmet"
+				item: { count: 1, id: "botania:terrasteel_helmet" }
 				type: "item"
 			}]
 			x: 23.5d
@@ -886,7 +850,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "2FFC0CCF95653BFD"
-				item: "botania:terrasteel_chestplate"
+				item: { count: 1, id: "botania:terrasteel_chestplate" }
 				type: "item"
 			}]
 			x: 23.0d
@@ -898,7 +862,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "246E7A7A7B500B10"
-				item: "botania:terrasteel_leggings"
+				item: { count: 1, id: "botania:terrasteel_leggings" }
 				type: "item"
 			}]
 			x: 23.5d
@@ -910,7 +874,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "1039CF274948EAFD"
-				item: "botania:terrasteel_boots"
+				item: { count: 1, id: "botania:terrasteel_boots" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -921,7 +885,7 @@
 			id: "073DAAF7935ECDB5"
 			tasks: [{
 				id: "5D414BF5267F0691"
-				item: "botania:band_of_aura"
+				item: { count: 1, id: "botania:band_of_aura" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -932,7 +896,7 @@
 			id: "0ED96A71A85A4333"
 			tasks: [{
 				id: "7E8636C78FAB9F36"
-				item: "botania:greater_band_of_aura"
+				item: { count: 1, id: "botania:greater_band_of_aura" }
 				type: "item"
 			}]
 			x: 22.5d
@@ -943,7 +907,7 @@
 			id: "0B7D17E18ECE78C1"
 			tasks: [{
 				id: "76DA94BA8EFDB0AA"
-				item: "botania:ring_of_chordata"
+				item: { count: 1, id: "botania:ring_of_chordata" }
 				type: "item"
 			}]
 			x: 16.5d
@@ -954,7 +918,7 @@
 			id: "0CB314A71A3CE9C0"
 			tasks: [{
 				id: "0C9098E3ADA2286F"
-				item: "botania:rod_of_the_seas"
+				item: { count: 1, id: "botania:rod_of_the_seas" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -965,7 +929,7 @@
 			id: "1BFE0D5B833D6B90"
 			tasks: [{
 				id: "59B7B1DAD7EA9464"
-				item: "botania:ring_of_the_mantle"
+				item: { count: 1, id: "botania:ring_of_the_mantle" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -976,7 +940,7 @@
 			id: "50AFD45EE6CE4FE3"
 			tasks: [{
 				id: "3FBB1FBF450B5AED"
-				item: "botania:tectonic_girdle"
+				item: { count: 1, id: "botania:tectonic_girdle" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -987,7 +951,7 @@
 			id: "45CA1686F6EAC819"
 			tasks: [{
 				id: "645C588EBB7C6E21"
-				item: "botania:sojournors_sash"
+				item: { count: 1, id: "botania:sojournors_sash" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -998,7 +962,7 @@
 			id: "6CA3F8974C08734A"
 			tasks: [{
 				id: "01E05541DE787641"
-				item: "botania:rod_of_the_molten_core"
+				item: { count: 1, id: "botania:rod_of_the_molten_core" }
 				type: "item"
 			}]
 			x: 17.0d
@@ -1009,7 +973,7 @@
 			id: "730C9C75ACE33D95"
 			tasks: [{
 				id: "00748BBCAFE9D008"
-				item: "botania:rod_of_the_hells"
+				item: { count: 1, id: "botania:rod_of_the_hells" }
 				type: "item"
 			}]
 			x: 16.0d
@@ -1020,7 +984,7 @@
 			id: "156EBB63BB87F3A9"
 			tasks: [{
 				id: "4DB742C7C5B45A25"
-				item: "botania:ring_of_dexterous_motion"
+				item: { count: 1, id: "botania:ring_of_dexterous_motion" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -1034,7 +998,7 @@
 			id: "5045D8043026FCF0"
 			tasks: [{
 				id: "347D603549FACA82"
-				item: "botania:rod_of_the_highlands"
+				item: { count: 1, id: "botania:rod_of_the_highlands" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -1050,7 +1014,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "0B6D2395521D4B02"
-				item: "botania:life_aggregator"
+				item: { count: 1, id: "botania:life_aggregator" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -1066,7 +1030,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "2DCD52811D203AFD"
-				item: "botania:flugel_tiara"
+				item: { count: 1, id: "botania:flugel_tiara" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -1078,7 +1042,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "5172C52BD6ED9253"
-				item: "botania:resolute_ivy"
+				item: { count: 1, id: "botania:resolute_ivy" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -1094,7 +1058,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "13457D68B14F1914"
-				item: "botania:globetrotters_sash"
+				item: { count: 1, id: "botania:globetrotters_sash" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -1110,7 +1074,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "23A98D878DA77D24"
-				item: "botania:rod_of_the_bifrost"
+				item: { count: 1, id: "botania:rod_of_the_bifrost" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -1122,7 +1086,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "4CB0B4179C8C9E22"
-				item: "botania:elven_mana_spreader"
+				item: { count: 1, id: "botania:elven_mana_spreader" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -1138,7 +1102,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "3853340E8F48015E"
-				item: "botania:gaia_mana_spreader"
+				item: { count: 1, id: "botania:gaia_mana_spreader" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -1149,16 +1113,14 @@
 				"0626601491D4C027"
 				"6A9B7190D685F953"
 			]
-			description: [" Гайя 2 уровня. С него падают кости судьбы, а с костей падают &4мощные &rреликвии."]
 			id: "50E91BE96A69487A"
 			tasks: [{
 				id: "351BEDE573765D9C"
-				item: "botania:gaia_ingot"
+				item: { count: 1, id: "botania:gaia_ingot" }
 				type: "item"
 			}]
 			x: 26.0d
 			y: 6.0d
 		}
 	]
-	title: "&n&#80FF00B&#76E608o&#6BCD0Ft&#61B417a&#579B1En&#4C8226i&#42692Da"
 }

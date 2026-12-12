@@ -3,15 +3,14 @@
 	default_quest_shape: "octagon"
 	filename: "5a95bcb1f38badf8"
 	group: ""
-	icon: "kubejs:scale_of_time"
+	icon: {
+		id: "kubejs:scale_of_time"
+	}
 	id: "5A95BCB1F38BADF8"
 	images: [
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 12.0d
-			hover: [ ]
+			id: "1F9907994DEE393F"
 			image: "kubejs:textures/quests/scale_of_time.png"
 			rotation: 0.0d
 			width: 12.0d
@@ -20,11 +19,8 @@
 		}
 		{
 			alpha: 155
-			click: ""
-			corner: false
-			dev: false
 			height: 5.0d
-			hover: [ ]
+			id: "7FD51481AF618C48"
 			image: "enigmaticlegacyplus:item/storage_crystal"
 			rotation: 0.0d
 			width: 5.0d
@@ -32,11 +28,8 @@
 			y: 1.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "0E3843E299D2482C"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -44,11 +37,8 @@
 			y: 5.65d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2B9C68A01B5EEC86"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -56,11 +46,8 @@
 			y: 2.25d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "61BCD4FF093B5D74"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -68,11 +55,8 @@
 			y: 1.4d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "118F5D771D3DCAE6"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -80,11 +64,8 @@
 			y: 3.95d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "75830018E636EAF4"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -92,11 +73,8 @@
 			y: 3.1d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6DA2E21613D9FCD0"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -104,11 +82,8 @@
 			y: 0.55d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "11FDF78901BF3CC2"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -116,11 +91,8 @@
 			y: 2.25d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "4A1BDFF4612C5C4F"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -128,11 +100,8 @@
 			y: -0.3d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "7D8541150E05F0B1"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -140,11 +109,8 @@
 			y: 4.8d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "5D2309C72BA5C7B9"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -152,11 +118,8 @@
 			y: 3.1d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "46B62A0CA46FC7E4"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -164,11 +127,8 @@
 			y: 1.4d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "1ED130A5F32945CD"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -176,11 +136,8 @@
 			y: -1.15d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "13A932829C402675"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -188,11 +145,8 @@
 			y: 3.95d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "0FD2F41F56C729A3"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -200,11 +154,8 @@
 			y: 4.8d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6EF04F8231F1B162"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -212,11 +163,8 @@
 			y: 5.65d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "7171D817890F0954"
 			image: "ae2:block/controller_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -224,11 +172,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2E45086BC9CDA894"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -236,11 +181,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "1CE4A39A32650C98"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -248,11 +190,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "3AF6D99B0B284E66"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -260,11 +199,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "73138DD1254EF0FC"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -272,11 +208,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "68F8DDEAB79A56D5"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -284,11 +217,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "5CAE9500B5006D30"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -296,11 +226,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "295450A134AAD8D2"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -308,11 +235,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "64CFC252EFB64157"
 			image: "ae2:block/controller_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -320,11 +244,8 @@
 			y: 6.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "023A9E3E954C72E0"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -332,11 +253,8 @@
 			y: 0.55d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6A14BCEC1F1B440C"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -344,11 +262,8 @@
 			y: -0.3d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "4E04AF1FADF357C3"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -356,11 +271,8 @@
 			y: -1.15d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "18341BAF9002493D"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -368,11 +280,8 @@
 			y: -2.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "1C34369719A939AB"
 			image: "ae2:block/controller_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -380,11 +289,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "4496DB465B26F33A"
 			image: "ae2:block/controller_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -392,11 +298,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "784B872B32D7B473"
 			image: "ae2:block/controller_column_lights"
 			rotation: 0.0d
 			width: 1.0d
@@ -404,11 +307,8 @@
 			y: -2.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6C0DFF32721A2263"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -416,11 +316,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "695ECAA608682B60"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -428,11 +325,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "3475DD396FDC321A"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -440,11 +334,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2AF642AA0D9B180F"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -452,11 +343,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "0C473377F20BD614"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -464,11 +352,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "7B855C10DE8F6DC9"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -476,11 +361,8 @@
 			y: -2.85d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "10361B41B1218485"
 			image: "ae2:block/controller_column_lights"
 			rotation: 90.0d
 			width: 1.0d
@@ -488,11 +370,9 @@
 			y: -2.85d
 		}
 		{
-			click: "https://discord.gg/682xgRjZYN"
-			corner: false
-			dev: false
+			click_action: "open_uri:https://discord.gg/682xgRjZYN"
 			height: 3.2d
-			hover: ["Наш дискорд сервер"]
+			id: "026309452583BD96"
 			image: "kubejs:textures/quests/discord.png"
 			rotation: 0.0d
 			width: 4.2d
@@ -500,11 +380,9 @@
 			y: 1.5d
 		}
 		{
-			click: "https://t.me/scale_of_time"
-			corner: false
-			dev: false
+			click_action: "open_uri:https://t.me/scale_of_time"
 			height: 2.5d
-			hover: ["Наш телеграм канал"]
+			id: "2A19571A2AF07AAD"
 			image: "kubejs:textures/quests/telegram.png"
 			rotation: 0.0d
 			width: 2.5d
@@ -516,47 +394,47 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"&bArs Nouveau"
-				"&bBotania"
-				"&bEnigmatic Legacy"
-				"&bEvilCraft"
-				"&9Mekanism"
-				"&9Applied Energistics 2"
-				"&9Thermal Series"
-				"&9Industrial Foregoing"
-			]
-			icon: "kubejs:scale_of_time"
+			icon: {
+				id: "kubejs:scale_of_time"
+			}
 			id: "080232FE1C2B809B"
-			rewards: [{
-				id: "2E0476E66D863923"
-				type: "xp"
-				xp: 5
-			}]
+			rewards: [
+				{
+					id: "7C651A17A82583AD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "50C0E4B54D3D8BC0"
+					item: {
+						count: 1
+						id: "botania:lexica_botania"
+					}
+					type: "item"
+				}
+				{
+					id: "31D0F9149D07D306"
+					item: {
+						count: 1
+						id: "ars_nouveau:worn_notebook"
+					}
+					type: "item"
+				}
+			]
 			shape: "octagon"
 			size: 2.5d
-			subtitle: "Техномагическая РПГ сборка по майнкрафту на версии 1.19.2"
 			tasks: [{
 				id: "3E6BD80AD061738C"
-				title: "Scale of time"
 				type: "checkmark"
 			}]
-			title: "Scale of Time"
 			x: -0.22500000000000003d
 			y: -0.9750000000000001d
 		}
 		{
 			dependencies: ["171CE43D7C1A2B03"]
-			description: [
-				" Вы – член элитного отряда «Мордовороты», объединяющего самых сильных и умных воинов государства Артрит. На протяжении десятилетий Артрит сражается с Империей Зла, и затянувшаяся холодная война переходит в горячую фазу. В отчаянной попытке вырвать победу из рук врага, правительство решается на отчаянный шаг – проведение запрещённого ритуала, способного изменить ход истории."
-				""
-				" Этот ритуал должен перенести вас и ваш отряд в далёкое прошлое, где скрыты древние артефакты могущественной, давно исчезнувшей цивилизации. Собрав эти артефакты и объединив их в один, вы сможете создать аномальный предмет невероятной силы, способный одержать победу над Империей Зла. Более того, тот же артефакт обещает вернуть вас обратно в ваше время, чтобы вы принесли долгожданную победу своему государству."
-				""
-				" Однако теория отходит от практики. Как только ритуал завершился, всё ваше современное снаряжение – кроме амулетов и путеводителей древних времён – исчезло в хаосе временного потока. Вы оказались в жестоком прошлом безоружными и уязвимыми. У вас просто не остаётся выбора кроме как изучить местную флору и фауну в поисках подходящего снаряжения для добычи и дальнейшего изучения мира прошлого в поисках забытых артефактов. "
-				""
-				" К счастью, у вас достаточно для этого времени, поэтому можно не торопиться. Верно же?"
-			]
-			icon: "kubejs:scale_of_time_1"
+			icon: {
+				id: "kubejs:scale_of_time_1"
+			}
 			id: "1D6D7DCAF5943B14"
 			rewards: [{
 				auto: "invisible"
@@ -568,7 +446,6 @@
 			size: 3.0d
 			tasks: [{
 				id: "7880A3E0E6694E65"
-				title: "Предыстория"
 				type: "checkmark"
 			}]
 			x: -0.22500000000000003d
@@ -576,11 +453,9 @@
 		}
 		{
 			dependencies: ["080232FE1C2B809B"]
-			description: [
-				"&4D1kyyysha&f: Dev, Quests, Translator, Custom crafts."
-				"&4X1kkan&f: Dev, Quests, Resource Pack."
-			]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "171CE43D7C1A2B03"
 			rewards: [
 				{
@@ -588,7 +463,12 @@
 					item: {
 						components: {
 							"minecraft:profile": {
-								id: [I; 329510678, -824491978, -1701993276, 1073641301]
+								id: [I;
+									329510678
+									-824491978
+									-1701993276
+									1073641301
+								]
 								name: "D1kyyysha"
 								properties: [{
 									name: "textures"
@@ -606,7 +486,12 @@
 					item: {
 						components: {
 							"minecraft:profile": {
-								id: [I; -1348492847, -623423865, -1206326589, 1991955133]
+								id: [I;
+									-1348492847
+									-623423865
+									-1206326589
+									1991955133
+								]
 								name: "X1kkan"
 								properties: [{
 									name: "textures"
@@ -625,12 +510,10 @@
 			size: 1.5d
 			tasks: [{
 				id: "3FB4D1D4B26F3097"
-				title: "Создатели сборки"
 				type: "checkmark"
 			}]
 			x: -0.22500000000000003d
 			y: 1.525d
 		}
 	]
-	title: "&#8A54F4Д&#8C50EAо&#8E4DE1б&#9149D7р&#9346CDо &#973FBAп&#993BB0о&#9C38A7ж&#9E349Dа&#A03193л&#A22D8Aо&#A42A80в&#A72676а&#A9236Dт&#AB1F63ь"
 }

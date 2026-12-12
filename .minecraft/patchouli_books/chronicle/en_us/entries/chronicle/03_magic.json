@@ -1,0 +1,28 @@
+{
+  "name": "Чаша Магии",
+  "icon": "kubejs:weight_source",
+  "category": "patchouli:chronicle",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_life",
+      "text": "$(l)Гиря Жизни$(): Терра-плита Botania. Дух Гайи, терасталь и много маны."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_source",
+      "text": "$(l)Гиря Источника$(): Аппарат зачарования Ars Nouveau. Четыре стихийных фокуса и дань Вильдена."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_blood",
+      "text": "$(l)Гиря Крови$(): Элитный стол. Тёмная сила, мщение и кровь EvilCraft."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_curse",
+      "text": "$(l)Гиря Проклятия$(): Элитный стол. Сердце Бездны можно добыть только из Дракона, сражаясь в Кольце Семи Проклятий."
+    }
+  ]
+}

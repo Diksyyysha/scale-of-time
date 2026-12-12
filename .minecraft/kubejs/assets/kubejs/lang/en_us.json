@@ -1,5 +1,27 @@
 {
   "item.kubejs.cum_bucket": "Suspicious Milk",
   "item.kubejs.cum_bucket.description": "§aSmells strange...",
-  "item.industrialforegoing.infinity_backpack.description": "§4Disabled"
+  "item.industrialforegoing.infinity_backpack.description": "§4Disabled",
+  "item.kubejs.hollow_weight": "Hollow Weight",
+  "item.kubejs.weight_life": "Weight of Life",
+  "item.kubejs.weight_source": "Weight of Source",
+  "item.kubejs.weight_blood": "Weight of Blood",
+  "item.kubejs.weight_curse": "Weight of Curse",
+  "item.kubejs.weight_atom": "Weight of the Atom",
+  "item.kubejs.weight_network": "Weight of the Network",
+  "item.kubejs.weight_machine": "Weight of Machines",
+  "item.kubejs.weight_light": "Weight of Light",
+  "item.kubejs.axis_of_balance": "Axis of Balance",
+  "item.kubejs.cracked_scales": "Cracked Scales",
+  "item.kubejs.scales_of_time": "Scales of Time",
+  "item.kubejs.balanced_scales": "Balanced Scales",
+  "block.kubejs.altar_heart": "Altar Heart",
+  "tooltip.kubejs.hollow_weight": "§7Base for any of the eight weights",
+  "tooltip.kubejs.weight_magic": "§dWeight of the Magic pan",
+  "tooltip.kubejs.weight_tech": "§bWeight of the Technology pan",
+  "tooltip.kubejs.axis_of_balance": "§7Torn from ancient monsters. Holds both pans",
+  "tooltip.kubejs.cracked_scales": "§7Useless without weights. For now",
+  "tooltip.kubejs.scales_of_time": "§6Perform the ritual at the Altar Heart",
+  "tooltip.kubejs.balanced_scales": "§6Magic and technology, finally balanced",
+  "tooltip.kubejs.altar_heart": "§7Center of the Altar of Balance. See the Chronomancer's Chronicle"
 }

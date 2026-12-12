@@ -3,18 +3,19 @@
 	default_quest_shape: ""
 	filename: "industrial_foregoing"
 	group: "54209D604C333018"
-	icon: "industrialforegoing:dissolution_chamber"
+	icon: {
+		id: "industrialforegoing:dissolution_chamber"
+	}
 	id: "193F91842D2ED7D9"
-	order_index: 6
+	images: [ ]
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Добро пожаловать в &aIndustrial Foregoing&f!"]
 			icon: {
 				components: {
 					"patchouli:book": "industrialforegoing:industrial_foregoing"
 				}
-				count: 1
 				id: "patchouli:guide_book"
 			}
 			id: "55820773BDD5319D"
@@ -29,17 +30,11 @@
 				id: "1997E42FA9EA414C"
 				type: "checkmark"
 			}]
-			title: "Industrial Foregoing"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6E616DB197387C86"]
-			description: [
-				"Extracts latex from logs."
-				""
-				"Check JEI for acceptable logs and latex amounts."
-			]
 			id: "0EC2053B191C55C6"
 			rewards: [{
 				id: "2D3F9D6C16FE7EAF"
@@ -48,7 +43,7 @@
 			}]
 			tasks: [{
 				id: "3CEAE2B50AD7C5ED"
-				item: "industrialforegoing:fluid_extractor"
+				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -65,7 +60,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "62D9743FABC21813"
-				item: "industrialforegoing:machine_frame_pity"
+				item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -78,12 +73,15 @@
 			rewards: [{
 				count: 5
 				id: "3F63CCEB0E0789AF"
-				item: "minecraft:coal"
+				item: {
+					count: 1
+					id: "minecraft:coal"
+				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "3DD12A969161A5B6"
-				item: "industrialforegoing:pitiful_generator"
+				item: { count: 1, id: "industrialforegoing:pitiful_generator" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -99,7 +97,7 @@
 			}]
 			tasks: [{
 				id: "163B2434699EEF1A"
-				item: "industrialforegoing:latex_processing_unit"
+				item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -112,29 +110,34 @@
 				{
 					count: 5
 					id: "4BEE831683A26355"
-					item: "industrialforegoing:item_transporter_type"
+					item: {
+						count: 1
+						id: "industrialforegoing:item_transporter_type"
+					}
 					type: "item"
 				}
 				{
 					count: 5
 					id: "754E8997E9493E96"
-					item: "industrialforegoing:fluid_transporter_type"
+					item: {
+						count: 1
+						id: "industrialforegoing:fluid_transporter_type"
+					}
 					type: "item"
 				}
 			]
 			tasks: [
 				{
 					id: "5AE0559068C0050A"
-					item: "industrialforegoing:item_transporter_type"
+					item: { count: 1, id: "industrialforegoing:item_transporter_type" }
 					type: "item"
 				}
 				{
 					id: "7D17F00002916197"
-					item: "industrialforegoing:fluid_transporter_type"
+					item: { count: 1, id: "industrialforegoing:fluid_transporter_type" }
 					type: "item"
 				}
 			]
-			title: "Item \\& Fluid Transport"
 			x: 1.5d
 			y: 1.5d
 		}
@@ -160,7 +163,7 @@
 			}]
 			tasks: [{
 				id: "1D19038D0227D7EC"
-				item: "industrialforegoing:latex_bucket"
+				item: { count: 1, id: "industrialforegoing:latex_bucket" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -176,7 +179,7 @@
 			}]
 			tasks: [{
 				id: "5A79411A17503857"
-				item: "industrialforegoing:dryrubber"
+				item: { count: 1, id: "industrialforegoing:dryrubber" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -188,13 +191,16 @@
 			rewards: [{
 				count: 5
 				id: "41FDECEBC7DDB3F6"
-				item: "industrialforegoing:plastic"
+				item: {
+					count: 1
+					id: "industrialforegoing:plastic"
+				}
 				type: "item"
 			}]
 			shape: "rsquare"
 			tasks: [{
 				id: "77579FFDFEA734EB"
-				item: "industrialforegoing:plastic"
+				item: { count: 1, id: "industrialforegoing:plastic" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -205,7 +211,7 @@
 			id: "57C4A0BAE739E903"
 			tasks: [{
 				id: "47C0E765FD874FCC"
-				item: "industrialforegoing:dissolution_chamber"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -221,7 +227,7 @@
 			}]
 			tasks: [{
 				id: "4CEA3179A4BE3336"
-				item: "industrialforegoing:mob_slaughter_factory"
+				item: { count: 1, id: "industrialforegoing:mob_slaughter_factory" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -268,16 +274,15 @@
 			tasks: [
 				{
 					id: "3F52AEF4BF3FE722"
-					item: "industrialforegoing:pink_slime_bucket"
+					item: { count: 1, id: "industrialforegoing:pink_slime_bucket" }
 					type: "item"
 				}
 				{
 					id: "6F7BCA742E93DB2A"
-					item: "industrialforegoing:meat_bucket"
+					item: { count: 1, id: "industrialforegoing:meat_bucket" }
 					type: "item"
 				}
 			]
-			title: "Pink Slime \\& Liquid Meat"
 			x: 10.5d
 			y: 0.0d
 		}
@@ -287,12 +292,15 @@
 			rewards: [{
 				count: 8
 				id: "6C5045E055FD5551"
-				item: "industrialforegoing:conveyor"
+				item: {
+					count: 1
+					id: "industrialforegoing:conveyor"
+				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "3AE63F706CF41E9B"
-				item: "industrialforegoing:conveyor"
+				item: { count: 1, id: "industrialforegoing:conveyor" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -304,22 +312,24 @@
 			rewards: [{
 				count: 8
 				id: "7D6160CAB260B39C"
-				item: "industrialforegoing:conveyor"
+				item: {
+					count: 1
+					id: "industrialforegoing:conveyor"
+				}
 				type: "item"
 			}]
 			tasks: [
 				{
 					id: "706E6BE855C4AE5C"
-					item: "industrialforegoing:conveyor_insertion_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_insertion_upgrade" }
 					type: "item"
 				}
 				{
 					id: "1D7CB07E1E6F7A29"
-					item: "industrialforegoing:conveyor_extraction_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_extraction_upgrade" }
 					type: "item"
 				}
 			]
-			title: "Conveyor Insertion \\& Extraction"
 			x: 9.8d
 			y: 1.2999999999999998d
 		}
@@ -330,37 +340,39 @@
 			rewards: [{
 				count: 8
 				id: "66A3E488F1A371C4"
-				item: "industrialforegoing:conveyor"
+				item: {
+					count: 1
+					id: "industrialforegoing:conveyor"
+				}
 				type: "item"
 			}]
 			tasks: [
 				{
 					id: "1F78346AC1AA58B4"
-					item: "industrialforegoing:conveyor_detection_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_detection_upgrade" }
 					type: "item"
 				}
 				{
 					id: "3DB99B677678BCDD"
-					item: "industrialforegoing:conveyor_bouncing_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_bouncing_upgrade" }
 					type: "item"
 				}
 				{
 					id: "1A64390CFB75F256"
-					item: "industrialforegoing:conveyor_dropping_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_dropping_upgrade" }
 					type: "item"
 				}
 				{
 					id: "387D0194F77E1870"
-					item: "industrialforegoing:conveyor_blinking_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_blinking_upgrade" }
 					type: "item"
 				}
 				{
 					id: "4C5292076C0A9E83"
-					item: "industrialforegoing:conveyor_splitting_upgrade"
+					item: { count: 1, id: "industrialforegoing:conveyor_splitting_upgrade" }
 					type: "item"
 				}
 			]
-			title: "Other Conveyor Upgrades"
 			x: 8.8d
 			y: 2.3d
 		}
@@ -376,16 +388,15 @@
 			tasks: [
 				{
 					id: "31CC6D6C9BD14E1E"
-					item: "industrialforegoing:fluid_collector"
+					item: { count: 1, id: "industrialforegoing:fluid_collector" }
 					type: "item"
 				}
 				{
 					id: "62B10DA5B0939647"
-					item: "industrialforegoing:fluid_placer"
+					item: { count: 1, id: "industrialforegoing:fluid_placer" }
 					type: "item"
 				}
 			]
-			title: "Fluids"
 			x: 9.0d
 			y: -2.5d
 		}
@@ -401,16 +412,15 @@
 			tasks: [
 				{
 					id: "796061CC713A9A91"
-					item: "industrialforegoing:block_breaker"
+					item: { count: 1, id: "industrialforegoing:block_breaker" }
 					type: "item"
 				}
 				{
 					id: "294C729B9EBD7A3C"
-					item: "industrialforegoing:block_placer"
+					item: { count: 1, id: "industrialforegoing:block_placer" }
 					type: "item"
 				}
 			]
-			title: "Blocks"
 			x: 8.5d
 			y: -3.5d
 		}
@@ -426,21 +436,20 @@
 			tasks: [
 				{
 					id: "6C73F85B66281095"
-					item: "industrialforegoing:animal_feeder"
+					item: { count: 1, id: "industrialforegoing:animal_feeder" }
 					type: "item"
 				}
 				{
 					id: "30C6C62788FBA50C"
-					item: "industrialforegoing:animal_rancher"
+					item: { count: 1, id: "industrialforegoing:animal_rancher" }
 					type: "item"
 				}
 				{
 					id: "7C6B876555C4EA90"
-					item: "industrialforegoing:animal_baby_separator"
+					item: { count: 1, id: "industrialforegoing:animal_baby_separator" }
 					type: "item"
 				}
 			]
-			title: "Animals"
 			x: 6.0d
 			y: -2.5d
 		}
@@ -456,16 +465,15 @@
 			tasks: [
 				{
 					id: "3B2B3F7BC100A618"
-					item: "industrialforegoing:plant_gatherer"
+					item: { count: 1, id: "industrialforegoing:plant_gatherer" }
 					type: "item"
 				}
 				{
 					id: "77DA9E89A314968B"
-					item: "industrialforegoing:plant_sower"
+					item: { count: 1, id: "industrialforegoing:plant_sower" }
 					type: "item"
 				}
 			]
-			title: "Plants"
 			x: 6.5d
 			y: -3.5d
 		}
@@ -481,16 +489,15 @@
 			tasks: [
 				{
 					id: "6DBD9D66E78E0D58"
-					item: "industrialforegoing:bioreactor"
+					item: { count: 1, id: "industrialforegoing:bioreactor" }
 					type: "item"
 				}
 				{
 					id: "28A15B47904E918A"
-					item: "industrialforegoing:biofuel_generator"
+					item: { count: 1, id: "industrialforegoing:biofuel_generator" }
 					type: "item"
 				}
 			]
-			title: "Bio Power"
 			x: 5.5d
 			y: -1.5d
 		}
@@ -506,16 +513,15 @@
 			tasks: [
 				{
 					id: "376F8FB39341A76F"
-					item: "industrialforegoing:sewage_composter"
+					item: { count: 1, id: "industrialforegoing:sewage_composter" }
 					type: "item"
 				}
 				{
 					id: "3A617FF0FF39C742"
-					item: "industrialforegoing:spores_recreator"
+					item: { count: 1, id: "industrialforegoing:spores_recreator" }
 					type: "item"
 				}
 			]
-			title: "Other Machines"
 			x: 7.5d
 			y: -4.0d
 		}
@@ -524,7 +530,7 @@
 			id: "4C366515E3CCB0B2"
 			tasks: [{
 				id: "381C116FAD6B2236"
-				item: "industrialforegoing:meat_feeder"
+				item: { count: 1, id: "industrialforegoing:meat_feeder" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -541,7 +547,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "719FBA82094C5EC2"
-				item: "industrialforegoing:machine_frame_simple"
+				item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -561,7 +567,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "6C58377563CFA587"
-				item: "industrialforegoing:machine_frame_advanced"
+				item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -573,7 +579,7 @@
 			optional: true
 			tasks: [{
 				id: "7BC5A77A97F5FEA3"
-				item: "industrialforegoing:hydroponic_bed"
+				item: { count: 1, id: "industrialforegoing:hydroponic_bed" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -585,7 +591,7 @@
 			optional: true
 			tasks: [{
 				id: "782FFDDEED06401F"
-				item: "industrialforegoing:plant_fertilizer"
+				item: { count: 1, id: "industrialforegoing:plant_fertilizer" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -597,7 +603,7 @@
 			optional: true
 			tasks: [{
 				id: "183086ACEB713E82"
-				item: "industrialforegoing:mycelial_furnace"
+				item: { count: 1, id: "industrialforegoing:mycelial_furnace" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -608,7 +614,7 @@
 			id: "605A5AC65BC7E864"
 			tasks: [{
 				id: "0B132D9A270D8A51"
-				item: "industrialforegoing:marine_fisher"
+				item: { count: 1, id: "industrialforegoing:marine_fisher" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -620,7 +626,7 @@
 			optional: true
 			tasks: [{
 				id: "54E7A3F21AE2CA54"
-				item: "industrialforegoing:mycelial_culinary"
+				item: { count: 1, id: "industrialforegoing:mycelial_culinary" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -632,7 +638,7 @@
 			optional: true
 			tasks: [{
 				id: "3ECC5C50C2436DB2"
-				item: "industrialforegoing:mycelial_frosty"
+				item: { count: 1, id: "industrialforegoing:mycelial_frosty" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -644,7 +650,7 @@
 			optional: true
 			tasks: [{
 				id: "353C9F6B5E56C76E"
-				item: "industrialforegoing:fermentation_station"
+				item: { count: 1, id: "industrialforegoing:fermentation_station" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -656,7 +662,7 @@
 			optional: true
 			tasks: [{
 				id: "345746E883043F2A"
-				item: "industrialforegoing:mycelial_pink"
+				item: { count: 1, id: "industrialforegoing:mycelial_pink" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -668,7 +674,7 @@
 			optional: true
 			tasks: [{
 				id: "720D4B73408CD1F0"
-				item: "industrialforegoing:mob_detector"
+				item: { count: 1, id: "industrialforegoing:mob_detector" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -679,12 +685,15 @@
 			id: "408203C29BAABA44"
 			rewards: [{
 				id: "2638272F9CC5DC85"
-				item: "industrialforegoing:pink_slime_ingot"
+				item: {
+					count: 1
+					id: "industrialforegoing:pink_slime_ingot"
+				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "2B1369FBDB43CED5"
-				item: "industrialforegoing:pink_slime_ingot"
+				item: { count: 1, id: "industrialforegoing:pink_slime_ingot" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -698,7 +707,7 @@
 			id: "0B35172E47705205"
 			tasks: [{
 				id: "79D439E38B286B8E"
-				item: "industrialforegoing:washing_factory"
+				item: { count: 1, id: "industrialforegoing:washing_factory" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -710,18 +719,18 @@
 			tasks: [
 				{
 					id: "21285C89735F67FC"
-					item: "industrialforegoing:ore_laser_base"
+					item: { count: 1, id: "industrialforegoing:ore_laser_base" }
 					type: "item"
 				}
 				{
 					id: "7EB10ED3F8398FF4"
-					item: "industrialforegoing:fluid_laser_base"
+					item: { count: 1, id: "industrialforegoing:fluid_laser_base" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "39B89950413E16A6"
-					item: "industrialforegoing:laser_drill"
+					item: { count: 1, id: "industrialforegoing:laser_drill" }
 					type: "item"
 				}
 			]
@@ -733,7 +742,7 @@
 			id: "2E8E292ED596A104"
 			tasks: [{
 				id: "7B6F79D3A759D5D5"
-				item: "industrialforegoing:purple_laser_lens"
+				item: { count: 1, id: "industrialforegoing:purple_laser_lens" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -743,10 +752,6 @@
 			dependencies: [
 				"2E8E292ED596A104"
 				"418E57E34FFC19E1"
-			]
-			description: [
-				"Suggestion:"
-				"Use some sort of wither-proof glass."
 			]
 			id: "7E39FB9F3E973009"
 			rewards: [{
@@ -767,7 +772,7 @@
 			}]
 			tasks: [{
 				id: "1225664C1E9E28D3"
-				item: "industrialforegoing:ether_gas_bucket"
+				item: { count: 1, id: "industrialforegoing:ether_gas_bucket" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -778,7 +783,7 @@
 			id: "0F8FE6692717AA6A"
 			tasks: [{
 				id: "2FD098DEE8336866"
-				item: "industrialforegoing:mycelial_reactor"
+				item: { count: 1, id: "industrialforegoing:mycelial_reactor" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -794,7 +799,7 @@
 			}]
 			tasks: [{
 				id: "0DC23FAFFD8954C2"
-				item: "industrialforegoing:machine_frame_supreme"
+				item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -811,7 +816,7 @@
 			}]
 			tasks: [{
 				id: "285EB289271FF17A"
-				item: "industrialforegoing:mycelial_death"
+				item: { count: 1, id: "industrialforegoing:mycelial_death" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -828,7 +833,7 @@
 			}]
 			tasks: [{
 				id: "4AF8DF7BC38E419B"
-				item: "industrialforegoing:mycelial_slimey"
+				item: { count: 1, id: "industrialforegoing:mycelial_slimey" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -845,7 +850,7 @@
 			}]
 			tasks: [{
 				id: "56ACF4EA4F91E75C"
-				item: "industrialforegoing:mycelial_rocket"
+				item: { count: 1, id: "industrialforegoing:mycelial_rocket" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -862,7 +867,7 @@
 			}]
 			tasks: [{
 				id: "1E468D6A624E64E2"
-				item: "industrialforegoing:mycelial_potion"
+				item: { count: 1, id: "industrialforegoing:mycelial_potion" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -874,7 +879,7 @@
 			optional: true
 			tasks: [{
 				id: "4F813C90DC8DE4F0"
-				item: "industrialforegoing:enchantment_factory"
+				item: { count: 1, id: "industrialforegoing:enchantment_factory" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -891,7 +896,7 @@
 			}]
 			tasks: [{
 				id: "6F96A800F8BDA3FD"
-				item: "industrialforegoing:mycelial_crimed"
+				item: { count: 1, id: "industrialforegoing:mycelial_crimed" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -903,7 +908,7 @@
 			optional: true
 			tasks: [{
 				id: "74E4102326A71945"
-				item: "industrialforegoing:enchantment_applicator"
+				item: { count: 1, id: "industrialforegoing:enchantment_applicator" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -915,7 +920,7 @@
 			optional: true
 			tasks: [{
 				id: "18A5C86DE82D9671"
-				item: "industrialforegoing:enchantment_sorter"
+				item: { count: 1, id: "industrialforegoing:enchantment_sorter" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -927,7 +932,7 @@
 			optional: true
 			tasks: [{
 				id: "45B306381A723562"
-				item: "industrialforegoing:enchantment_extractor"
+				item: { count: 1, id: "industrialforegoing:enchantment_extractor" }
 				type: "item"
 			}]
 			x: 16.5d
@@ -944,7 +949,7 @@
 			}]
 			tasks: [{
 				id: "0D2B10E4838ACFA2"
-				item: "industrialforegoing:mycelial_ender"
+				item: { count: 1, id: "industrialforegoing:mycelial_ender" }
 				type: "item"
 			}]
 			x: 16.0d
@@ -956,7 +961,7 @@
 			optional: true
 			tasks: [{
 				id: "43C5F3AECB9F88F1"
-				item: "industrialforegoing:mob_crusher"
+				item: { count: 1, id: "industrialforegoing:mob_crusher" }
 				type: "item"
 			}]
 			x: 17.0d
@@ -968,7 +973,7 @@
 			optional: true
 			tasks: [{
 				id: "532B0FD90F4D6AF6"
-				item: "industrialforegoing:mob_duplicator"
+				item: { count: 1, id: "industrialforegoing:mob_duplicator" }
 				type: "item"
 			}]
 			x: 18.0d
@@ -985,7 +990,7 @@
 			}]
 			tasks: [{
 				id: "185FE487EF5B3069"
-				item: "industrialforegoing:mycelial_disenchantment"
+				item: { count: 1, id: "industrialforegoing:mycelial_disenchantment" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -1002,7 +1007,7 @@
 			}]
 			tasks: [{
 				id: "2C993EEE2B11D440"
-				item: "industrialforegoing:mycelial_magma"
+				item: { count: 1, id: "industrialforegoing:mycelial_magma" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -1019,7 +1024,7 @@
 			}]
 			tasks: [{
 				id: "04F5D3F7B29D441B"
-				item: "industrialforegoing:mycelial_explosive"
+				item: { count: 1, id: "industrialforegoing:mycelial_explosive" }
 				type: "item"
 			}]
 			x: 16.5d
@@ -1031,7 +1036,7 @@
 			optional: true
 			tasks: [{
 				id: "5949367631EAD828"
-				item: "industrialforegoing:material_stonework_factory"
+				item: { count: 1, id: "industrialforegoing:material_stonework_factory" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -1043,7 +1048,7 @@
 			optional: true
 			tasks: [{
 				id: "0D1F3F6898F4E776"
-				item: "industrialforegoing:stasis_chamber"
+				item: { count: 1, id: "industrialforegoing:stasis_chamber" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -1055,7 +1060,7 @@
 			optional: true
 			tasks: [{
 				id: "3EFA144FCF33A935"
-				item: "industrialforegoing:potion_brewer"
+				item: { count: 1, id: "industrialforegoing:potion_brewer" }
 				type: "item"
 			}]
 			x: 18.5d
@@ -1067,7 +1072,7 @@
 			optional: true
 			tasks: [{
 				id: "363855E6A408A2E5"
-				item: "industrialforegoing:fluid_sieving_machine"
+				item: { count: 1, id: "industrialforegoing:fluid_sieving_machine" }
 				type: "item"
 			}]
 			x: 18.5d
@@ -1078,7 +1083,7 @@
 			id: "65C147F5282E8FCD"
 			tasks: [{
 				id: "7055454F2F8936C7"
-				item: "industrialforegoing:infinity_charger"
+				item: { count: 1, id: "industrialforegoing:infinity_charger" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -1086,7 +1091,6 @@
 		}
 		{
 			dependencies: ["65C147F5282E8FCD"]
-			description: ["Для того чтобы посмотреть крафты Бесконечных инструментов наведитесь в JEI на &bЭлитный&r/&aМаксимальный&r верстак и нажмите на кнопку U."]
 			id: "41E8550FC36ABCA5"
 			rewards: [{
 				id: "1382AE5136BAB6C3"
@@ -1096,22 +1100,22 @@
 			tasks: [
 				{
 					id: "6D1A2543E374542A"
-					item: "industrialforegoing:infinity_trident"
+					item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b, "industrialforegoing:infinity_trident_channeling": 0b, "industrialforegoing:infinity_trident_loyalty": 0, "industrialforegoing:infinity_trident_riptide": 0 }, count: 1, id: "industrialforegoing:infinity_trident" }
 					type: "item"
 				}
 				{
 					id: "798860AC37F98D4E"
-					item: "industrialforegoing:infinity_drill"
+					item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_drill" }
 					type: "item"
 				}
 				{
 					id: "75341FD6B58D8988"
-					item: "industrialforegoing:infinity_saw"
+					item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_saw" }
 					type: "item"
 				}
 				{
 					id: "291E22AEBC7FBCE2"
-					item: "industrialforegoing:infinity_hammer"
+					item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_hammer_beheading": 0, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_hammer" }
 					type: "item"
 				}
 			]
@@ -1124,7 +1128,7 @@
 			optional: true
 			tasks: [{
 				id: "42FC1011D077857F"
-				item: "industrialforegoing:mycelial_netherstar"
+				item: { count: 1, id: "industrialforegoing:mycelial_netherstar" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1136,7 +1140,7 @@
 			optional: true
 			tasks: [{
 				id: "26CFE6CE592741D6"
-				item: "industrialforegoing:mycelial_halitosis"
+				item: { count: 1, id: "industrialforegoing:mycelial_halitosis" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -1148,7 +1152,7 @@
 			optional: true
 			tasks: [{
 				id: "077D65D9C7397844"
-				item: "industrialforegoing:mycelial_meatallurgic"
+				item: { count: 1, id: "industrialforegoing:mycelial_meatallurgic" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -1159,12 +1163,110 @@
 			id: "28B3591BFC0FA08B"
 			tasks: [{
 				id: "12A0A25980EA485E"
-				item: "industrialforegoing:wither_builder"
+				item: { count: 1, id: "industrialforegoing:wither_builder" }
 				type: "item"
 			}]
 			x: 11.5d
 			y: 10.5d
 		}
+		{
+			dependencies: ["41E8550FC36ABCA5"]
+			id: "21FD1C5DE6CD6E5B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D11F65C9DC3C623"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16DB09C99FEED77B"
+				item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_backpack" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21FD1C5DE6CD6E5B"]
+			id: "4485489C848348A7"
+			rewards: [{
+				id: "00D399F549414E00"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "348365378D3E98F1"
+					item: { components: { "industrialforegoing:configuration_action": "RELEASE", "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_launcher" }
+					type: "item"
+				}
+				{
+					id: "48F5AC656B5790F1"
+					item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_nuke" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3514E9C1A8C7400C"]
+			hide_dependency_lines: true
+			id: "3C5B0AD689AD6CD2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35707747EC7E0C5F"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4E5DD9BF56805D16"
+					item: { components: { "ftbquests:missing_item": "industrialforegoing:simple_black_hole_unit" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "2B5E75CAC43C7CB6"
+					item: { components: { "ftbquests:missing_item": "industrialforegoing:simple_black_hole_tank" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C5B0AD689AD6CD2"]
+			id: "737E1F029D349B45"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2BB1BF01D1965124"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A55588F25BBA835"
+				item: { components: { "ftbquests:missing_item": "industrialforegoing:black_hole_controller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["55820773BDD5319D"]
+			id: "76D019DFE9BF6242"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CE257DA5752BDF5"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A287A742C016586"
+				item: { components: { "ftbquests:missing_item": "industrialforegoing:range_addon" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
 	]
-	title: "&#0025DF&nI&#0030E0&nn&#003CE2&nd&#0047E3&nu&#0053E4&ns&#005EE5&nt&#006AE7&nr&#0075E8&ni&#0081E9&na&#008CEA&nl &#00A3ED&nF&#00AFEE&no&#00BAEF&nr&#00C6F1&ne&#00D1F2&ng&#00DDF3&no&#00E8F4&ni&#00F4F6&nn&#00FFF7&ng"
 }

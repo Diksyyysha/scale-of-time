@@ -1,0 +1,1204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "weapons"
+	group: "3A6C1D2E9B7F4A10"
+	icon: {
+		id: "simplyswords:runic_longsword"
+	}
+	id: "775EEA9848427E9E"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "simplyswords:iron_longsword"
+			}
+			id: "4A97104D92D329CB"
+			rewards: [{
+				id: "43FCDAA56CB3802D"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "44545237A5038070"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A97104D92D329CB"]
+			icon: {
+				id: "simplyswords:iron_katana"
+			}
+			id: "2F23248A5AF07272"
+			rewards: [{
+				id: "05341AE2D103FF76"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "52FFBBEF361B82F9"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "60D2A054A67B25E2"
+			rewards: [{
+				id: "092C2E7897BC899B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "4E43EC8197BE98F7"
+				item: { count: 1, id: "simplyswords:iron_longsword" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "491C7C6994C3DF31"
+			rewards: [{
+				id: "2F711585483F10C0"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "7F77517BFA60AD2E"
+				item: { count: 1, id: "simplyswords:iron_twinblade" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "6057DE3A5722749D"
+			rewards: [{
+				id: "426158AA6D4849CA"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "03646E3A4EA8B9DC"
+				item: { count: 1, id: "simplyswords:iron_rapier" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "24BA76918EF63117"
+			rewards: [{
+				id: "6D8BF9A17ADA7B41"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "54D7C2BF8F4F79FA"
+				item: { count: 1, id: "simplyswords:iron_katana" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "0CFA4866AAECC700"
+			rewards: [{
+				id: "05A12F957B21E0F8"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3B63E55C81C29CFE"
+				item: { count: 1, id: "simplyswords:iron_sai" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "09CDB1993732A458"
+			rewards: [{
+				id: "5E751B8429AB3F70"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "7A1642C65A32DE23"
+				item: { count: 1, id: "simplyswords:iron_spear" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "74E1153D7D566FA7"
+			rewards: [{
+				id: "0F23B4CBC400E2BA"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "16A504300446B896"
+				item: { count: 1, id: "simplyswords:iron_glaive" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "03393F1E6F3261FB"
+			rewards: [{
+				id: "2B9B079A798CC937"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "185C0C131A45D5B8"
+				item: { count: 1, id: "simplyswords:iron_warglaive" }
+				type: "item"
+			}]
+			x: 12.25d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "0760F00325AE2B01"
+			rewards: [{
+				id: "5C3CB17BB54CC96E"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "2E0C873474EBCA81"
+				item: { count: 1, id: "simplyswords:iron_cutlass" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "3B9F732CC805BAB2"
+			rewards: [{
+				id: "7296FE3F5412F665"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0F6109F697FE2C9D"
+				item: { count: 1, id: "simplyswords:iron_claymore" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "30EDC9A6BFEDE052"
+			rewards: [{
+				id: "5856198C30716B6C"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "1477867DEEC51B18"
+				item: { count: 1, id: "simplyswords:iron_greataxe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "244BD0B06C085A25"
+			rewards: [{
+				id: "4C86ADF26EDC404B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "5DA1CD664BB737D0"
+				item: { count: 1, id: "simplyswords:iron_greathammer" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "12F44174BA8E7823"
+			rewards: [{
+				id: "7CDDED997440EC32"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00B8BF08E32DBE88"
+				item: { count: 1, id: "simplyswords:iron_chakram" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "08974E28B095CE55"
+			rewards: [{
+				id: "245A81F2BFDE9410"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "557599C8A6B44FB7"
+				item: { count: 1, id: "simplyswords:iron_scythe" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["2F23248A5AF07272"]
+			hide_dependency_lines: true
+			id: "356BFE073EEF5499"
+			rewards: [{
+				id: "798C6D91D1B2C2F2"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0D8D9351A0A3F511"
+				item: { count: 1, id: "simplyswords:iron_halberd" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.4000000000000001d
+		}
+		{
+			dependencies: ["4A97104D92D329CB"]
+			id: "2A59F2B520230515"
+			rewards: [
+				{
+					id: "3613EFA2B912BDA1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4460191D3450CD22"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7ED50A2BC146F20A"
+				item: { count: 1, id: "simplyswords:netherite_longsword" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2A59F2B520230515"]
+			id: "0FD9B218DE27C0D8"
+			rewards: [
+				{
+					id: "5AA57F88A1E7ACC0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2E1515E36F416F76"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2F26D7B81BE74F5E"
+				item: { count: 1, id: "simplyswords:runic_tablet" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0FD9B218DE27C0D8"]
+			id: "1B981BC30B2B5301"
+			rewards: [
+				{
+					id: "2A6F865DC34F9C28"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "014D504010438EF9"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "45B46F45171A3BAD"
+					item: { count: 1, id: "simplyswords:runefused_gem" }
+					type: "item"
+				}
+				{
+					id: "4A7C2972BCBA55BE"
+					item: { count: 1, id: "simplyswords:netherfused_gem" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4A97104D92D329CB"]
+			icon: {
+				id: "simplyswords:stormbringer"
+			}
+			id: "6768DB54A0276EC6"
+			rewards: [{
+				id: "73FE150AC0022639"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "78016EEC1CA3246E"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "39644B09790E90C0"
+			rewards: [
+				{
+					id: "47BC93FDC5ECBE31"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AD136462CA05FF9"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3E655FE3E333749F"
+				item: { count: 1, id: "simplyswords:storms_edge" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "1FB8F0BB5229B82C"
+			rewards: [
+				{
+					id: "49F4D2D06B603A62"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C8C5705A627CC5A"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2727AF9860F4995E"
+				item: { count: 1, id: "simplyswords:stormbringer" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "57835D04DB443BFF"
+			rewards: [
+				{
+					id: "74307C76E55D2E7F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "020C0EAC481BCE11"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B0B46D295B4CAFB"
+				item: { count: 1, id: "simplyswords:bramblethorn" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "10B306DEB11BF877"
+			rewards: [
+				{
+					id: "086B93C19322DA18"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16C06F81E7FE1C52"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2C799CD6A2F11367"
+				item: { count: 1, id: "simplyswords:emberblade" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "00A5CB64638DD8FD"
+			rewards: [
+				{
+					id: "28B6C146144B7338"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BCF35AF64C3D8B7"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5780C090ACF66141"
+				item: { count: 1, id: "simplyswords:hearthflame" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "51DFD61B5BFA2862"
+			rewards: [
+				{
+					id: "4AC12A04966F5938"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6118EA4FB4BA39A7"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "54A57CD5EC064F59"
+				item: { count: 1, id: "simplyswords:twisted_blade" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "1047E829D4DF53FB"
+			rewards: [
+				{
+					id: "46A078B8E38AD7FC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "624DAF3AC1407475"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5B5152735F09BF66"
+				item: { count: 1, id: "simplyswords:soulkeeper" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "6B167B79AB3B92F8"
+			rewards: [
+				{
+					id: "3C2DE1B2D968816F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32F9F182AAFE7B1D"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2B4A79BAD8F5B3CD"
+				item: { count: 1, id: "simplyswords:soulstealer" }
+				type: "item"
+			}]
+			x: 12.25d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "130C715B22341D17"
+			rewards: [
+				{
+					id: "13BD508AE8790120"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CBE9963A925DED2"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "65F3C75E0A09F6EA"
+				item: { count: 1, id: "simplyswords:soulpyre" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "2AF48BB9EB683E7B"
+			rewards: [
+				{
+					id: "5AB00B9220EBAD5E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1ED61B61A6547235"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "074BFB8383092719"
+				item: { count: 1, id: "simplyswords:frostfall" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "25F5C64792CF7AAB"
+			rewards: [
+				{
+					id: "58ABDBEB14F06FFC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B5C7321896C967E"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "79A01B2339B563FE"
+				item: { count: 1, id: "simplyswords:molten_edge" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "5D1D3B65CE8E910E"
+			rewards: [
+				{
+					id: "7EEBAF65E4994834"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "64C5D07AD576B66F"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1DC8503AECA40DD8"
+				item: { count: 1, id: "simplyswords:livyatan" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "6EA05FA53271F7BB"
+			rewards: [
+				{
+					id: "1909778BA4E3C7A0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2631348BE13C2D94"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1060F8E4C33004F9"
+				item: { count: 1, id: "simplyswords:icewhisper" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "3ECBDB8C13F99B85"
+			rewards: [
+				{
+					id: "4E9D66595EE8845B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "194042991FF561E4"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "40BE1DA83F166F27"
+				item: { count: 1, id: "simplyswords:arcanethyst" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "54B0F74856B76604"
+			rewards: [
+				{
+					id: "6EBE2582E49772E7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D9638DACCBE7F60"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2CFEC52411EC63ED"
+				item: { count: 1, id: "simplyswords:thunderbrand" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "67DDE206231CD6DA"
+			rewards: [
+				{
+					id: "228B672596E2C1F0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "761A277EA194E7D6"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7AA543C4CB923774"
+				item: { count: 1, id: "simplyswords:waking_lichblade" }
+				type: "item"
+			}]
+			x: 12.25d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "7481AB62313A7CCA"
+			rewards: [
+				{
+					id: "341A90E5D42C83BC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "749FE2BA25529103"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5B24733B4EC3F8DD"
+				item: { count: 1, id: "simplyswords:shadowsting" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "54A16E03E2725818"
+			rewards: [
+				{
+					id: "16027B7A573740B6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D5F0F778536ACF3"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4BD34E2326990B90"
+				item: { count: 1, id: "simplyswords:sunfire" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "3B55F908410FFC7C"
+			rewards: [
+				{
+					id: "256804BEB1038493"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46FF08554DDE34D2"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "785EF9A1B9004491"
+				item: { count: 1, id: "simplyswords:whisperwind" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "257760F350A4C919"
+			rewards: [
+				{
+					id: "4C4541617B17A649"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D0FC2E99DE4EF96"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "25C87B067E3B189E"
+				item: { count: 1, id: "simplyswords:emberlash" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "65DE674D5C5DFE3F"
+			rewards: [
+				{
+					id: "3B5709A4FEC17AFC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "447D78A0CF3AC365"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4097EAF5B5092851"
+				item: { count: 1, id: "simplyswords:hiveheart" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "3F9B4AEC13BD566B"
+			rewards: [
+				{
+					id: "1F9CC9A7442BF369"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "043D64F7AA091991"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6B58012E98893B0F"
+				item: { count: 1, id: "simplyswords:stars_edge" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "752FAE7F0D6C31F3"
+			rewards: [
+				{
+					id: "470BFC161C85EEA9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31565B109C662BF6"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1FC2A4ED44860479"
+				item: { count: 1, id: "simplyswords:wickpiercer" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "20D7EB9880720264"
+			rewards: [
+				{
+					id: "0F202CAE1CFAF1DD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E41E9E509E88124"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5FF7B54BDA33CFB1"
+				item: { count: 1, id: "simplyswords:tempest" }
+				type: "item"
+			}]
+			x: 12.25d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "28FB84D2061367A2"
+			rewards: [
+				{
+					id: "3D6E393C1A511428"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DB6906C767C1761"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "16DCA829AD319B06"
+				item: { count: 1, id: "simplyswords:flamewind" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "3AF81AE84325A729"
+			rewards: [
+				{
+					id: "0B06F8D338C760CB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5387BB162250F8D0"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "350E4457EFE4BCE9"
+				item: { count: 1, id: "simplyswords:ribboncleaver" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "1DF48654881418D9"
+			rewards: [
+				{
+					id: "3E67E57009311F92"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E393B18996D595D"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "29284A2A1966C606"
+				item: { count: 1, id: "simplyswords:magiscythe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "1CC4D540BE5D2639"
+			rewards: [
+				{
+					id: "4D93BC5997F7AB1C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C42D987C3E0A79B"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7BE064BB1D73A5A6"
+				item: { count: 1, id: "simplyswords:enigma" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "673367204AF0A067"
+			rewards: [
+				{
+					id: "4A1A327A9F1118FA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FE53D8595B19D72"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "68EA507FAC81355C"
+				item: { count: 1, id: "simplyswords:caelestis" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "476B2DBCDB929DFA"
+			rewards: [
+				{
+					id: "7F109FF7214DABD9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00E173844F97EDAE"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "224967DF2FD783A0"
+				item: { count: 1, id: "simplyswords:the_devourer" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "246880522085128B"
+			rewards: [
+				{
+					id: "5E4B03AFDD27CC81"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EFE2AD7954366CD"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1A2653F8AFC6D481"
+				item: { count: 1, id: "simplyswords:harbinger" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6768DB54A0276EC6"]
+			hide_dependency_lines: true
+			id: "5DEF23B3E8761594"
+			rewards: [
+				{
+					id: "79B5C7D7D54DF2F2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5462EBA4B82D5376"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4F73D7264C639FF3"
+				item: { count: 1, id: "simplyswords:watcher_claymore" }
+				type: "item"
+			}]
+			x: 12.25d
+			y: 6.0d
+		}
+	]
+}

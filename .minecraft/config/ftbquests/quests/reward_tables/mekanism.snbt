@@ -3,14 +3,62 @@
 	loot_size: 1
 	order_index: 0
 	rewards: [
-		{ item: "mekanism:alloy_infused", weight: 3.0f }
-		{ item: "mekanism:alloy_reinforced", weight: 2.0f }
-		{ item: "mekanism:alloy_atomic", weight: 0.75f }
-		{ item: "mekanism:dust_steel", weight: 3.0f }
-		{ item: "mekanism:basic_control_circuit", weight: 2.0f }
-		{ item: "mekanism:advanced_control_circuit" }
-		{ item: "mekanism:elite_control_circuit", weight: 0.5f }
-		{ item: "mekanism:ultimate_control_circuit", weight: 0.1f }
+		{
+			id: "2793F248C6D19EF4"
+			item: {
+				count: 1
+				id: "mekanism:alloy_infused"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "7F503127FD862722"
+			item: {
+				count: 1
+				id: "mekanism:alloy_reinforced"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "322115CB508C6415"
+			item: {
+				count: 1
+				id: "mekanism:alloy_atomic"
+			}
+			weight: 0.75f
+		}
+		{
+			id: "34CA54B6C431BA12"
+			item: {
+				count: 1
+				id: "mekanism:dust_steel"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "041CD68CC84B0CE7"
+			item: {
+				count: 1
+				id: "mekanism:basic_control_circuit"
+			}
+			weight: 2.0f
+		}
+		{ id: "68D0B775181ADA41", item: { count: 1, id: "mekanism:advanced_control_circuit" } }
+		{
+			id: "6F18811A48CCF1F6"
+			item: {
+				count: 1
+				id: "mekanism:elite_control_circuit"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "2F21AB9626982AF1"
+			item: {
+				count: 1
+				id: "mekanism:ultimate_control_circuit"
+			}
+			weight: 0.1f
+		}
 	]
-	title: "Mekanism"
 }
