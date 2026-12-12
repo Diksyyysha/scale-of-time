@@ -264,6 +264,10 @@ ServerEvents.recipes(event => {
     'kubejs:axis_of_balance'
   ], 2000000000)
 
+  // Книга «Хроники Хрономанта»: на случай, если потерялась
+  event.shapeless(Item.of('patchouli:guide_book[patchouli:book="patchouli:chronicle"]'), ['minecraft:book', 'minecraft:clock'])
+    .id('kubejs:endgame/chronicle_book')
+
   // Сердце Алтаря: Элитный стол
   shaped(event, 'altar_heart', 'kubejs:altar_heart', [
     'G  N  G',

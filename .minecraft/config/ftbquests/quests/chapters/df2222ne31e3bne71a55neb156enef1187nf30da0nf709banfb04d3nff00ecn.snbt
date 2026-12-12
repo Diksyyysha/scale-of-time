@@ -14,23 +14,29 @@
 		{
 			dependencies: ["1D6D7DCAF5943B14"]
 			id: "246EACDB4DDFCAF0"
-			rewards: [{
-				id: "4129C8731920C43A"
-				item: {
-					components: {
-						"patchouli:book": "patchouli:chronicle"
-					}
-					count: 1
-					id: "patchouli:guide_book"
+			rewards: [
+				{
+					id: "5B3E91C04A7D2E18"
+					item: { count: 1, id: "kubejs:cracked_scales" }
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "4129C8731920C43A"
+					item: {
+						components: {
+							"patchouli:book": "patchouli:chronicle"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
 				id: "464633156EF54FAC"
-				item: { count: 1, id: "kubejs:cracked_scales" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: -4.0d

@@ -425,14 +425,6 @@
 					id: "2FE485454A888320"
 					type: "command"
 				}
-				{
-					id: "7CF7D1B745261837"
-					item: {
-						count: 1
-						id: "kubejs:cracked_scales"
-					}
-					type: "item"
-				}
 			]
 			shape: "octagon"
 			size: 3.0d
