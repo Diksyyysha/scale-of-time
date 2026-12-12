@@ -184,7 +184,7 @@
 			subtitle: "Улучшенный вырезатель"
 			tasks: [{
 				id: "710B43F0E0D8A78E"
-				item: "ae2things:advanced_inscriber"
+				item: "extendedae:ex_inscriber"
 				type: "item"
 			}]
 			x: 5.0d
@@ -273,11 +273,7 @@
 			id: "7FA47625E6053465"
 			tasks: [{
 				id: "467424C96C3BCD9A"
-				item: {
-					Count: 1b
-					id: "ae2:item_storage_cell_1k"
-					tag: { }
-				}
+				item: "ae2:item_storage_cell_1k"
 				type: "item"
 			}]
 			x: 8.0d
@@ -288,11 +284,7 @@
 			id: "24712D196410193C"
 			tasks: [{
 				id: "0CD27C6A26025473"
-				item: {
-					Count: 1b
-					id: "ae2:item_storage_cell_4k"
-					tag: { }
-				}
+				item: "ae2:item_storage_cell_4k"
 				type: "item"
 			}]
 			x: 9.0d
@@ -303,11 +295,7 @@
 			id: "70F8BE34912AA05A"
 			tasks: [{
 				id: "43A5B7D61A2CFED9"
-				item: {
-					Count: 1b
-					id: "ae2:item_storage_cell_16k"
-					tag: { }
-				}
+				item: "ae2:item_storage_cell_16k"
 				type: "item"
 			}]
 			x: 10.0d
@@ -318,11 +306,7 @@
 			id: "0149E6AA4FCC8060"
 			tasks: [{
 				id: "24A8458A2C6AE4B2"
-				item: {
-					Count: 1b
-					id: "ae2:item_storage_cell_64k"
-					tag: { }
-				}
+				item: "ae2:item_storage_cell_64k"
 				type: "item"
 			}]
 			x: 11.0d
@@ -333,11 +317,7 @@
 			id: "58B266A85876CA76"
 			tasks: [{
 				id: "46BDCB169FE1221F"
-				item: {
-					Count: 1b
-					id: "ae2:item_storage_cell_256k"
-					tag: { }
-				}
+				item: "ae2:item_storage_cell_256k"
 				type: "item"
 			}]
 			x: 12.0d
@@ -458,11 +438,7 @@
 			id: "2D5BE27579D3AEE8"
 			tasks: [{
 				id: "789E81DA006EAF83"
-				item: {
-					Count: 1b
-					id: "megacells:item_storage_cell_1m"
-					tag: { }
-				}
+				item: "megacells:item_storage_cell_1m"
 				type: "item"
 			}]
 			x: 13.0d
@@ -473,11 +449,7 @@
 			id: "42686F909937BD72"
 			tasks: [{
 				id: "711290D8E4863983"
-				item: {
-					Count: 1b
-					id: "megacells:item_storage_cell_4m"
-					tag: { }
-				}
+				item: "megacells:item_storage_cell_4m"
 				type: "item"
 			}]
 			x: 14.0d
@@ -488,11 +460,7 @@
 			id: "038D851C1E1165DA"
 			tasks: [{
 				id: "1E8019CF1617C4CF"
-				item: {
-					Count: 1b
-					id: "megacells:item_storage_cell_16m"
-					tag: { }
-				}
+				item: "megacells:item_storage_cell_16m"
 				type: "item"
 			}]
 			x: 15.0d
@@ -503,11 +471,7 @@
 			id: "5516865DD880DE3E"
 			tasks: [{
 				id: "4DE9BCC65BB44F39"
-				item: {
-					Count: 1b
-					id: "megacells:item_storage_cell_64m"
-					tag: { }
-				}
+				item: "megacells:item_storage_cell_64m"
 				type: "item"
 			}]
 			x: 16.0d
@@ -518,11 +482,7 @@
 			id: "5E17200C72A03943"
 			tasks: [{
 				id: "5430A3A250F4A119"
-				item: {
-					Count: 1b
-					id: "megacells:item_storage_cell_256m"
-					tag: { }
-				}
+				item: "megacells:item_storage_cell_256m"
 				type: "item"
 			}]
 			x: 17.0d

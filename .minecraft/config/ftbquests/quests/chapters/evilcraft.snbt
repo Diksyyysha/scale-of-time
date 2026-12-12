@@ -313,24 +313,7 @@
 			rewards: [
 				{
 					id: "0B31270AAD83F04B"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 5000
-							}
-						}
-						id: "evilcraft:blood_extractor"
-						tag: {
-							Fluid: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-							}
-							capacity: 5000
-						}
-					}
+					item: "evilcraft:blood_extractor"
 					type: "item"
 				}
 				{
@@ -342,24 +325,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "3DCF9B950A836935"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 5000
-						}
-					}
-					id: "evilcraft:blood_extractor"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 5000
-					}
-				}
+				item: "evilcraft:blood_extractor"
 				type: "item"
 			}]
 			title: "&aСбор&r &cКрови&r"
@@ -392,14 +358,7 @@
 				}
 				{
 					id: "22E342DF7C9197A7"
-					item: {
-						Count: 1b
-						id: "evilcraft:weather_container"
-						tag: {
-							weather: "EMPTY"
-						}
-					}
-					match_nbt: false
+					item: "evilcraft:weather_container"
 					type: "item"
 				}
 			]
@@ -491,18 +450,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "0BE59456FB7744CE"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 10000
-						}
-					}
-					id: "evilcraft:blood_infuser"
-					tag: { }
-				}
+				item: "evilcraft:blood_infuser"
 				type: "item"
 			}]
 			title: "&cКровавый наполнитель&r"
@@ -612,24 +560,7 @@
 			}]
 			tasks: [{
 				id: "45053D11D2454483"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 10000
-						}
-					}
-					id: "evilcraft:blood_chest"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 10000
-					}
-				}
+				item: "evilcraft:blood_chest"
 				type: "item"
 			}]
 			title: "Ремонт инструментов с помощью &cКрови&r"
@@ -654,24 +585,7 @@
 			tasks: [
 				{
 					id: "5C748C6F62DC11FF"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 3000
-							}
-						}
-						id: "evilcraft:purifier"
-						tag: {
-							Fluid: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-							}
-							capacity: 3000
-						}
-					}
+					item: "evilcraft:purifier"
 					type: "item"
 				}
 				{
@@ -873,24 +787,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "7FAA4F7F27A63395"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 16000
-						}
-					}
-					id: "evilcraft:dark_tank"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 16000
-					}
-				}
+				item: "evilcraft:dark_tank"
 				type: "item"
 			}]
 			title: "&aХранение&r &cЖидкостей&r"
@@ -922,23 +819,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "56C5BE8015C28FBC"
-				item: {
-					Count: 1b
-					id: "evilcraft:vengeance_pickaxe"
-					tag: {
-						Damage: 0
-						Enchantments: [
-							{
-								id: "evilcraft:vengeance"
-								lvl: 3s
-							}
-							{
-								id: "minecraft:fortune"
-								lvl: 5s
-							}
-						]
-					}
-				}
+				item: "evilcraft:vengeance_pickaxe"
 				type: "item"
 			}]
 			title: "Мстительная кирка"
@@ -994,18 +875,7 @@
 				}
 				{
 					id: "3CAAC4AF810BF534"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 10000
-							}
-						}
-						id: "evilcraft:spirit_furnace"
-						tag: { }
-					}
+					item: "evilcraft:spirit_furnace"
 					type: "item"
 				}
 			]
@@ -1071,25 +941,7 @@
 			tasks: [
 				{
 					id: "685A188F7C39BE43"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 10000
-							}
-						}
-						id: "evilcraft:colossal_blood_chest"
-						tag: {
-							Fluid: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-							}
-							capacity: 10000
-						}
-					}
-					match_nbt: false
+					item: "evilcraft:colossal_blood_chest"
 					type: "item"
 				}
 				{
@@ -1122,18 +974,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "4D297E4145C19440"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 10000
-						}
-					}
-					id: "evilcraft:spirit_reanimator"
-					tag: { }
-				}
+				item: "evilcraft:spirit_reanimator"
 				type: "item"
 			}]
 			title: "&aСоздание&r &9Яиц Призива&r"
@@ -1161,24 +1002,7 @@
 			subtitle: "A Reusable Ender Pearl"
 			tasks: [{
 				id: "20878EDDDF0C77DA"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 1000
-						}
-					}
-					id: "evilcraft:blood_pearl_of_teleportation"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 1000
-					}
-				}
+				item: "evilcraft:blood_pearl_of_teleportation"
 				type: "item"
 			}]
 			x: 12.0d
@@ -1205,24 +1029,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "40BB2C59D2A857BF"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 4000
-						}
-					}
-					id: "evilcraft:mace_of_distortion"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 4000
-					}
-				}
+				item: "evilcraft:mace_of_distortion"
 				type: "item"
 			}]
 			x: 12.0d
@@ -1255,46 +1062,12 @@
 			tasks: [
 				{
 					id: "7E84245939CD98B9"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 1000
-							}
-						}
-						id: "evilcraft:kineticator"
-						tag: {
-							Fluid: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-							}
-							capacity: 1000
-						}
-					}
+					item: "evilcraft:kineticator"
 					type: "item"
 				}
 				{
 					id: "7974BA01706F695D"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 1000
-							}
-						}
-						id: "evilcraft:kineticator_repelling"
-						tag: {
-							Fluid: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-							}
-							capacity: 1000
-						}
-					}
+					item: "evilcraft:kineticator_repelling"
 					type: "item"
 				}
 			]
@@ -1322,24 +1095,7 @@
 			subtitle: "Summons Zombies"
 			tasks: [{
 				id: "73E9DB8434DF6236"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 10000
-						}
-					}
-					id: "evilcraft:necromancer_staff"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 10000
-					}
-				}
+				item: "evilcraft:necromancer_staff"
 				type: "item"
 			}]
 			x: 12.0d
@@ -1366,24 +1122,7 @@
 			subtitle: "Removes Bad Potion Effects"
 			tasks: [{
 				id: "40CA543BAAC1182D"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 5000
-						}
-					}
-					id: "evilcraft:invigorating_pendant"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 5000
-					}
-				}
+				item: "evilcraft:invigorating_pendant"
 				type: "item"
 			}]
 			x: 11.5d
@@ -1440,24 +1179,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "5DA025E8807292CC"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 10000
-						}
-					}
-					id: "evilcraft:flesh_rejuvenated"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 10000
-					}
-				}
+				item: "evilcraft:flesh_rejuvenated"
 				type: "item"
 			}]
 			x: 12.0d
@@ -1485,25 +1207,7 @@
 			subtitle: "Applies Potion Effects"
 			tasks: [{
 				id: "02AD6938B2B14996"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 5000
-						}
-					}
-					id: "evilcraft:primed_pendant"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 5000
-						inventoryItem: [ ]
-					}
-				}
+				item: "evilcraft:primed_pendant"
 				type: "item"
 			}]
 			x: 12.5d
@@ -1530,24 +1234,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "2789A057B859F93B"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 4000
-						}
-					}
-					id: "evilcraft:mace_of_destruction"
-					tag: {
-						Fluid: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-						}
-						capacity: 4000
-					}
-				}
+				item: "evilcraft:mace_of_destruction"
 				type: "item"
 			}]
 			x: 11.5d
@@ -1570,14 +1257,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "743506EBB76A0B12"
-				item: {
-					Count: 1b
-					id: "evilcraft:spikey_claws"
-					tag: {
-						Damage: 0
-					}
-				}
-				match_nbt: false
+				item: "evilcraft:spikey_claws"
 				type: "item"
 			}]
 			title: "&aОстрые &cКогти"
@@ -1618,22 +1298,7 @@
 			tasks: [{
 				count: 2L
 				id: "3C8168A55ACA86A3"
-				item: {
-					Count: 1b
-					ForgeCaps: {
-						Parent: {
-							Amount: 0
-							FluidName: "minecraft:empty"
-							capacity: 4000
-						}
-					}
-					id: "evilcraft:entangled_chalice"
-					tag: {
-						capacity: 4000
-						tankID: "creative"
-					}
-				}
-				match_nbt: false
+				item: "evilcraft:entangled_chalice"
 				type: "item"
 			}]
 			title: "&dEntangled Chalice&r"
@@ -1730,13 +1395,13 @@
 				{
 					id: "747D85AFC2E37B49"
 					item: {
-						Count: 1b
-						id: "evilcraft:weather_container"
-						tag: {
-							weather: "RAIN"
+						components: {
+							"evilcraft:weather_container_type": "RAIN"
 						}
+						count: 1
+						id: "evilcraft:weather_container"
 					}
-					match_nbt: true
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -1780,13 +1445,13 @@
 				{
 					id: "45941C8F87F92114"
 					item: {
-						Count: 1b
-						id: "evilcraft:weather_container"
-						tag: {
-							weather: "LIGHTNING"
+						components: {
+							"evilcraft:weather_container_type": "LIGHTNING"
 						}
+						count: 1
+						id: "evilcraft:weather_container"
 					}
-					match_nbt: true
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -1825,50 +1490,7 @@
 			tasks: [
 				{
 					id: "529AF6004FE7819C"
-					item: {
-						Count: 1b
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									ForgeCaps: {
-										Parent: {
-											Amount: 0
-											FluidName: "minecraft:empty"
-											capacity: 10000
-										}
-									}
-									id: "evilcraft:sanguinary_pedestal_0"
-									tag: {
-										Fluid: {
-											Amount: 0
-											FluidName: "minecraft:empty"
-										}
-										capacity: 10000
-									}
-								}
-								{
-									Count: 1b
-									ForgeCaps: {
-										Parent: {
-											Amount: 0
-											FluidName: "minecraft:empty"
-											capacity: 10000
-										}
-									}
-									id: "evilcraft:sanguinary_pedestal_1"
-									tag: {
-										Fluid: {
-											Amount: 0
-											FluidName: "minecraft:empty"
-										}
-										capacity: 10000
-									}
-								}
-							]
-						}
-					}
+					item: "evilcraft:sanguinary_pedestal_0"
 					title: "Sanguinary Pedestal"
 					type: "item"
 				}
@@ -1905,7 +1527,6 @@
 			tasks: [{
 				id: "19C973A3F42D631C"
 				item: "evilcraft:flesh_humanoid"
-				match_nbt: false
 				type: "item"
 			}]
 			x: 11.0d
@@ -1964,17 +1585,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "19AAADDD210A2AF9"
-				item: {
-					Count: 1b
-					id: "evilcraft:vein_sword"
-					tag: {
-						Damage: 0
-						Enchantments: [{
-							id: "minecraft:looting"
-							lvl: 2s
-						}]
-					}
-				}
+				item: "evilcraft:vein_sword"
 				type: "item"
 			}]
 			title: "Венозный мечь"
@@ -1990,24 +1601,7 @@
 				""
 				"Чтобы создать метлу, просто поместите каждую часть на верстак. Для правильной работы метлы потребуется кровь."
 			]
-			icon: {
-				Count: 1b
-				ForgeCaps: {
-					Parent: {
-						Amount: 10000
-						FluidName: "evilcraft:blood"
-						capacity: 10000
-					}
-				}
-				id: "evilcraft:broom"
-				tag: {
-					Fluid: {
-						Amount: 10000
-						FluidName: "evilcraft:blood"
-					}
-					capacity: 10000
-				}
-			}
+			icon: "evilcraft:broom"
 			id: "28BF66D1B8CD4D44"
 			rewards: [
 				{
@@ -2029,87 +1623,42 @@
 				{
 					id: "73427CBDD811273E"
 					item: {
-						Count: 1b
-						id: "evilcraft:broom_part"
-						tag: {
-							broom_parts_tag: ["evilcraft:rod_bare"]
+						components: {
+							"evilcraft:broom_parts": ["evilcraft:rod_bare"]
 						}
+						count: 1
+						id: "evilcraft:broom_part"
 					}
-					match_nbt: true
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
 					id: "499D24D1F87BF794"
 					item: {
-						Count: 1b
-						id: "evilcraft:broom_part"
-						tag: {
-							broom_parts_tag: ["evilcraft:brush_bare"]
+						components: {
+							"evilcraft:broom_parts": ["evilcraft:brush_bare"]
 						}
+						count: 1
+						id: "evilcraft:broom_part"
 					}
-					match_nbt: true
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
 					id: "2148DCC201648C0A"
 					item: {
-						Count: 1b
-						id: "evilcraft:broom_part"
-						tag: {
-							broom_parts_tag: ["evilcraft:cap_bare"]
+						components: {
+							"evilcraft:broom_parts": ["evilcraft:cap_bare"]
 						}
+						count: 1
+						id: "evilcraft:broom_part"
 					}
-					match_nbt: true
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
 					id: "1E0F142EBB4085FF"
-					item: {
-						Count: 1b
-						ForgeCaps: {
-							Parent: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-								capacity: 10000
-							}
-						}
-						id: "evilcraft:broom"
-						tag: {
-							Fluid: {
-								Amount: 0
-								FluidName: "minecraft:empty"
-							}
-							broom_modifiers_tag: [
-								{
-									id: "evilcraft:acceleration"
-									value: 0.0f
-								}
-								{
-									id: "evilcraft:modifier_count"
-									value: 0.0f
-								}
-								{
-									id: "evilcraft:maneuverability"
-									value: 0.0f
-								}
-								{
-									id: "evilcraft:speed"
-									value: 0.0f
-								}
-								{
-									id: "evilcraft:levitation"
-									value: 0.0f
-								}
-							]
-							broom_parts_tag: [
-								"evilcraft:brush_bare"
-								"evilcraft:cap_bare"
-								"evilcraft:rod_bare"
-							]
-							capacity: 10000
-						}
-					}
-					match_nbt: false
+					item: "evilcraft:broom"
 					type: "item"
 				}
 			]

@@ -9,24 +9,7 @@
 		{ count: 4, item: "evilcraft:hardened_blood_shard" }
 		{ count: 4, item: "evilcraft:dark_gem_crushed", weight: 1.5f }
 		{
-			item: {
-				Count: 1b
-				ForgeCaps: {
-					Parent: {
-						Amount: 0
-						FluidName: "minecraft:empty"
-						capacity: 16000
-					}
-				}
-				id: "evilcraft:dark_tank"
-				tag: {
-					Fluid: {
-						Amount: 0
-						FluidName: "minecraft:empty"
-					}
-					capacity: 16000
-				}
-			}
+			item: "evilcraft:dark_tank"
 		}
 		{ item: "evilcraft:blood_orb_empty" }
 		{ item: "evilcraft:garmonbozia", weight: 0.091f }

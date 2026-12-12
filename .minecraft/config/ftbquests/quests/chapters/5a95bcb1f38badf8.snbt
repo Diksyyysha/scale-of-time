@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: "octagon"
-	filename: "5A95BCB1F38BADF8"
+	filename: "5a95bcb1f38badf8"
 	group: ""
 	icon: "kubejs:scale_of_time"
 	id: "5A95BCB1F38BADF8"
@@ -25,7 +25,7 @@
 			dev: false
 			height: 5.0d
 			hover: [ ]
-			image: "enigmaticlegacy:items/storage_crystal"
+			image: "enigmaticlegacyplus:item/storage_crystal"
 			rotation: 0.0d
 			width: 5.0d
 			x: -0.2d
@@ -586,45 +586,37 @@
 				{
 					id: "7D8E38BE037BF3F6"
 					item: {
-						Count: 1b
-						id: "evilcraft:flesh_humanoid"
-						tag: {
-							Id: [I;
-								329510678
-								-824491978
-								-1701993276
-								1073641301
-							]
-							Name: "D1kyyysha"
-							Properties: {
-								textures: [{
-									Value: "ewogICJ0aW1lc3RhbXAiIDogMTczNjI3ODExNDUxMSwKICAicHJvZmlsZUlkIiA6ICIxM2EzZWYxNmNlZGI0MDM2OWE4ZGE0YzQzZmZlNzc1NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEMWt5eXlzaGEiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWYyYjM1M2I5MzA5NTRlOTYxNWIwOGI4NGRkZGZlMjUxNDMyYWNmOGFlN2Y5MTY5MTgzYTE3NjVmYWQ2MzJmNSIKICAgIH0KICB9Cn0="
+						components: {
+							"minecraft:profile": {
+								id: [I; 329510678, -824491978, -1701993276, 1073641301]
+								name: "D1kyyysha"
+								properties: [{
+									name: "textures"
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTczNjI3ODExNDUxMSwKICAicHJvZmlsZUlkIiA6ICIxM2EzZWYxNmNlZGI0MDM2OWE4ZGE0YzQzZmZlNzc1NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEMWt5eXlzaGEiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWYyYjM1M2I5MzA5NTRlOTYxNWIwOGI4NGRkZGZlMjUxNDMyYWNmOGFlN2Y5MTY5MTgzYTE3NjVmYWQ2MzJmNSIKICAgIH0KICB9Cn0="
 								}]
 							}
 						}
+						count: 1
+						id: "evilcraft:flesh_humanoid"
 					}
 					type: "item"
 				}
 				{
 					id: "495EBCA6094EAB94"
 					item: {
-						Count: 1b
-						id: "evilcraft:flesh_humanoid"
-						tag: {
-							Id: [I;
-								-1348492847
-								-623423865
-								-1206326589
-								1991955133
-							]
-							Name: "X1kkan"
-							Properties: {
-								textures: [{
-									Signature: "ahhwoUqeQ6pAwYmSonF/UjtzGFXiwxMDAUBCzLgMX7AZ+4hixKKLZbNCsCHkRpkgmZDk2Sd6cmgXTdRAmpmgXy0Q18PSxUO/MQZ5liex9AEDtEi4GI45jPQ+2fs3M1QURhI524gB3aRsjITsJg62hYRwhfAYAuZNHMzRci8o3tVBLUJzKWHBPTMFeQukerJG9pR4XbOPiI4D/iOxliJ9aVfuPoF/Dm/yxSvJ19gzqiwD5+KvDdQ0WjapMa75tNx5mxMxzf4lLgEGil+JmVEzcOMcMtR83ckMAOND2ffnrZ9B74K82EsakcbRiX/5uhu6ib9YIXA5CDRpg9WkdMwhl4oskotJpYa1Dlh+zlFh2Gax4Oqky4xnEJUZgaSqwzrraW8N7Q1B2RGhYS7jKpFBnGVpHMmtteXQZrcKbROuSl/pUrCWCktFYbA9Z8kZDBWPZMAZPfek2tdJpU9y7XoqaYHynKa5hJOmwlLBk9OxRh1mi5AxPCZ4GdhIlEHiRrkaqQvgoo4VHVXgy3ntUJRdERh+tbKESDk+GI+YqqOwkpNLm1i2rVCe038z2Yd7MG9Twd8vnJXssunWHgemkk0TrNLivJIppksYIf/qKHt6IbVeIJJBoGVcrZWA04gxkY1Hu/RBRs1vBDva57Inur4vHR1IZURm+YTDhJmXHuLcBxw="
-									Value: "ewogICJ0aW1lc3RhbXAiIDogMTczNjI3ODIwMDE0MywKICAicHJvZmlsZUlkIiA6ICJhZjlmYTFkMWRhZDc0ZTg3YjgxOGVhYzM3NmJhZDJiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJYMWtrYW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDljN2QyYjRmMGY0NDc4MWEwZWUwZTdlZjRjMjNhYzAwNmU5MTllN2U5Nzg2ZjVjMTM5NDdlNTQyMzU5NTRjMyIKICAgIH0KICB9Cn0="
+						components: {
+							"minecraft:profile": {
+								id: [I; -1348492847, -623423865, -1206326589, 1991955133]
+								name: "X1kkan"
+								properties: [{
+									name: "textures"
+									signature: "ahhwoUqeQ6pAwYmSonF/UjtzGFXiwxMDAUBCzLgMX7AZ+4hixKKLZbNCsCHkRpkgmZDk2Sd6cmgXTdRAmpmgXy0Q18PSxUO/MQZ5liex9AEDtEi4GI45jPQ+2fs3M1QURhI524gB3aRsjITsJg62hYRwhfAYAuZNHMzRci8o3tVBLUJzKWHBPTMFeQukerJG9pR4XbOPiI4D/iOxliJ9aVfuPoF/Dm/yxSvJ19gzqiwD5+KvDdQ0WjapMa75tNx5mxMxzf4lLgEGil+JmVEzcOMcMtR83ckMAOND2ffnrZ9B74K82EsakcbRiX/5uhu6ib9YIXA5CDRpg9WkdMwhl4oskotJpYa1Dlh+zlFh2Gax4Oqky4xnEJUZgaSqwzrraW8N7Q1B2RGhYS7jKpFBnGVpHMmtteXQZrcKbROuSl/pUrCWCktFYbA9Z8kZDBWPZMAZPfek2tdJpU9y7XoqaYHynKa5hJOmwlLBk9OxRh1mi5AxPCZ4GdhIlEHiRrkaqQvgoo4VHVXgy3ntUJRdERh+tbKESDk+GI+YqqOwkpNLm1i2rVCe038z2Yd7MG9Twd8vnJXssunWHgemkk0TrNLivJIppksYIf/qKHt6IbVeIJJBoGVcrZWA04gxkY1Hu/RBRs1vBDva57Inur4vHR1IZURm+YTDhJmXHuLcBxw="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTczNjI3ODIwMDE0MywKICAicHJvZmlsZUlkIiA6ICJhZjlmYTFkMWRhZDc0ZTg3YjgxOGVhYzM3NmJhZDJiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJYMWtrYW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDljN2QyYjRmMGY0NDc4MWEwZWUwZTdlZjRjMjNhYzAwNmU5MTllN2U5Nzg2ZjVjMTM5NDdlNTQyMzU5NTRjMyIKICAgIH0KICB9Cn0="
 								}]
 							}
 						}
+						count: 1
+						id: "evilcraft:flesh_humanoid"
 					}
 					type: "item"
 				}

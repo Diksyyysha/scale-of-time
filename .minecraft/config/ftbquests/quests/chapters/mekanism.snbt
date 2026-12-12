@@ -24,7 +24,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/advanced/enriching/front_active"
+			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 12.0d
@@ -36,7 +36,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/basic/enriching/front_active"
+			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 11.0d
@@ -48,7 +48,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/elite/enriching/front_active"
+			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 13.0d
@@ -60,7 +60,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/ultimate/enriching/front_active"
+			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 14.0d
@@ -84,7 +84,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/basic/crushing/front_active"
+			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 11.0d
@@ -96,7 +96,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/advanced/crushing/front_active"
+			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 12.0d
@@ -108,7 +108,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/elite/crushing/front_active"
+			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 13.0d
@@ -120,7 +120,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/ultimate/crushing/front_active"
+			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 14.0d
@@ -144,7 +144,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/advanced/smelting/front_active"
+			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 12.0d
@@ -156,7 +156,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/basic/smelting/front_active"
+			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 11.0d
@@ -168,7 +168,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/elite/smelting/front_active"
+			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 13.0d
@@ -180,7 +180,7 @@
 			dev: false
 			height: 1.0d
 			hover: [ ]
-			image: "mekanism:block/factory/ultimate/smelting/front_active"
+			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
 			x: 14.0d
@@ -833,105 +833,6 @@
 			}]
 			x: 7.5d
 			y: 2.0d
-		}
-		{
-			dependencies: [
-				"2958B9165F6C25DC"
-				"48ABA494CA8A47AC"
-			]
-			hide_dependency_lines: true
-			id: "7160E63819B366F4"
-			tasks: [{
-				id: "17E7B9DAA37D73DA"
-				item: "mekaevolution:absolute_control_circuit"
-				type: "item"
-			}]
-			x: 9.0d
-			y: -3.75d
-		}
-		{
-			dependencies: [
-				"7160E63819B366F4"
-				"17E7B9DAA37D73DA"
-			]
-			id: "296D4A1D278F4880"
-			tasks: [{
-				id: "59487E8BC0EF2C3A"
-				item: "mekaevolution:supreme_control_circuit"
-				type: "item"
-			}]
-			x: 10.5d
-			y: -3.75d
-		}
-		{
-			dependencies: [
-				"296D4A1D278F4880"
-				"59487E8BC0EF2C3A"
-			]
-			hide_dependency_lines: false
-			id: "6E1A26223D9017B0"
-			rewards: [
-				{
-					id: "46BBF59054156363"
-					type: "xp"
-					xp: 500
-				}
-				{
-					exclude_from_claim_all: true
-					id: "2D51BCFB464A6773"
-					table_id: 573058633436694511L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "0FE65DA497F9070D"
-				item: "mekaevolution:cosmic_control_circuit"
-				type: "item"
-			}]
-			x: 12.0d
-			y: -3.75d
-		}
-		{
-			dependencies: [
-				"6E1A26223D9017B0"
-				"0FE65DA497F9070D"
-			]
-			id: "3F02EE91EB315A4C"
-			optional: true
-			rewards: [
-				{
-					id: "085896FC05AD5F2D"
-					type: "xp"
-					xp: 1000
-				}
-				{
-					exclude_from_claim_all: true
-					id: "7FC927D00743DDD6"
-					table_id: 7992819604570304882L
-					type: "random"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "69722337E2790DDA"
-					table_id: 2806461768677942413L
-					type: "random"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "03F0A9B3BD002F50"
-					table_id: 573058633436694511L
-					type: "choice"
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [{
-				id: "4CCAC1C3AC17D819"
-				item: "mekaevolution:infinite_control_circuit"
-				type: "item"
-			}]
-			x: 14.25d
-			y: -3.75d
 		}
 	]
 	title: "&#22FF1F&nM&#2CDB3F&ne&#35B65F&nk&#3F927F&na&#496D9F&nn&#5349BF&ni&#5C24DF&ns&#6600FF&nm"

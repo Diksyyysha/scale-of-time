@@ -5,16 +5,13 @@
 	rewards: [
 		{
 			item: {
-				Count: 1b
-				id: "mekanism:configurator"
-				tag: {
-					mekData: {
-						EnergyContainers: [{
-							Container: 0b
-							stored: "60000"
-						}]
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L; 60000L]
 					}
 				}
+				count: 1
+				id: "mekanism:configurator"
 			}
 		}
 		{ item: "mekanism:gauge_dropper" }
@@ -24,30 +21,24 @@
 		{ item: "mekanism:ultimate_tier_installer", weight: 0.2f }
 		{
 			item: {
-				Count: 1b
-				id: "mekanism:seismic_reader"
-				tag: {
-					mekData: {
-						EnergyContainers: [{
-							Container: 0b
-							stored: "12000"
-						}]
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L; 12000L]
 					}
 				}
+				count: 1
+				id: "mekanism:seismic_reader"
 			}
 		}
 		{
 			item: {
-				Count: 1b
-				id: "mekanism:energy_tablet"
-				tag: {
-					mekData: {
-						EnergyContainers: [{
-							Container: 0b
-							stored: "1000000"
-						}]
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L; 1000000L]
 					}
 				}
+				count: 1
+				id: "mekanism:energy_tablet"
 			}
 		}
 		{ item: "mekanism:enriched_carbon" }
@@ -58,16 +49,13 @@
 		{ item: "mekanism:enriched_tin" }
 		{
 			item: {
-				Count: 1b
-				id: "mekanism:seismic_reader"
-				tag: {
-					mekData: {
-						EnergyContainers: [{
-							Container: 0b
-							stored: "12000"
-						}]
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L; 12000L]
 					}
 				}
+				count: 1
+				id: "mekanism:seismic_reader"
 			}
 		}
 		{ count: 4, item: "mekanism:upgrade_speed" }

@@ -11,7 +11,7 @@
 		dev: false
 		height: 1.0d
 		hover: [ ]
-		image: "ars_nouveau:blocks/manabloom/stage4"
+		image: "ars_nouveau:block/manabloom/stage4"
 		rotation: 0.0d
 		width: 1.0d
 		x: 18.0d
@@ -898,7 +898,7 @@
 			}]
 			tasks: [{
 				id: "3C7693110B7AB29E"
-				item: "ars_elemental:glyph_curved_projectile"
+				item: "ars_elemental:glyph_arc_projectile"
 				type: "item"
 			}]
 			x: 2.0d
@@ -1471,7 +1471,7 @@
 			}]
 			tasks: [{
 				id: "5CD9B971C40C911A"
-				item: "ars_nouveau:burst"
+				item: "ars_nouveau:glyph_burst"
 				type: "item"
 			}]
 			x: 6.0d
@@ -1998,23 +1998,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["1942EB13C94BB458"]
-			id: "6547200E7CA5E7C5"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "224ED221BC0FF753"
-				table_id: 3890329570033458412L
-				type: "random"
-			}]
-			tasks: [{
-				id: "66945CD7121E8D6B"
-				item: "ars_elemental:anima_essence"
-				type: "item"
-			}]
-			x: 7.0d
-			y: -1.5d
-		}
-		{
 			dependencies: ["141440E7A1D1B25B"]
 			description: [" Позволяет привязаться к любой точке мира с помощью комбинации Shift + ПКМ, а затем мгновенно телепортироваться к ней из любого места, потратив сам свиток."]
 			id: "0E2269C7178D613D"
@@ -2026,11 +2009,7 @@
 			}]
 			tasks: [{
 				id: "14018DBF6A8A4076"
-				item: {
-					Count: 1b
-					id: "ars_nouveau:warp_scroll"
-					tag: { }
-				}
+				item: "ars_nouveau:warp_scroll"
 				type: "item"
 			}]
 			x: 13.5d
@@ -2051,11 +2030,7 @@
 			}]
 			tasks: [{
 				id: "6A8BE490EE882781"
-				item: {
-					Count: 1b
-					id: "ars_nouveau:stable_warp_scroll"
-					tag: { }
-				}
+				item: "ars_nouveau:stable_warp_scroll"
 				type: "item"
 			}]
 			x: 13.0d
@@ -2073,46 +2048,22 @@
 			tasks: [
 				{
 					id: "359AD635EDC411D9"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:arcanist_hood"
 					type: "item"
 				}
 				{
 					id: "3421515238DBDB29"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:arcanist_robes"
 					type: "item"
 				}
 				{
 					id: "36CC6F61826229C5"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:arcanist_leggings"
 					type: "item"
 				}
 				{
 					id: "5AB23327CA6D5BF0"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:arcanist_boots"
 					type: "item"
 				}
 			]
@@ -2132,46 +2083,22 @@
 			tasks: [
 				{
 					id: "074F84A239697E13"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:sorcerer_hood"
 					type: "item"
 				}
 				{
 					id: "48634B5944442143"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:sorcerer_robes"
 					type: "item"
 				}
 				{
 					id: "43F073DA2B3D9F4C"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:sorcerer_leggings"
 					type: "item"
 				}
 				{
 					id: "6889E1725FD88FA6"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:sorcerer_boots"
 					type: "item"
 				}
 			]
@@ -2191,46 +2118,22 @@
 			tasks: [
 				{
 					id: "2CC0152E27E96BD5"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_hood"
 					type: "item"
 				}
 				{
 					id: "47C7D5317C743959"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_robes"
 					type: "item"
 				}
 				{
 					id: "4B09E64680FD7BE2"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_leggings"
 					type: "item"
 				}
 				{
 					id: "735685F94F637F50"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_boots"
 					type: "item"
 				}
 			]
@@ -2276,46 +2179,22 @@
 			tasks: [
 				{
 					id: "12559C284B980A3B"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:fire_hat"
 					type: "item"
 				}
 				{
 					id: "201AD063833855C9"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:fire_robes"
 					type: "item"
 				}
 				{
 					id: "13F5902053A4A9B9"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:fire_leggings"
 					type: "item"
 				}
 				{
 					id: "5C24CB48D4BE501C"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:fire_boots"
 					type: "item"
 				}
 			]
@@ -2337,46 +2216,22 @@
 			tasks: [
 				{
 					id: "37E2CC7A76E97495"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:air_hat"
 					type: "item"
 				}
 				{
 					id: "1DD89EC6C40A57A7"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:air_robes"
 					type: "item"
 				}
 				{
 					id: "7124518D3E35DF08"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:air_leggings"
 					type: "item"
 				}
 				{
 					id: "53DC8B8FDAFC7F45"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:air_boots"
 					type: "item"
 				}
 			]
@@ -2398,46 +2253,22 @@
 			tasks: [
 				{
 					id: "2D5E5246AE84C2CA"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:earth_hat"
 					type: "item"
 				}
 				{
 					id: "33CAC36C1A3CF0DC"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:earth_robes"
 					type: "item"
 				}
 				{
 					id: "25F246493F982DEF"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:earth_leggings"
 					type: "item"
 				}
 				{
 					id: "4A79AB90F64A6BFA"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:earth_boots"
 					type: "item"
 				}
 			]
@@ -2459,46 +2290,22 @@
 			tasks: [
 				{
 					id: "294CA493D1C83DC9"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:aqua_hat"
 					type: "item"
 				}
 				{
 					id: "4760957D1202F320"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:aqua_robes"
 					type: "item"
 				}
 				{
 					id: "78CA480A97761DA0"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:aqua_leggings"
 					type: "item"
 				}
 				{
 					id: "2CA345252CD6D0E0"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_elemental:aqua_boots"
 					type: "item"
 				}
 			]
@@ -2633,11 +2440,7 @@
 			}]
 			tasks: [{
 				id: "700542C1D3B4ECD4"
-				item: {
-					Count: 1b
-					id: "ars_nouveau:dominion_wand"
-					tag: { }
-				}
+				item: "ars_nouveau:dominion_wand"
 				type: "item"
 			}]
 			x: 18.0d
@@ -2678,7 +2481,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["6547200E7CA5E7C5"]
+			dependencies: ["1942EB13C94BB458"]
 			id: "6597962650E25036"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3270,7 +3073,7 @@
 			id: "554B1DBF56D1E32F"
 			tasks: [{
 				id: "31A949DB32D2606B"
-				item: "ars_nouveau:blaze_fiber"
+				item: "ars_nouveau:magebloom_fiber"
 				type: "item"
 			}]
 			x: 19.5d

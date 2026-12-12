@@ -9,41 +9,20 @@
 	drop_loot_crates: true
 	emergency_items: [
 		{ Count: 1b, id: "minecraft:recovery_compass" }
-		{ Count: 1b, id: "enigmaticlegacy:the_acknowledgment" }
+		{ Count: 1b, id: "enigmaticlegacyplus:the_acknowledgment" }
 		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
-				"patchouli:book": "parcool:parcool_guide"
-			}
-		}
-		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
+			components: {
 				"patchouli:book": "extendedcrafting:guide"
 			}
+			count: 1
+			id: "patchouli:guide_book"
 		}
 		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
-				"patchouli:book": "thermal:guidebook"
-			}
-		}
-		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
-				"patchouli:book": "simplyswords:runic_grimoire"
-			}
-		}
-		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
+			components: {
 				"patchouli:book": "industrialforegoing:industrial_foregoing"
 			}
+			count: 1
+			id: "patchouli:guide_book"
 		}
 		{ Count: 1b, id: "ars_nouveau:worn_notebook" }
 		{ Count: 1b, id: "minecraft:cooked_porkchop" }

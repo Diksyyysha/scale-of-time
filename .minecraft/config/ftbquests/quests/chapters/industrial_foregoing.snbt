@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "industrial_foregoing"
 	group: "54209D604C333018"
-	icon: "industrialforegoing:common_black_hole_unit"
+	icon: "industrialforegoing:dissolution_chamber"
 	id: "193F91842D2ED7D9"
 	order_index: 6
 	quest_links: [ ]
@@ -11,11 +11,11 @@
 		{
 			description: ["Добро пожаловать в &aIndustrial Foregoing&f!"]
 			icon: {
-				Count: 1b
-				id: "patchouli:guide_book"
-				tag: {
+				components: {
 					"patchouli:book": "industrialforegoing:industrial_foregoing"
 				}
+				count: 1
+				id: "patchouli:guide_book"
 			}
 			id: "55820773BDD5319D"
 			rewards: [{
@@ -145,41 +145,16 @@
 				count: 2
 				id: "6D991DABAE36FE01"
 				item: {
-					Count: 1b
-					id: "mekanism:basic_fluid_tank"
-					tag: {
-						BlockEntityTag: {
-							FluidTanks: [{
-								Tank: 0b
-								stored: {
-									Amount: 14000
-									FluidName: "industrialforegoing:latex"
-								}
+					components: {
+						"mekanism:fluids": {
+							fluid_tanks: [{
+								amount: 14000
+								id: "industrialforegoing:latex"
 							}]
-							ForgeCaps: { }
-							Items: [ ]
-							activeState: 0b
-							currentRedstone: 15
-							editMode: 0
-							id: "mekanism:basic_fluid_tank"
-							redstone: 0b
-							updateDelay: 0
-						}
-						display: {
-							Lore: ["\"(+NBT)\""]
-						}
-						mekData: {
-							FluidTanks: [{
-								Tank: 0b
-								stored: {
-									Amount: 14000
-									FluidName: "industrialforegoing:latex"
-								}
-							}]
-							Items: [ ]
-							securityMode: 0
 						}
 					}
+					count: 1
+					id: "mekanism:basic_fluid_tank"
 				}
 				type: "item"
 			}]
@@ -227,30 +202,6 @@
 		}
 		{
 			dependencies: ["690CFF61CE787D43"]
-			id: "163BEB03C415E187"
-			rewards: [{
-				id: "06BB8635159DB685"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [
-				{
-					id: "53836C0727B39DCF"
-					item: "industrialforegoing:common_black_hole_unit"
-					type: "item"
-				}
-				{
-					id: "15A028284A4863C1"
-					item: "industrialforegoing:common_black_hole_tank"
-					type: "item"
-				}
-			]
-			title: "Common Black Hole Storage"
-			x: 9.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["690CFF61CE787D43"]
 			id: "57C4A0BAE739E903"
 			tasks: [{
 				id: "47C0E765FD874FCC"
@@ -283,42 +234,32 @@
 				{
 					id: "6AD72BC1A1F77913"
 					item: {
-						Count: 1b
-						id: "mekanism:basic_fluid_tank"
-						tag: {
-							mekData: {
-								FluidTanks: [{
-									Tank: 0b
-									stored: {
-										Amount: 14000
-										FluidName: "industrialforegoing:pink_slime"
-									}
+						components: {
+							"mekanism:fluids": {
+								fluid_tanks: [{
+									amount: 14000
+									id: "industrialforegoing:pink_slime"
 								}]
-								Items: [ ]
-								securityMode: 0
 							}
 						}
+						count: 1
+						id: "mekanism:basic_fluid_tank"
 					}
 					type: "item"
 				}
 				{
 					id: "0D8B60F8BD60B5CB"
 					item: {
-						Count: 1b
-						id: "mekanism:basic_fluid_tank"
-						tag: {
-							mekData: {
-								FluidTanks: [{
-									Tank: 0b
-									stored: {
-										Amount: 14000
-										FluidName: "industrialforegoing:meat"
-									}
+						components: {
+							"mekanism:fluids": {
+								fluid_tanks: [{
+									amount: 14000
+									id: "industrialforegoing:meat"
 								}]
-								Items: [ ]
-								securityMode: 0
 							}
 						}
+						count: 1
+						id: "mekanism:basic_fluid_tank"
 					}
 					type: "item"
 				}
@@ -699,25 +640,6 @@
 		}
 		{
 			dependencies: ["3514E9C1A8C7400C"]
-			id: "0B7E3FD8B8CB04A2"
-			tasks: [
-				{
-					id: "2A17E5658713BB56"
-					item: "industrialforegoing:simple_black_hole_unit"
-					type: "item"
-				}
-				{
-					id: "7B9445CBF7FBAF14"
-					item: "industrialforegoing:simple_black_hole_tank"
-					type: "item"
-				}
-			]
-			title: "Simple Black Hole Storage"
-			x: 5.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["3514E9C1A8C7400C"]
 			id: "224C07AC71C5F40E"
 			optional: true
 			tasks: [{
@@ -811,7 +733,7 @@
 			id: "2E8E292ED596A104"
 			tasks: [{
 				id: "7B6F79D3A759D5D5"
-				item: "industrialforegoing:laser_lens10"
+				item: "industrialforegoing:purple_laser_lens"
 				type: "item"
 			}]
 			x: 10.0d
@@ -830,41 +752,16 @@
 			rewards: [{
 				id: "3F01AE70E8D45133"
 				item: {
-					Count: 1b
-					id: "mekanism:basic_fluid_tank"
-					tag: {
-						BlockEntityTag: {
-							FluidTanks: [{
-								Tank: 0b
-								stored: {
-									Amount: 14000
-									FluidName: "industrialforegoing:ether_gas"
-								}
+					components: {
+						"mekanism:fluids": {
+							fluid_tanks: [{
+								amount: 14000
+								id: "industrialforegoing:ether_gas"
 							}]
-							ForgeCaps: { }
-							Items: [ ]
-							activeState: 0b
-							currentRedstone: 15
-							editMode: 0
-							id: "mekanism:basic_fluid_tank"
-							redstone: 0b
-							updateDelay: 0
-						}
-						display: {
-							Lore: ["\"(+NBT)\""]
-						}
-						mekData: {
-							FluidTanks: [{
-								Tank: 0b
-								stored: {
-									Amount: 14000
-									FluidName: "industrialforegoing:ether_gas"
-								}
-							}]
-							Items: [ ]
-							securityMode: 0
 						}
 					}
+					count: 1
+					id: "mekanism:basic_fluid_tank"
 				}
 				type: "item"
 			}]
@@ -902,24 +799,6 @@
 			}]
 			x: 10.5d
 			y: 7.5d
-		}
-		{
-			dependencies: ["0BCCDE24D378F260"]
-			id: "1D5895CD14AB88EF"
-			tasks: [
-				{
-					id: "0F4D170395901E5C"
-					item: "industrialforegoing:advanced_black_hole_unit"
-					type: "item"
-				}
-				{
-					id: "1B5535E1F65BA9F2"
-					item: "industrialforegoing:advanced_black_hole_tank"
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 4.0d
 		}
 		{
 			dependencies: ["0BCCDE24D378F260"]
@@ -1217,78 +1096,22 @@
 			tasks: [
 				{
 					id: "6D1A2543E374542A"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:infinity_trident"
-						tag: {
-							CanCharge: 1b
-							Channeling: 0b
-							Energy: 0L
-							Fluid: {
-								Amount: 0
-								FluidName: "biofuel"
-							}
-							Loyalty: 0
-							Riptide: 0
-							Selected: "POOR"
-							Special: 0b
-						}
-					}
+					item: "industrialforegoing:infinity_trident"
 					type: "item"
 				}
 				{
 					id: "798860AC37F98D4E"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:infinity_drill"
-						tag: {
-							CanCharge: 1b
-							Energy: 0L
-							Fluid: {
-								Amount: 0
-								FluidName: "biofuel"
-							}
-							Selected: "POOR"
-							Special: 0b
-						}
-					}
+					item: "industrialforegoing:infinity_drill"
 					type: "item"
 				}
 				{
 					id: "75341FD6B58D8988"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:infinity_saw"
-						tag: {
-							CanCharge: 1b
-							Energy: 0L
-							Fluid: {
-								Amount: 0
-								FluidName: "biofuel"
-							}
-							Selected: "POOR"
-							Special: 0b
-						}
-					}
+					item: "industrialforegoing:infinity_saw"
 					type: "item"
 				}
 				{
 					id: "291E22AEBC7FBCE2"
-					item: {
-						Count: 1b
-						id: "industrialforegoing:infinity_hammer"
-						tag: {
-							Beheading: 0
-							CanCharge: 1b
-							Energy: 0L
-							Fluid: {
-								Amount: 0
-								FluidName: "biofuel"
-							}
-							Selected: "POOR"
-							Special: 0b
-						}
-					}
+					item: "industrialforegoing:infinity_hammer"
 					type: "item"
 				}
 			]
@@ -1341,35 +1164,6 @@
 			}]
 			x: 11.5d
 			y: 10.5d
-		}
-		{
-			dependencies: ["7B4AF35313D7D779"]
-			id: "30BEF473F5C25983"
-			tasks: [
-				{
-					id: "01FE619C47E82C71"
-					item: "industrialforegoing:supreme_black_hole_unit"
-					type: "item"
-				}
-				{
-					id: "63514396DB2EEA1C"
-					item: "industrialforegoing:supreme_black_hole_tank"
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 8.5d
-		}
-		{
-			dependencies: ["7B4AF35313D7D779"]
-			id: "4F846973EFB95FA5"
-			tasks: [{
-				id: "5A45E3CD864C4DA1"
-				item: "industrialforegoing:black_hole_controller"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 9.5d
 		}
 	]
 	title: "&#0025DF&nI&#0030E0&nn&#003CE2&nd&#0047E3&nu&#0053E4&ns&#005EE5&nt&#006AE7&nr&#0075E8&ni&#0081E9&na&#008CEA&nl &#00A3ED&nF&#00AFEE&no&#00BAEF&nr&#00C6F1&ne&#00D1F2&ng&#00DDF3&no&#00E8F4&ni&#00F4F6&nn&#00FFF7&ng"
