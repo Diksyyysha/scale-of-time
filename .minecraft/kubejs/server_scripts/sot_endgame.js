@@ -232,20 +232,13 @@ ServerEvents.recipes(event => {
     processingTime: 600
   }).id('kubejs:endgame/weight_machine')
 
-  // Гиря Света: Элитный стол, зеркало Гири Проклятия. Звёздный свет и святость Enigmatic Legacy
-  shaped(event, 'weight_light', 'kubejs:weight_light', [
-    '  EEE  ',
-    ' EVTVE ',
-    'EVSASVE',
-    'ETAHCTE',
-    'EVSASVE',
-    ' EVTVE ',
-    '  EEE  '
-  ], {
-    E: 'enigmaticlegacyplus:starlight_ingot', V: 'enigmaticlegacyplus:starlight_particle', T: 'enigmaticlegacyplus:sacred_crystal',
-    S: 'enigmaticlegacyplus:starlight_pearl', A: 'enigmaticlegacyplus:pure_heart', C: 'enigmaticlegacyplus:starlight_block',
-    H: 'kubejs:hollow_weight'
-  })
+  // Гиря Света: Комбинационный крафт. Святость Enigmatic Legacy + лазеры, светокамень и солнце
+  combination(event, 'weight_light', 'kubejs:weight_light', 'kubejs:hollow_weight', [
+    'enigmaticlegacyplus:sacred_crystal', 'enigmaticlegacyplus:pure_heart', 'enigmaticlegacyplus:ichor_bottle',
+    'mekanism:laser_amplifier', 'mekanism:laser',
+    'mekanism:block_refined_glowstone', 'mekanism:block_refined_glowstone',
+    'sot_solar:solar_panel_4'
+  ], 500000000)
 
   // ---------- Ось Равновесия: трофеи боссов, Абсолютный стол 9x9 ----------
   shaped(event, 'axis_of_balance', 'kubejs:axis_of_balance', [
