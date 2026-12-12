@@ -3,15 +3,14 @@
 	default_quest_shape: ""
 	filename: "extended_crafting"
 	group: "5697CD3A44EB2256"
-	icon: "extendedcrafting:ultimate_table"
+	icon: {
+		id: "extendedcrafting:ultimate_table"
+	}
 	id: "1F2A542674D99AE4"
 	images: [
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6117F9E5AA74E804"
 			image: "extendedcrafting:block/advanced_table_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -19,11 +18,8 @@
 			y: -0.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "24E22D48C3B0F13A"
 			image: "extendedcrafting:block/basic_table_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -31,11 +27,8 @@
 			y: -1.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "1142F2E38827B3A2"
 			image: "extendedcrafting:block/crafting_core_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -43,11 +36,8 @@
 			y: 0.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "03E10B97D90BA6F1"
 			image: "extendedcrafting:block/ultimate_table_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -55,11 +45,8 @@
 			y: 1.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "058C12F15BC91435"
 			image: "extendedcrafting:block/basic_table_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -67,11 +54,8 @@
 			y: -3.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "366D3E2649945AA4"
 			image: "extendedcrafting:item/black_iron_slate"
 			rotation: 0.0d
 			width: 1.0d
@@ -79,11 +63,8 @@
 			y: 1.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2923FAE3075A5D4D"
 			image: "extendedcrafting:block/advanced_table_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -91,11 +72,8 @@
 			y: -2.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2B309F3E39169B4E"
 			image: "extendedcrafting:block/crafting_core_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -103,11 +81,8 @@
 			y: -1.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6077C0E4BE2EF8C1"
 			image: "extendedcrafting:block/ultimate_table_top"
 			rotation: 0.0d
 			width: 1.0d
@@ -123,7 +98,7 @@
 			id: "24EF9538BB5E99B0"
 			tasks: [{
 				id: "13679B9845DAA530"
-				item: "extendedcrafting:black_iron_ingot"
+				item: { count: 1, id: "extendedcrafting:black_iron_ingot" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -134,7 +109,7 @@
 			id: "36DD4890DC6F720A"
 			tasks: [{
 				id: "25DF3BD6A0CC3B93"
-				item: "extendedcrafting:black_iron_slate"
+				item: { count: 1, id: "extendedcrafting:black_iron_slate" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -145,18 +120,19 @@
 			id: "7578E41188EA5AA8"
 			tasks: [{
 				id: "60A1BA75C50923CE"
-				item: "extendedcrafting:luminessence"
+				item: { count: 1, id: "extendedcrafting:luminessence" }
 				type: "item"
 			}]
 			x: 1.5d
 			y: 1.0d
 		}
 		{
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "367A66657E66B88C"
 			tasks: [{
 				id: "3DA764165C02351B"
-				title: "Extended Crafting"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -170,7 +146,7 @@
 			id: "36AE2FB520005F57"
 			tasks: [{
 				id: "0491F15D2CDED1C1"
-				item: "extendedcrafting:basic_component"
+				item: { count: 1, id: "extendedcrafting:basic_component" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -181,7 +157,7 @@
 			id: "2F90BF508ACCF205"
 			tasks: [{
 				id: "05BD964C06A67096"
-				item: "extendedcrafting:basic_catalyst"
+				item: { count: 1, id: "extendedcrafting:basic_catalyst" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -192,7 +168,7 @@
 			id: "0320CADE9D2CEA13"
 			tasks: [{
 				id: "1854D41CC3A2DAE8"
-				item: "extendedcrafting:basic_table"
+				item: { count: 1, id: "extendedcrafting:basic_table" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -203,7 +179,7 @@
 			id: "08F6CB12D81B7DCA"
 			tasks: [{
 				id: "320111ECF5E068A3"
-				item: "extendedcrafting:advanced_component"
+				item: { count: 1, id: "extendedcrafting:advanced_component" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -214,7 +190,7 @@
 			id: "4CC7624DB3D1E48C"
 			tasks: [{
 				id: "7C26C18748F99E70"
-				item: "extendedcrafting:advanced_catalyst"
+				item: { count: 1, id: "extendedcrafting:advanced_catalyst" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -225,7 +201,7 @@
 			id: "14298FE37A171C08"
 			tasks: [{
 				id: "35B17F11A9CCD9A5"
-				item: "extendedcrafting:elite_component"
+				item: { count: 1, id: "extendedcrafting:elite_component" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -236,7 +212,7 @@
 			id: "732A14A97A3E59A6"
 			tasks: [{
 				id: "780AA5ED82912212"
-				item: "extendedcrafting:elite_catalyst"
+				item: { count: 1, id: "extendedcrafting:elite_catalyst" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -247,7 +223,7 @@
 			id: "69A8F49BAA04A374"
 			tasks: [{
 				id: "30AA81574BF1DD60"
-				item: "extendedcrafting:ultimate_component"
+				item: { count: 1, id: "extendedcrafting:ultimate_component" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -258,7 +234,7 @@
 			id: "5E2BC1236DEB474D"
 			tasks: [{
 				id: "4862B6EB5CF39232"
-				item: "extendedcrafting:ultimate_catalyst"
+				item: { count: 1, id: "extendedcrafting:ultimate_catalyst" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -272,7 +248,7 @@
 			id: "429203DDEE60EF5C"
 			tasks: [{
 				id: "1BD5EF544EA9FF5B"
-				item: "extendedcrafting:advanced_table"
+				item: { count: 1, id: "extendedcrafting:advanced_table" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -286,7 +262,7 @@
 			id: "359952868FFD8DA5"
 			tasks: [{
 				id: "524DC289E3F3A850"
-				item: "extendedcrafting:elite_table"
+				item: { count: 1, id: "extendedcrafting:elite_table" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -300,7 +276,7 @@
 			id: "4DD59D86E648ABDF"
 			tasks: [{
 				id: "3682717B2B06A5D1"
-				item: "extendedcrafting:ultimate_table"
+				item: { count: 1, id: "extendedcrafting:ultimate_table" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -312,7 +288,7 @@
 			id: "40D60083FCAEF18D"
 			tasks: [{
 				id: "4C948C720AEF2BF8"
-				item: "extendedcrafting:crystaltine_ingot"
+				item: { count: 1, id: "extendedcrafting:crystaltine_ingot" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -323,7 +299,7 @@
 			id: "6045F89A2477D40D"
 			tasks: [{
 				id: "36637434CE7F19F6"
-				item: "extendedcrafting:crystaltine_component"
+				item: { count: 1, id: "extendedcrafting:crystaltine_component" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -334,7 +310,7 @@
 			id: "79279115C09D31ED"
 			tasks: [{
 				id: "1A4EFD1B339B25A4"
-				item: "extendedcrafting:redstone_ingot"
+				item: { count: 1, id: "extendedcrafting:redstone_ingot" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -345,7 +321,7 @@
 			id: "6B79349E443758A0"
 			tasks: [{
 				id: "5CB783EA3A1D172D"
-				item: "extendedcrafting:redstone_component"
+				item: { count: 1, id: "extendedcrafting:redstone_component" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -359,7 +335,7 @@
 			id: "1ECB697CAABAF450"
 			tasks: [{
 				id: "1B50DE8D36A0B1F7"
-				item: "extendedcrafting:advanced_auto_table"
+				item: { count: 1, id: "extendedcrafting:advanced_auto_table" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -373,7 +349,7 @@
 			id: "54DF4F2E6C4F4AE6"
 			tasks: [{
 				id: "5682E3F703B63392"
-				item: "extendedcrafting:basic_auto_table"
+				item: { count: 1, id: "extendedcrafting:basic_auto_table" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -387,7 +363,7 @@
 			id: "5C203B0497E97AD8"
 			tasks: [{
 				id: "7B0E2AC44302C19F"
-				item: "extendedcrafting:elite_auto_table"
+				item: { count: 1, id: "extendedcrafting:elite_auto_table" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -401,12 +377,11 @@
 			id: "7C62931679E80575"
 			tasks: [{
 				id: "104ED5CBF85A7249"
-				item: "extendedcrafting:ultimate_auto_table"
+				item: { count: 1, id: "extendedcrafting:ultimate_auto_table" }
 				type: "item"
 			}]
 			x: 12.5d
 			y: -0.5d
 		}
 	]
-	title: "&#FFFFFF&nE&#FFF2D1&nx&#FFE6A3&nt&#FFD974&ne&#FFCD46&nn&#FFC018&nd&#D8C935&ne&#B1D251&nd &#64E38A&nC&#3DECA7&nr&#16F5C3&na&#25F5A0&nf&#34F57E&nt&#43F55B&ni&#52F539&nn&#61F516&ng"
 }

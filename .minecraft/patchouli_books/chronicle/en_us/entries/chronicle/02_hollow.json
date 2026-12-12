@@ -1,0 +1,13 @@
+{
+  "name": "Пустая гиря",
+  "icon": "kubejs:hollow_weight",
+  "category": "patchouli:chronicle",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:hollow_weight",
+      "text": "Каждая гиря начинается с пустой формы из кристалтина и чёрного железа. Её делают на Продвинутом столе Extended Crafting. Всего понадобится восемь."
+    }
+  ]
+}

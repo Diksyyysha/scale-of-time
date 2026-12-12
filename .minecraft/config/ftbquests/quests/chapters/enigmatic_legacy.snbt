@@ -3,15 +3,14 @@
 	default_quest_shape: ""
 	filename: "enigmatic_legacy"
 	group: "786039148FECCFBA"
-	icon: "enigmaticlegacyplus:creation_heart"
+	icon: {
+		id: "enigmaticlegacyplus:creation_heart"
+	}
 	id: "272FFB945F1F89F0"
 	images: [
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "00354CF8F4770B3E"
 			image: "enigmaticlegacyplus:item/earth_heart_fragment"
 			rotation: 0.0d
 			width: 2.0d
@@ -19,12 +18,9 @@
 			y: -1.5d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "655D52905B760B9B"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "0D36618306ADCDCB"
 			image: "enigmaticlegacyplus:item/iron_ring"
 			rotation: 0.0d
 			width: 2.0d
@@ -32,12 +28,9 @@
 			y: -10.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "655D52905B760B9B"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "316780A9CFF9FB8A"
 			image: "enigmaticlegacyplus:item/golden_ring"
 			rotation: 0.0d
 			width: 2.0d
@@ -45,12 +38,9 @@
 			y: -10.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "2DD0A6A988C9917D"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2AA44C5614BEBA06"
 			image: "enigmaticlegacyplus:item/cursed_scroll"
 			rotation: 20.0d
 			width: 1.0d
@@ -58,12 +48,9 @@
 			y: 6.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "2DD0A6A988C9917D"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "4BD26770A06921D3"
 			image: "enigmaticlegacyplus:item/avarice_scroll"
 			rotation: 120.0d
 			width: 1.0d
@@ -71,12 +58,9 @@
 			y: 6.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "655D52905B760B9B"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "1364656875D3FE1B"
 			image: "enigmaticlegacyplus:item/fabulous_scroll"
 			rotation: 155.0d
 			width: 1.0d
@@ -84,12 +68,9 @@
 			y: 9.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "655D52905B760B9B"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "62065075F063A343"
 			image: "enigmaticlegacyplus:item/cursed_xp_scroll"
 			rotation: -25.0d
 			width: 1.0d
@@ -97,12 +78,9 @@
 			y: 9.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "422A36EEB6675EE7"
-			dev: false
 			height: 1.5d
-			hover: [ ]
+			id: "765AA0F33BC0829A"
 			image: "ftbquests:block/barrier_open"
 			rotation: 0.0d
 			width: 1.5d
@@ -110,12 +88,9 @@
 			y: -5.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "1D0966690CE9B6AD"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "4D989C56FADEAC21"
 			image: "botania:block/bifrost"
 			rotation: 45.0d
 			width: 2.0d
@@ -123,12 +98,9 @@
 			y: -15.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "4096F4A501AB0261"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "3413AB160E56D276"
 			image: "enigmaticlegacyplus:item/evil_essence"
 			rotation: 0.0d
 			width: 2.0d
@@ -136,12 +108,9 @@
 			y: -1.5d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "4096F4A501AB0261"
-			dev: false
 			height: 3.0d
-			hover: [ ]
+			id: "3D01FA7114166EEF"
 			image: "enigmaticlegacyplus:item/eldritch/abyssal_heart_0"
 			rotation: 0.0d
 			width: 3.0d
@@ -150,11 +119,8 @@
 		}
 		{
 			alpha: 127
-			click: ""
-			corner: false
-			dev: false
 			height: 1.75d
-			hover: [ ]
+			id: "06E45D34413104BD"
 			image: "botania:block/mana_enchanter"
 			rotation: 45.0d
 			width: 1.75d
@@ -162,12 +128,9 @@
 			y: 0.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "1D0966690CE9B6AD"
-			dev: false
 			height: 1.6d
-			hover: [ ]
+			id: "25DA74BC4E4AB77C"
 			image: "sophisticatedcore:block/xp_flowing"
 			rotation: 45.0d
 			width: 1.6d
@@ -175,12 +138,9 @@
 			y: -15.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "001AE81227DAF5C5"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "5093802D4C183D14"
 			image: "enigmaticlegacyplus:block/etherium_block"
 			rotation: 0.0d
 			width: 1.0d
@@ -188,13 +148,10 @@
 			y: 3.5d
 		}
 		{
-			click: ""
 			color: 7356080
-			corner: false
 			dependency: "21EF9A40FB01EADC"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "30734311318FA980"
 			image: "ae2:block/crafting/monitor_light_medium"
 			rotation: 0.0d
 			width: 2.0d
@@ -202,13 +159,10 @@
 			y: 7.0d
 		}
 		{
-			click: ""
 			color: 7356080
-			corner: false
 			dependency: "21EF9A40FB01EADC"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "1B5EA684FECBAD14"
 			image: "ae2:block/crafting/monitor_light_medium"
 			rotation: 45.0d
 			width: 2.0d
@@ -216,12 +170,9 @@
 			y: 7.0d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "001AE81227DAF5C5"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "0DC7594981744D74"
 			image: "enigmaticlegacyplus:block/etherium_block"
 			rotation: 0.0d
 			width: 1.0d
@@ -229,12 +180,9 @@
 			y: 9.5d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "001AE81227DAF5C5"
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "3C0C7603BD1D6A78"
 			image: "enigmaticlegacyplus:block/etherium_block"
 			rotation: 0.0d
 			width: 1.0d
@@ -242,12 +190,9 @@
 			y: 3.5d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "51DD317C37546466"
-			dev: false
 			height: 2.5d
-			hover: [ ]
+			id: "4EBA5ED6148DD326"
 			image: "minecraft:block/redstone_lamp_on"
 			rotation: 45.0d
 			width: 2.5d
@@ -255,12 +200,9 @@
 			y: -3.5d
 		}
 		{
-			click: ""
-			corner: false
 			dependency: "601A9DF1B2D01E4F"
-			dev: false
 			height: 2.0d
-			hover: [ ]
+			id: "664E8C4BC3DBF894"
 			image: "enigmaticlegacyplus:item/earth_promise"
 			rotation: 0.0d
 			width: 2.0d
@@ -272,8 +214,9 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Вместе со снаряжением&7(которого у вас более нет)&r вам дали по загадочному амулету который должен был помочь в поисках потерянных артефактов. Однако, с перемещением в это время артефакты преобразились и стали обладать новыми свойствами которых не бывало ранге. Вместе с этим амулеты стали неким оберегом для вас и вашей души, так, что даже не надевая их можно почувствовать всю мощь что таится в них"]
-			icon: "enigmaticlegacyplus:unwitnessed_amulet"
+			icon: {
+				id: "enigmaticlegacyplus:unwitnessed_amulet"
+			}
 			id: "293B314B23F4B0AC"
 			rewards: [
 				{
@@ -292,18 +235,17 @@
 			size: 1.5d
 			tasks: [{
 				id: "50BBA8188E832D7D"
-				title: "Артефакты"
 				type: "checkmark"
 			}]
-			title: "Проклятье?"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["293B314B23F4B0AC"]
-			description: ["Странно, но это кольцо вы не брали с собой во время ритуала. Похоже, оно само нашло вас когда ваш амулет пробудился. От этого кольца исходит зловещяя аура, но при этом манящая, как-будто скрывает в себе невоображаемые силы... &7Вы не уверены, стоит ли его надевать, и как это обернётся для вас в дальнейшем.&r"]
-			hide: false
-			icon: "enigmaticlegacyplus:cursed_ring"
+			hide_until_deps_visible: false
+			icon: {
+				id: "enigmaticlegacyplus:cursed_ring"
+			}
 			id: "26C290F0EA33D11C"
 			rewards: [{
 				id: "236A1E2E678978FC"
@@ -313,7 +255,6 @@
 			shape: "circle"
 			tasks: [{
 				id: "3D4B791A0B8CBA96"
-				title: "Кольцо семи проклятий"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -321,10 +262,9 @@
 		}
 		{
 			dependencies: ["26C290F0EA33D11C"]
-			description: ["Похоже вы всё таки осмелились экипировать данное &5кольцо&r. Чтож, возможно, всё не так уж и плохо если вы, конечно, не надели его &oв самом начале своего пути&r. В таком случае придётся вам не сладко... Но и без плюсов не обойтись, кольцо даёт доступ к новым, ранее неизвестным знаниям, которые помогут вам пережить бремя ношения этого кольца, пока вы не найдёте способ &cизбавится&r от кольца, либо &eослабить&r его действие."]
-			hide: true
 			hide_dependency_lines: true
 			hide_dependent_lines: true
+			hide_until_deps_visible: true
 			id: "4096F4A501AB0261"
 			rewards: [
 				{
@@ -348,18 +288,17 @@
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
-				icon: "enigmaticlegacyplus:cursed_ring"
+				icon: {
+					id: "enigmaticlegacyplus:cursed_ring"
+				}
 				id: "5A11B16F91313690"
-				title: "Наденьте кольцо семи проклятий"
 				type: "checkmark"
 			}]
-			title: "Первородный грех"
 			x: 18.75d
 			y: 0.0d
 		}
 		{
 			dependencies: ["293B314B23F4B0AC"]
-			description: ["Похоже, эта книга может помочь мне разгадать тайны всех этих амулетов и колец. Нужно будет обязательно её прочитать"]
 			id: "530A234C2B93EF5F"
 			rewards: [{
 				id: "372798950735FE23"
@@ -369,7 +308,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "3CA4C21687FD3A92"
-				item: "enigmaticlegacyplus:the_acknowledgment"
+				item: { count: 1, id: "enigmaticlegacyplus:the_acknowledgment" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -377,9 +316,10 @@
 		}
 		{
 			dependencies: ["530A234C2B93EF5F"]
-			description: ["Похоже, книга не имеет всех знаний без самостоятельного изучения и прямого взаимодействия с предметами "]
-			hide: true
-			icon: "rftoolsbase:manual"
+			hide_until_deps_visible: true
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "655D52905B760B9B"
 			rewards: [{
 				id: "4BFBEC2B5E567C81"
@@ -389,7 +329,6 @@
 			shape: "octagon"
 			tasks: [{
 				id: "15A3B04F538788B1"
-				title: "Исследование"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -397,9 +336,8 @@
 		}
 		{
 			dependencies: ["655D52905B760B9B"]
-			description: ["Основа для колец, также добавляет +1 к &aброне&r"]
-			hide: true
 			hide_dependency_lines: true
+			hide_until_deps_visible: true
 			id: "64F7C9AFD4BBB7E9"
 			rewards: [{
 				id: "022A55941A12C69B"
@@ -408,7 +346,7 @@
 			}]
 			tasks: [{
 				id: "237C9D2E24719B45"
-				item: "enigmaticlegacyplus:iron_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:iron_ring" }
 				type: "item"
 			}]
 			x: -4.5d
@@ -416,7 +354,6 @@
 		}
 		{
 			dependencies: ["64F7C9AFD4BBB7E9"]
-			description: ["Это кольцо является основой большинства акссесуаров, при обычном ношении повышает &eудачу&r владельца"]
 			id: "73688A1DCDB791FA"
 			rewards: [{
 				id: "72499F9DFC71B56C"
@@ -425,7 +362,7 @@
 			}]
 			tasks: [{
 				id: "71F7E249332D65B3"
-				item: "enigmaticlegacyplus:golden_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:golden_ring" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -433,7 +370,6 @@
 		}
 		{
 			dependencies: ["64F7C9AFD4BBB7E9"]
-			description: ["Даёт возможность открывать &dэндер-сундук&r из инвентаря и по горячей клавише. Не нужен тем, у кого надето &5Кольцо Семи Проклятий&r"]
 			id: "0D47AF5AE8AA4024"
 			rewards: [{
 				id: "7CEF49B45B8B0997"
@@ -443,7 +379,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "4E64F8E2F0038F05"
-				item: "enigmaticlegacyplus:ender_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:ender_ring" }
 				type: "item"
 			}]
 			x: -6.5d
@@ -451,7 +387,6 @@
 		}
 		{
 			dependencies: ["64F7C9AFD4BBB7E9"]
-			description: ["Вы будете притягивать к себе все предметы в радиусе 8 блоков &8(Эту функцию можно отключить в инвентаре)&r"]
 			id: "043568080A07BD71"
 			rewards: [{
 				id: "07D03328C73D4CEB"
@@ -461,7 +396,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "66C21154A45130B6"
-				item: "enigmaticlegacyplus:magnet_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:magnet_ring" }
 				type: "item"
 			}]
 			x: -6.5d
@@ -469,7 +404,6 @@
 		}
 		{
 			dependencies: ["043568080A07BD71"]
-			description: ["Телепортирует все предметы в радиусе 16 блоков в ваш инвентарь &8(Так-же может быть выключен в инвентаре)&r"]
 			id: "3C9ABC69F3A4C5B6"
 			rewards: [{
 				id: "1661F5B3171F4F23"
@@ -479,7 +413,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "114592CF3C775119"
-				item: "enigmaticlegacyplus:dislocation_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:dislocation_ring" }
 				type: "item"
 			}]
 			x: -7.0d
@@ -490,11 +424,12 @@
 				"293B314B23F4B0AC"
 				"655D52905B760B9B"
 			]
-			description: ["Амулеты это сильные артефакты которые могут помочь в разных ситуациях. Некоторые из них можно скрафтить, а некоторые только найти."]
-			hide: true
 			hide_dependency_lines: true
 			hide_text_until_complete: true
-			icon: "rftoolsbase:manual"
+			hide_until_deps_visible: true
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "422A36EEB6675EE7"
 			rewards: [{
 				id: "3DCE6DF65CB9A35F"
@@ -503,7 +438,6 @@
 			}]
 			tasks: [{
 				id: "7BE40B5584A32A4C"
-				title: "Амулеты"
 				type: "checkmark"
 			}]
 			x: -12.5d
@@ -511,7 +445,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["Крайне полезный и не дорогой амулет"]
 			id: "3DD510C1DBF9457E"
 			rewards: [
 				{
@@ -528,7 +461,7 @@
 			]
 			tasks: [{
 				id: "6C06BFEF337F5519"
-				item: "enigmaticlegacyplus:monster_charm"
+				item: { count: 1, id: "enigmaticlegacyplus:monster_charm" }
 				type: "item"
 			}]
 			x: -12.5d
@@ -536,7 +469,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["Будет очень полезен для шахтёров"]
 			id: "61ADF81CD1E19A14"
 			rewards: [
 				{
@@ -553,7 +485,7 @@
 			]
 			tasks: [{
 				id: "0AE649019625E532"
-				item: "enigmaticlegacyplus:mining_charm"
+				item: { count: 1, id: "enigmaticlegacyplus:mining_charm" }
 				type: "item"
 			}]
 			x: -11.0d
@@ -561,7 +493,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["&m&8Бесполезен&r&r"]
 			id: "2FEA30467DFED421"
 			rewards: [{
 				id: "163B1545E9FCE4C4"
@@ -570,7 +501,7 @@
 			}]
 			tasks: [{
 				id: "240BF716CD0BB25F"
-				item: "enigmaticlegacyplus:insignia"
+				item: { count: 1, id: "enigmaticlegacyplus:insignia" }
 				type: "item"
 			}]
 			x: -14.5d
@@ -578,7 +509,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["Создаётся из &5Нечистивой сущности&r"]
 			id: "189003B4D057A1AA"
 			rewards: [
 				{
@@ -595,7 +525,7 @@
 			]
 			tasks: [{
 				id: "096E9D029D04B67B"
-				item: "enigmaticlegacyplus:enchanter_pearl"
+				item: { count: 1, id: "enigmaticlegacyplus:enchanter_pearl" }
 				type: "item"
 			}]
 			x: -12.5d
@@ -603,7 +533,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["&8&mКогда найдешь его, попробуй использовать...&r&r"]
 			id: "08A759F46B413CA0"
 			rewards: [{
 				id: "00DE68D92404D859"
@@ -612,7 +541,7 @@
 			}]
 			tasks: [{
 				id: "2F09941463EC4EEC"
-				item: "enigmaticlegacyplus:enigmatic_eye"
+				item: { count: 1, id: "enigmaticlegacyplus:enigmatic_eye" }
 				type: "item"
 			}]
 			x: -10.5d
@@ -620,7 +549,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["Только для носящих кольцо семи проклятий"]
 			id: "368AF2BDF9BD379C"
 			rewards: [
 				{
@@ -637,7 +565,7 @@
 			]
 			tasks: [{
 				id: "42700B647CD53755"
-				item: "enigmaticlegacyplus:berserk_emblem"
+				item: { count: 1, id: "enigmaticlegacyplus:berserk_emblem" }
 				type: "item"
 			}]
 			x: -13.5d
@@ -645,7 +573,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["Такой амулет будет полезен только в связке с чем-то другим..."]
 			id: "7B49437784697661"
 			rewards: [{
 				id: "3759378AE1816EE9"
@@ -654,7 +581,7 @@
 			}]
 			tasks: [{
 				id: "4C7189A34A4CF8B9"
-				item: "enigmaticlegacyplus:hell_blade_charm"
+				item: { count: 1, id: "enigmaticlegacyplus:hell_blade_charm" }
 				type: "item"
 			}]
 			x: -11.5d
@@ -663,7 +590,6 @@
 		{
 			dependencies: ["422A36EEB6675EE7"]
 			dependency_requirement: "one_completed"
-			description: ["Крайне полезный амулет"]
 			id: "35F5A04AB524413A"
 			rewards: [{
 				id: "035B9131CD48C334"
@@ -672,7 +598,7 @@
 			}]
 			tasks: [{
 				id: "6F006E19690D9AA0"
-				item: "enigmaticlegacyplus:forger_gem"
+				item: { count: 1, id: "enigmaticlegacyplus:forger_gem" }
 				type: "item"
 			}]
 			x: -9.5d
@@ -680,7 +606,6 @@
 		}
 		{
 			dependencies: ["422A36EEB6675EE7"]
-			description: ["&o&8Неизвестно как получить&r&r  "]
 			id: "0424BD7E78D3CA8F"
 			rewards: [
 				{
@@ -704,10 +629,9 @@
 			shape: "square"
 			tasks: [{
 				id: "53F185C0E0077108"
-				item: "enigmaticlegacyplus:ascension_amulet"
+				item: { count: 1, id: "enigmaticlegacyplus:ascension_amulet" }
 				type: "item"
 			}]
-			title: "&eАмулет вознесения&r"
 			x: -12.5d
 			y: -5.0d
 		}
@@ -716,8 +640,7 @@
 				"4096F4A501AB0261"
 				"79C8FE83542AF275"
 			]
-			description: ["Требует жертву в виде &lАмулет вознесения&r "]
-			hide: true
+			hide_until_deps_visible: true
 			id: "6C26BAFEE7EE70C3"
 			rewards: [
 				{
@@ -741,15 +664,13 @@
 			shape: "octagon"
 			tasks: [{
 				id: "40CC2840E731D1F5"
-				item: "enigmaticlegacyplus:eldritch_amulet"
+				item: { count: 1, id: "enigmaticlegacyplus:eldritch_amulet" }
 				type: "item"
 			}]
-			title: "&5Амулет презрения&r"
 			x: 29.0d
 			y: 2.0d
 		}
 		{
-			description: ["Довольно редкий артефакт, используется во многих крафтах."]
 			hide_dependency_lines: true
 			id: "24BA09ABE6005D4A"
 			rewards: [
@@ -760,14 +681,17 @@
 				}
 				{
 					id: "34C1BF72A4C3B285"
-					item: "enigmaticlegacyplus:earth_heart"
+					item: {
+						count: 1
+						id: "enigmaticlegacyplus:earth_heart"
+					}
 					type: "item"
 				}
 			]
 			shape: "circle"
 			tasks: [{
 				id: "30E47C615069D4C8"
-				item: "enigmaticlegacyplus:earth_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:earth_heart" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -778,8 +702,7 @@
 				"4096F4A501AB0261"
 				"24BA09ABE6005D4A"
 			]
-			description: ["Основа для крафта \\n\\nТолько для &5проклятых&r"]
-			hide: true
+			hide_until_deps_visible: true
 			id: "2DD0A6A988C9917D"
 			rewards: [
 				{
@@ -796,7 +719,7 @@
 			]
 			tasks: [{
 				id: "60FCBDD09E9919BF"
-				item: "enigmaticlegacyplus:twisted_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:twisted_heart" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -807,8 +730,7 @@
 				"24BA09ABE6005D4A"
 				"675B411EFAA5C60B"
 			]
-			description: ["Чистое сердце? Может ли оно помочь с проклятьями?"]
-			hide: true
+			hide_until_deps_visible: true
 			id: "601A9DF1B2D01E4F"
 			rewards: [{
 				id: "1C5ACC66BCC67E39"
@@ -817,7 +739,7 @@
 			}]
 			tasks: [{
 				id: "7E7DA77C9CA043CF"
-				item: "enigmaticlegacyplus:pure_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:pure_heart" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -828,7 +750,7 @@
 				"4096F4A501AB0261"
 				"79C8FE83542AF275"
 			]
-			hide: true
+			hide_until_deps_visible: true
 			id: "7678D2492099FA9F"
 			rewards: [
 				{
@@ -852,10 +774,9 @@
 			shape: "octagon"
 			tasks: [{
 				id: "778DF5D5DBE778CC"
-				item: "enigmaticlegacyplus:desolation_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:desolation_ring" }
 				type: "item"
 			}]
-			title: "&5Бремя опустошения"
 			x: 25.0d
 			y: 2.0d
 		}
@@ -865,7 +786,7 @@
 				"2DD0A6A988C9917D"
 			]
 			dependency_requirement: "all_started"
-			hide: true
+			hide_until_deps_visible: true
 			id: "130AB3A0E346844A"
 			rewards: [
 				{
@@ -888,7 +809,7 @@
 			]
 			tasks: [{
 				id: "0BFEBECCF1B0C25A"
-				item: "enigmaticlegacyplus:earth_promise"
+				item: { count: 1, id: "enigmaticlegacyplus:earth_promise" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -896,10 +817,11 @@
 		}
 		{
 			dependencies: ["655D52905B760B9B"]
-			description: ["Камни стихий нельзя скрафтить, только найти &8(но есть исключения)&r"]
-			hide: true
 			hide_dependency_lines: true
-			icon: "rftoolsbase:manual"
+			hide_until_deps_visible: true
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "1D0966690CE9B6AD"
 			rewards: [{
 				id: "22326A31323B8A6D"
@@ -908,7 +830,6 @@
 			}]
 			tasks: [{
 				id: "371F40A649D43A99"
-				title: "Камни стихий"
 				type: "checkmark"
 			}]
 			x: 11.0d
@@ -916,7 +837,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Даёт временную &aнеуязвимость&r от огня и не только"]
 			id: "3ED3FFEB3DECCB26"
 			rewards: [{
 				id: "507CB8A23AC571DA"
@@ -925,7 +845,7 @@
 			}]
 			tasks: [{
 				id: "41C21CD25CD91AC8"
-				item: "enigmaticlegacyplus:blazing_core"
+				item: { count: 1, id: "enigmaticlegacyplus:blazing_core" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -933,7 +853,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Чувствуйте себя как рыба в воде"]
 			id: "69C20FABEFF369FF"
 			rewards: [{
 				id: "3DC028D7C2EED8FF"
@@ -942,7 +861,7 @@
 			}]
 			tasks: [{
 				id: "35DA13C0EA58E421"
-				item: "enigmaticlegacyplus:ocean_stone"
+				item: { count: 1, id: "enigmaticlegacyplus:ocean_stone" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -958,7 +877,7 @@
 			}]
 			tasks: [{
 				id: "3C310CA0691B6D68"
-				item: "enigmaticlegacyplus:angel_blessing"
+				item: { count: 1, id: "enigmaticlegacyplus:angel_blessing" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -969,7 +888,7 @@
 			id: "4F0FBE6AF0B0976E"
 			tasks: [{
 				id: "74B8A266489BF3BA"
-				item: "enigmaticlegacyplus:eye_of_nebula"
+				item: { count: 1, id: "enigmaticlegacyplus:eye_of_nebula" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -977,7 +896,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Эффект &8иссушения&r при атаке и &aиммунитет&r к негативным эффектам"]
 			id: "0B41B979AAFB0B34"
 			rewards: [{
 				id: "73E3C14E99EEFAEE"
@@ -986,16 +904,14 @@
 			}]
 			tasks: [{
 				id: "4D9E2F18048B06A8"
-				item: "enigmaticlegacyplus:void_pearl"
+				item: { count: 1, id: "enigmaticlegacyplus:void_pearl" }
 				type: "item"
 			}]
-			title: "Жемчуг бездны"
 			x: 13.0d
 			y: -13.0d
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Рекомендуется носить данный камень без брони"]
 			id: "4A34355DCC0E40AE"
 			rewards: [{
 				id: "214A8D9751C1D46D"
@@ -1004,7 +920,7 @@
 			}]
 			tasks: [{
 				id: "379DBF35E35DA2F7"
-				item: "enigmaticlegacyplus:golem_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:golem_heart" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -1020,7 +936,7 @@
 			}]
 			tasks: [{
 				id: "61B9D1D5BAA8293E"
-				item: "enigmaticlegacyplus:revival_leaf"
+				item: { count: 1, id: "enigmaticlegacyplus:revival_leaf" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -1028,7 +944,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Большая &eмобильность&r и &aнеуязвимость&r к урону от падения"]
 			id: "1A36998263FFF6C9"
 			rewards: [{
 				id: "41DEE8BD8F582D34"
@@ -1037,7 +952,7 @@
 			}]
 			tasks: [{
 				id: "7F50AC8F4EC03CF1"
-				item: "enigmaticlegacyplus:lost_engine"
+				item: { count: 1, id: "enigmaticlegacyplus:lost_engine" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -1045,7 +960,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Неуязвимость к заморозке + заморозка противника при атаке"]
 			id: "4E2ADDCDC5DF12BB"
 			rewards: [{
 				id: "6ADF021FFEEC90B4"
@@ -1054,7 +968,7 @@
 			}]
 			tasks: [{
 				id: "0E9AE7F3E0FA8B4D"
-				item: "enigmaticlegacyplus:forgotten_ice"
+				item: { count: 1, id: "enigmaticlegacyplus:forgotten_ice" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -1062,7 +976,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["Огромный + к защите и другие преимущества"]
 			id: "64D4A7EA9D2881BE"
 			rewards: [{
 				id: "58A7553FC0EFF8B4"
@@ -1071,7 +984,7 @@
 			}]
 			tasks: [{
 				id: "17E07AA7EE2523BF"
-				item: "enigmaticlegacyplus:etherium_core"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_core" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1086,7 +999,6 @@
 				"4A34355DCC0E40AE"
 				"4F0FBE6AF0B0976E"
 			]
-			description: ["Один из самых сильнейших камней стихий"]
 			id: "68295385731298E6"
 			rewards: [
 				{
@@ -1110,7 +1022,7 @@
 			shape: "hexagon"
 			tasks: [{
 				id: "34CCB056B129CD09"
-				item: "enigmaticlegacyplus:the_cube"
+				item: { count: 1, id: "enigmaticlegacyplus:the_cube" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -1118,7 +1030,6 @@
 		}
 		{
 			dependencies: ["1D0966690CE9B6AD"]
-			description: ["&o&8Неизвестно как получить&r&r"]
 			id: "59F24080ABF20FFD"
 			rewards: [
 				{
@@ -1128,14 +1039,17 @@
 				}
 				{
 					id: "0579D1265F4FD44B"
-					item: "enigmaticlegacyplus:loot_generator"
+					item: {
+						count: 1
+						id: "enigmaticlegacyplus:loot_generator"
+					}
 					type: "item"
 				}
 			]
 			shape: "octagon"
 			tasks: [{
 				id: "61F4FE252B2798AF"
-				item: "enigmaticlegacyplus:creation_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:creation_heart" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -1143,7 +1057,6 @@
 		}
 		{
 			dependencies: ["73688A1DCDB791FA"]
-			description: ["Универсальное кольцо"]
 			id: "7CC7D7A9705443DD"
 			rewards: [{
 				id: "144B7C502256F159"
@@ -1152,7 +1065,7 @@
 			}]
 			tasks: [{
 				id: "35C4F1CBDE5E4593"
-				item: "enigmaticlegacyplus:quartz_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:quartz_ring" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -1163,10 +1076,11 @@
 				"655D52905B760B9B"
 				"15A3B04F538788B1"
 			]
-			description: ["Броня, оружие и инстурменты"]
-			hide: true
 			hide_dependency_lines: true
-			icon: "rftoolsbase:manual"
+			hide_until_deps_visible: true
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "001AE81227DAF5C5"
 			rewards: [{
 				id: "0AF3B0ED46CE5AE1"
@@ -1176,7 +1090,6 @@
 			shape: "circle"
 			tasks: [{
 				id: "1B2C20409AC96532"
-				title: "Экипировка"
 				type: "checkmark"
 			}]
 			x: -13.5d
@@ -1200,7 +1113,7 @@
 			]
 			tasks: [{
 				id: "7198950249B71E6F"
-				item: "enigmaticlegacyplus:etherium_helmet"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_helmet" }
 				type: "item"
 			}]
 			x: -11.5d
@@ -1224,7 +1137,7 @@
 			]
 			tasks: [{
 				id: "72F6F24B52EAF921"
-				item: "enigmaticlegacyplus:etherium_chestplate"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_chestplate" }
 				type: "item"
 			}]
 			x: -10.5d
@@ -1248,7 +1161,7 @@
 			]
 			tasks: [{
 				id: "0FDA26F6226196FE"
-				item: "enigmaticlegacyplus:etherium_leggings"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_leggings" }
 				type: "item"
 			}]
 			x: -9.5d
@@ -1272,7 +1185,7 @@
 			]
 			tasks: [{
 				id: "6A0D543C638DF642"
-				item: "enigmaticlegacyplus:etherium_boots"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_boots" }
 				type: "item"
 			}]
 			x: -8.5d
@@ -1280,7 +1193,6 @@
 		}
 		{
 			dependencies: ["757655744EFD61C2"]
-			description: ["Нажмите ПКМ с мечом в руках чтобы отскочить назад"]
 			id: "42F62FA0AC5A1ADB"
 			rewards: [
 				{
@@ -1297,7 +1209,7 @@
 			]
 			tasks: [{
 				id: "06B83DDDD4D378C1"
-				item: "enigmaticlegacyplus:etherium_sword"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_sword" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -1305,7 +1217,6 @@
 		}
 		{
 			dependencies: ["757655744EFD61C2"]
-			description: ["Копает 3x3x1. Можно отключить эту функцию"]
 			id: "31459C83C36E5A63"
 			rewards: [
 				{
@@ -1322,7 +1233,7 @@
 			]
 			tasks: [{
 				id: "5DC23AF01DB111FC"
-				item: "enigmaticlegacyplus:etherium_hammer"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_hammer" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -1330,7 +1241,6 @@
 		}
 		{
 			dependencies: ["757655744EFD61C2"]
-			description: ["Собирает урожай в области 3x3x3, вспахивает землю областью 3x3x1. Можно отключить эту функцию"]
 			id: "3046C0365AE04F88"
 			rewards: [
 				{
@@ -1347,7 +1257,7 @@
 			]
 			tasks: [{
 				id: "647B5DC637954264"
-				item: "enigmaticlegacyplus:etherium_scythe"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_scythe" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -1355,7 +1265,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["Можно найти только в Энде&8&m(или если вам очень повезло)&r&r"]
 			id: "66992D4545E6918D"
 			rewards: [
 				{
@@ -1372,7 +1281,7 @@
 			]
 			tasks: [{
 				id: "5C22F6B696D0537E"
-				item: "enigmaticlegacyplus:etherium_ore"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_ore" }
 				type: "item"
 			}]
 			x: -13.0d
@@ -1383,7 +1292,7 @@
 			id: "757655744EFD61C2"
 			tasks: [{
 				id: "4C84A95263DF6A7D"
-				item: "enigmaticlegacyplus:etherium_ingot"
+				item: { count: 1, id: "enigmaticlegacyplus:etherium_ingot" }
 				type: "item"
 			}]
 			x: -9.5d
@@ -1391,7 +1300,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["Позволяет самопроизвольно ускорятся на &aпробел&r. Тратит &cпрочность&r во время этого ускорения"]
 			id: "3A75C6427D62A967"
 			rewards: [
 				{
@@ -1408,7 +1316,7 @@
 			]
 			tasks: [{
 				id: "141C2941ED28F425"
-				item: "enigmaticlegacyplus:majestic_elytra"
+				item: { count: 1, id: "enigmaticlegacyplus:majestic_elytra" }
 				type: "item"
 			}]
 			x: -15.0d
@@ -1416,7 +1324,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["Только для &5проклятых&r"]
 			id: "730CE84F669768CD"
 			rewards: [
 				{
@@ -1433,7 +1340,7 @@
 			]
 			tasks: [{
 				id: "44CDD2D38C56126C"
-				item: "enigmaticlegacyplus:ender_slayer"
+				item: { count: 1, id: "enigmaticlegacyplus:ender_slayer" }
 				type: "item"
 			}]
 			x: -14.5d
@@ -1441,7 +1348,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["На &aПКМ&r можно бросить клинки. Клинки проклинают жертву нанося &cкритический&r урон\\n\\nТолько для &5проклятых&r"]
 			id: "4B9875CEC3393F0E"
 			rewards: [
 				{
@@ -1458,7 +1364,7 @@
 			]
 			tasks: [{
 				id: "1F5B893CB3DCA30A"
-				item: "enigmaticlegacyplus:evil_dagger"
+				item: { count: 1, id: "enigmaticlegacyplus:evil_dagger" }
 				type: "item"
 			}]
 			x: -13.5d
@@ -1466,7 +1372,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["Бросок можно &eусилить&r после удерживания &aПКМ&r до трёх звуковых сигналов"]
 			id: "70700609D19D0AD9"
 			rewards: [
 				{
@@ -1483,7 +1388,7 @@
 			]
 			tasks: [{
 				id: "337763EDC2B29883"
-				item: "enigmaticlegacyplus:astral_spear"
+				item: { count: 1, id: "enigmaticlegacyplus:astral_spear" }
 				type: "item"
 			}]
 			x: -15.0d
@@ -1491,11 +1396,10 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["Только для &5проклятых&r"]
 			id: "2EB2A4C7A1121061"
 			tasks: [{
 				id: "303155DFB7352AA8"
-				item: "enigmaticlegacyplus:infernal_shield"
+				item: { count: 1, id: "enigmaticlegacyplus:infernal_shield" }
 				type: "item"
 			}]
 			x: -12.5d
@@ -1503,7 +1407,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["При попадании по противнику в броске &4не выпадает обратно&r"]
 			id: "25616C4260F9DFBE"
 			rewards: [
 				{
@@ -1521,7 +1424,7 @@
 			tasks: [{
 				count: 4L
 				id: "518257A690E9706E"
-				item: "enigmaticlegacyplus:ichor_spear"
+				item: { count: 1, id: "enigmaticlegacyplus:ichor_spear" }
 				type: "item"
 			}]
 			x: -12.0d
@@ -1529,7 +1432,6 @@
 		}
 		{
 			dependencies: ["001AE81227DAF5C5"]
-			description: ["Можно комбинировать с &9зельями&r"]
 			id: "568ECD27F37FAD36"
 			rewards: [
 				{
@@ -1546,7 +1448,7 @@
 			]
 			tasks: [{
 				id: "0B318FA4DA3E5795"
-				item: "enigmaticlegacyplus:dragon_breath_bow"
+				item: { count: 1, id: "enigmaticlegacyplus:dragon_breath_bow" }
 				type: "item"
 			}]
 			x: -12.5d
@@ -1554,7 +1456,6 @@
 		}
 		{
 			dependencies: ["2DD0A6A988C9917D"]
-			description: ["Искаженное сердце открывает доступ к новым &3свиткам&r которые могут быть полезны "]
 			id: "080B5CD84BBBE085"
 			rewards: [{
 				id: "47B98CADF6B84E69"
@@ -1563,7 +1464,7 @@
 			}]
 			tasks: [{
 				id: "685D0002D2DB40A7"
-				item: "enigmaticlegacyplus:darkest_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:darkest_scroll" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1571,7 +1472,6 @@
 		}
 		{
 			dependencies: ["080B5CD84BBBE085"]
-			description: ["Увеличивает ваши &eхарактеристики&r в зависимости от количества &5проклятий&r на вашем снаряжении"]
 			id: "4CEFC0B31305D8C6"
 			rewards: [
 				{
@@ -1588,7 +1488,7 @@
 			]
 			tasks: [{
 				id: "4BE82FC8B3DEC47A"
-				item: "enigmaticlegacyplus:cursed_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:cursed_scroll" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -1596,7 +1496,6 @@
 		}
 		{
 			dependencies: ["080B5CD84BBBE085"]
-			description: ["+1 к зачарованию &eудачи&r и не только"]
 			id: "7C01C87C2A697A37"
 			rewards: [
 				{
@@ -1613,7 +1512,7 @@
 			]
 			tasks: [{
 				id: "64BD781CC1D6CF3D"
-				item: "enigmaticlegacyplus:avarice_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:avarice_scroll" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -1621,7 +1520,6 @@
 		}
 		{
 			dependencies: ["080B5CD84BBBE085"]
-			description: ["&4Фантомы&r больше не будут появлятся по близости. Ваши характеристики в темноте будут &eповышены&r"]
 			id: "5D9387FB7A693E22"
 			rewards: [
 				{
@@ -1638,7 +1536,7 @@
 			]
 			tasks: [{
 				id: "4D629DA450A95A2D"
-				item: "enigmaticlegacyplus:night_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:night_scroll" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1646,7 +1544,6 @@
 		}
 		{
 			dependencies: ["2DD0A6A988C9917D"]
-			description: ["&8Я бы не советовал...&r"]
 			id: "3621D379AD715164"
 			rewards: [{
 				id: "4769A4D3B4381837"
@@ -1655,7 +1552,7 @@
 			}]
 			tasks: [{
 				id: "5C9D6D12419BB3AD"
-				item: "enigmaticlegacyplus:cursed_stone"
+				item: { count: 1, id: "enigmaticlegacyplus:cursed_stone" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1666,9 +1563,8 @@
 				"655D52905B760B9B"
 				"15A3B04F538788B1"
 			]
-			description: ["Основа свитков доступных с самого начала"]
-			hide: true
 			hide_dependency_lines: true
+			hide_until_deps_visible: true
 			id: "31C2EE3D0B9F33C9"
 			rewards: [
 				{
@@ -1678,13 +1574,16 @@
 				}
 				{
 					id: "3CB1096D4F04D1B0"
-					item: "enigmaticlegacyplus:blank_scroll"
+					item: {
+						count: 1
+						id: "enigmaticlegacyplus:blank_scroll"
+					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "18D1C0ECBD94ED72"
-				item: "enigmaticlegacyplus:blank_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:blank_scroll" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1692,7 +1591,6 @@
 		}
 		{
 			dependencies: ["31C2EE3D0B9F33C9"]
-			description: ["Хранилище для накопленного &aОпыта&r"]
 			id: "174438ADACB503E2"
 			rewards: [{
 				id: "38404123CE18F16F"
@@ -1701,7 +1599,7 @@
 			}]
 			tasks: [{
 				id: "1E5C6F34A6DB2E88"
-				item: "enigmaticlegacyplus:xp_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:xp_scroll" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -1709,7 +1607,6 @@
 		}
 		{
 			dependencies: ["31C2EE3D0B9F33C9"]
-			description: ["Полёт в пределах &bМаяка&r за счёт &aОпыта&r"]
 			id: "11072F3C4805062D"
 			rewards: [
 				{
@@ -1732,7 +1629,7 @@
 			]
 			tasks: [{
 				id: "394E3CAEC3DBB04E"
-				item: "enigmaticlegacyplus:heaven_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:heaven_scroll" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -1740,7 +1637,6 @@
 		}
 		{
 			dependencies: ["31C2EE3D0B9F33C9"]
-			description: ["Предметы после смерти телепортируются к вам, но сам свиток остаётся на месте вашей смерти"]
 			id: "56404AEAE44047E3"
 			rewards: [
 				{
@@ -1763,7 +1659,7 @@
 			]
 			tasks: [{
 				id: "0BB65211DB7FF887"
-				item: "enigmaticlegacyplus:escape_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:escape_scroll" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -1771,7 +1667,6 @@
 		}
 		{
 			dependencies: ["174438ADACB503E2"]
-			description: ["Повышенный радиус подроба сфер &aОпыта&r, а также возможность совершенствовать свои &eспособности&r в зависимости от накопленного &aОпыта&r\\n\\nТолько для &5проклятых&r"]
 			id: "1B96B03DB8FCAA36"
 			rewards: [
 				{
@@ -1789,7 +1684,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "22E762D89EDB7BA2"
-				item: "enigmaticlegacyplus:cursed_xp_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:cursed_xp_scroll" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -1797,19 +1692,17 @@
 		}
 		{
 			dependencies: ["11072F3C4805062D"]
-			description: ["Полёт в любом месте в обмен на большой объём &aОпыта&r. В пределах &bМаяка&r опыт не снимается"]
 			id: "6F3FE4C7DB6320D4"
 			shape: "circle"
 			tasks: [{
 				id: "65F7C1E8E9799874"
-				item: "enigmaticlegacyplus:fabulous_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:fabulous_scroll" }
 				type: "item"
 			}]
 			x: 11.5d
 			y: 9.0d
 		}
 		{
-			description: ["Часть Сердца Земли. Требуется 8 частей чтобы воссоздать &aСердце Земли&r"]
 			id: "7344A2C37E70F0B3"
 			rewards: [
 				{
@@ -1820,14 +1713,17 @@
 				{
 					count: 3
 					id: "60CD78369246A238"
-					item: "enigmaticlegacyplus:earth_heart_fragment"
+					item: {
+						count: 1
+						id: "enigmaticlegacyplus:earth_heart_fragment"
+					}
 					type: "item"
 				}
 			]
 			shape: "circle"
 			tasks: [{
 				id: "3E515ACC5A7A8DBD"
-				item: "enigmaticlegacyplus:earth_heart_fragment"
+				item: { count: 1, id: "enigmaticlegacyplus:earth_heart_fragment" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -1835,7 +1731,6 @@
 		}
 		{
 			dependencies: ["4096F4A501AB0261"]
-			description: ["Выпадает с &5иссушителя&r, используется в крафтах проклятых предметов"]
 			id: "26F4CE907ABE8FDC"
 			rewards: [
 				{
@@ -1853,7 +1748,7 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "15532BE58A0722F1"
-				item: "enigmaticlegacyplus:evil_essence"
+				item: { count: 1, id: "enigmaticlegacyplus:evil_essence" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -1877,7 +1772,7 @@
 			]
 			tasks: [{
 				id: "120B9131F608D446"
-				item: "enigmaticlegacyplus:twisted_mirror"
+				item: { count: 1, id: "enigmaticlegacyplus:twisted_mirror" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -1885,7 +1780,6 @@
 		}
 		{
 			dependencies: ["26F4CE907ABE8FDC"]
-			description: ["Используется для создания &5Злобного клинка&r"]
 			hide_dependent_lines: true
 			id: "3A627B23650EDF95"
 			rewards: [
@@ -1903,7 +1797,7 @@
 			]
 			tasks: [{
 				id: "6C7104709BA4AD39"
-				item: "enigmaticlegacyplus:evil_ingot"
+				item: { count: 1, id: "enigmaticlegacyplus:evil_ingot" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -1927,7 +1821,7 @@
 			]
 			tasks: [{
 				id: "4696ACEB1A04AB4F"
-				item: "enigmaticlegacyplus:the_twist"
+				item: { count: 1, id: "enigmaticlegacyplus:the_twist" }
 				type: "item"
 			}]
 			x: 24.5d
@@ -1938,7 +1832,6 @@
 				"321516F9FB0F5793"
 				"79C8FE83542AF275"
 			]
-			description: ["&n&lОчень&r&r могущественный предмет"]
 			id: "4EE4F7FE3B8095BF"
 			rewards: [
 				{
@@ -1962,16 +1855,14 @@
 			shape: "octagon"
 			tasks: [{
 				id: "651333C71ED72368"
-				item: "enigmaticlegacyplus:the_infinitum"
+				item: { count: 1, id: "enigmaticlegacyplus:the_infinitum" }
 				type: "item"
 			}]
-			title: "&5Бесконечность"
 			x: 27.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["4096F4A501AB0261"]
-			description: ["Вам явно пришлось пройти через многое чтобы заполучить &l&o&5его&r"]
 			id: "79C8FE83542AF275"
 			rewards: [
 				{
@@ -1995,10 +1886,9 @@
 			shape: "hexagon"
 			tasks: [{
 				id: "471F2A9D93C39FD7"
-				item: "enigmaticlegacyplus:abyssal_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:abyssal_heart" }
 				type: "item"
 			}]
-			title: "&5Сердце бездны"
 			x: 27.0d
 			y: 0.5d
 		}
@@ -2009,8 +1899,7 @@
 				"3621D379AD715164"
 			]
 			dependency_requirement: "all_started"
-			description: ["&8Пути назад нет...&r"]
-			hide: true
+			hide_until_deps_visible: true
 			id: "51DD317C37546466"
 			rewards: [
 				{
@@ -2027,7 +1916,7 @@
 			]
 			tasks: [{
 				id: "6E48959C6553E8B8"
-				item: "enigmaticlegacyplus:bless_stone"
+				item: { count: 1, id: "enigmaticlegacyplus:bless_stone" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -2043,7 +1932,7 @@
 			}]
 			tasks: [{
 				id: "7DEFA10E5F9468E2"
-				item: "enigmaticlegacyplus:bless_amplifier"
+				item: { count: 1, id: "enigmaticlegacyplus:bless_amplifier" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -2067,7 +1956,7 @@
 			]
 			tasks: [{
 				id: "2EE20C283E814DBA"
-				item: "enigmaticlegacyplus:the_bless"
+				item: { count: 1, id: "enigmaticlegacyplus:the_bless" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -2075,7 +1964,6 @@
 		}
 		{
 			dependencies: ["26F4CE907ABE8FDC"]
-			description: ["Когда находится в инвентаре:\\n\\nУвеличивает в 1,5 раз &aурон &rпо &cРазбойникам&r\\nУменьшает в половину &aурон&r от &cРазбойников&r\\nОдин раз может уберечь от &4Смерти&r"]
 			id: "62884C9595B63406"
 			rewards: [
 				{
@@ -2092,7 +1980,7 @@
 			]
 			tasks: [{
 				id: "2168CF6C170E7573"
-				item: "enigmaticlegacyplus:totem_of_malice"
+				item: { count: 1, id: "enigmaticlegacyplus:totem_of_malice" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -2125,7 +2013,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "358DE071E79684AC"
-				item: "enigmaticlegacyplus:redemption_ring"
+				item: { count: 1, id: "enigmaticlegacyplus:redemption_ring" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -2133,7 +2021,6 @@
 		}
 		{
 			dependencies: ["21EF9A40FB01EADC"]
-			description: ["Вы не сможете наносить &4урон&r мирным мобам с этой книгой в инвентаре. Хоглины становятся &oнейтральными&r\\n\\n&2Можно усовершенствовать&r"]
 			id: "3AEEFD0FD84ACD51"
 			rewards: [{
 				id: "6EFD55875BBCEE82"
@@ -2143,7 +2030,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "1B542A4E58FEF428"
-				item: "enigmaticlegacyplus:animal_guidebook"
+				item: { count: 1, id: "enigmaticlegacyplus:animal_guidebook" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -2151,7 +2038,6 @@
 		}
 		{
 			dependencies: ["21EF9A40FB01EADC"]
-			description: ["Урон полученный вашими питомцами будет перенаправлен &4Вам&r. Таким образом ваши питомцы не смогут умереть пока не умрёте &4Вы&r &8(в пределах 24 блоках от вас)&r\\n\\n&2Можно усовершенствовать&r"]
 			id: "4659E3BEFF2C683C"
 			rewards: [{
 				id: "750242667BB00ABD"
@@ -2161,7 +2047,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "62E68A5DDCA56307"
-				item: "enigmaticlegacyplus:hunter_guidebook"
+				item: { count: 1, id: "enigmaticlegacyplus:hunter_guidebook" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -2172,12 +2058,11 @@
 				"4659E3BEFF2C683C"
 				"21EF9A40FB01EADC"
 			]
-			description: ["Только для &5проклятых&r"]
 			id: "43E0F077DA351EFA"
 			shape: "circle"
 			tasks: [{
 				id: "5CCB1419F4917EF4"
-				item: "enigmaticlegacyplus:sanguinary_handbook"
+				item: { count: 1, id: "enigmaticlegacyplus:sanguinary_handbook" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -2192,7 +2077,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "7DC2677E239F32C0"
-				item: "enigmaticlegacyplus:ode_to_living"
+				item: { count: 1, id: "enigmaticlegacyplus:ode_to_living" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -2200,7 +2085,6 @@
 		}
 		{
 			dependencies: ["21EF9A40FB01EADC"]
-			description: ["Удобный предмет для экономии места в инвентаре и одновременного использования книг"]
 			id: "3DFD0DE7F6E49FAF"
 			rewards: [{
 				id: "5C70A1C06531B1F1"
@@ -2210,7 +2094,7 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "066FE42B9A277C31"
-				item: "enigmaticlegacyplus:antique_bag"
+				item: { count: 1, id: "enigmaticlegacyplus:antique_bag" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -2218,9 +2102,10 @@
 		}
 		{
 			dependencies: ["655D52905B760B9B"]
-			description: ["Доступные для создания книги из мода &5Enigmatic Legacy&r могут помочь вам как и в выживании с проклятиями, так и без таковых. Пассивно активны если находятся в вашем &aинвентаре&r"]
 			hide_dependency_lines: true
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "21EF9A40FB01EADC"
 			rewards: [{
 				id: "09543E25F34A8D22"
@@ -2229,7 +2114,6 @@
 			}]
 			tasks: [{
 				id: "67CD06242E0C8681"
-				title: "Книги"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -2237,11 +2121,10 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["Только для &5проклятых&r"]
 			id: "4504F50AD140E8A0"
 			tasks: [{
 				id: "5B32D67753449A9C"
-				item: "enigmaticlegacyplus:guardian_heart"
+				item: { count: 1, id: "enigmaticlegacyplus:guardian_heart" }
 				type: "item"
 			}]
 			x: 17.0d
@@ -2250,16 +2133,15 @@
 		{
 			dependencies: ["655D52905B760B9B"]
 			dependency_requirement: "one_completed"
-			description: ["Артефакты, которые можно случайно найти в &eсундуках&r или &aскрафтить&r"]
 			hide_dependency_lines: true
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "rftoolsbase:manual"
+			}
 			id: "20D208B606F6F81E"
 			tasks: [{
 				id: "5285B5062B6A5C74"
-				title: "Полезные артефакты"
 				type: "checkmark"
 			}]
-			title: "Артефакты"
 			x: 20.5d
 			y: -9.5d
 		}
@@ -2268,7 +2150,7 @@
 			id: "53DECBE242028920"
 			tasks: [{
 				id: "47BD666F23B50542"
-				item: "enigmaticlegacyplus:void_stone"
+				item: { count: 1, id: "enigmaticlegacyplus:void_stone" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -2279,7 +2161,7 @@
 			id: "275E4495F1973AB0"
 			tasks: [{
 				id: "786193120C4F3EDF"
-				item: "enigmaticlegacyplus:forbidden_fruit"
+				item: { count: 1, id: "enigmaticlegacyplus:forbidden_fruit" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -2290,7 +2172,7 @@
 			id: "2BF31AC159D85420"
 			tasks: [{
 				id: "595E1CFF76E493F7"
-				item: "enigmaticlegacyplus:lore_inscriber"
+				item: { count: 1, id: "enigmaticlegacyplus:lore_inscriber" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -2301,7 +2183,7 @@
 			id: "5E9262B8486AC23D"
 			tasks: [{
 				id: "66C8EB58429779AB"
-				item: "enigmaticlegacyplus:extradimensional_eye"
+				item: { count: 1, id: "enigmaticlegacyplus:extradimensional_eye" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -2312,7 +2194,7 @@
 			id: "3EF139D3B56B1C54"
 			tasks: [{
 				id: "5F19D78E768C2A72"
-				item: "enigmaticlegacyplus:redemption_potion"
+				item: { count: 1, id: "enigmaticlegacyplus:redemption_potion" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -2323,7 +2205,7 @@
 			id: "1385F3C4CADB518D"
 			tasks: [{
 				id: "1F0325C48EC51A56"
-				item: "enigmaticlegacyplus:lore_fragment"
+				item: { count: 1, id: "enigmaticlegacyplus:lore_fragment" }
 				type: "item"
 			}]
 			x: 23.5d
@@ -2331,7 +2213,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["Соедините в крафте с любым снаряжением для полной его &2починки&r"]
 			id: "6AB77E19482D5A1F"
 			rewards: [{
 				id: "7CE0E77FF933A6DC"
@@ -2340,7 +2221,7 @@
 			}]
 			tasks: [{
 				id: "2285BB5E0398FF81"
-				item: "enigmaticlegacyplus:mending_mixture"
+				item: { count: 1, id: "enigmaticlegacyplus:mending_mixture" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -2350,7 +2231,7 @@
 			id: "675B411EFAA5C60B"
 			tasks: [{
 				id: "4E92E990F09B74D8"
-				item: "enigmaticlegacyplus:ichor_droplet"
+				item: { count: 1, id: "enigmaticlegacyplus:ichor_droplet" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -2358,7 +2239,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["+1 слот к &eамулетам&r"]
 			id: "2F1252C4360498D8"
 			rewards: [
 				{
@@ -2375,7 +2255,7 @@
 			]
 			tasks: [{
 				id: "115675A0154DA635"
-				item: "enigmaticlegacyplus:ichor_bottle"
+				item: { count: 1, id: "enigmaticlegacyplus:ichor_bottle" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -2383,7 +2263,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["Телепортирует к месту вашей последней смерти, но у вас будет &4половина сердца&r\\n\\nТолько для &5проклятых&r"]
 			id: "062798D0DC2BC51B"
 			rewards: [{
 				id: "03D408A0A38548B5"
@@ -2392,7 +2271,7 @@
 			}]
 			tasks: [{
 				id: "7BD70494C2458B32"
-				item: "enigmaticlegacyplus:twisted_potion"
+				item: { count: 1, id: "enigmaticlegacyplus:twisted_potion" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -2400,7 +2279,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["Возвращает к месту спавна, или кровати, если имеется"]
 			id: "5E5452E6F71654C9"
 			rewards: [{
 				id: "3CEDC7D236FC154C"
@@ -2409,7 +2287,7 @@
 			}]
 			tasks: [{
 				id: "16105DD19CE8F666"
-				item: "enigmaticlegacyplus:recall_potion"
+				item: { count: 1, id: "enigmaticlegacyplus:recall_potion" }
 				type: "item"
 			}]
 			x: 18.0d
@@ -2422,7 +2300,6 @@
 				"4CEFC0B31305D8C6"
 			]
 			dependency_requirement: "all_started"
-			description: ["&8&o&m???&r&r&r"]
 			hide_dependency_lines: true
 			hide_details_until_startable: true
 			id: "35EBB98E1E74AEEE"
@@ -2434,10 +2311,9 @@
 			shape: "diamond"
 			tasks: [{
 				id: "5BEF88F25A3E9E34"
-				item: "enigmaticlegacyplus:cosmic_scroll"
+				item: { count: 1, id: "enigmaticlegacyplus:cosmic_scroll" }
 				type: "item"
 			}]
-			title: "???"
 			x: 9.5d
 			y: 9.0d
 		}
@@ -2459,7 +2335,7 @@
 			]
 			tasks: [{
 				id: "071FC7594374F9A0"
-				item: "enigmaticlegacyplus:soul_compass"
+				item: { count: 1, id: "enigmaticlegacyplus:soul_compass" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -2467,7 +2343,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["+1 ячейка для &eкольца&r &o&8Неизвестно как получить&r&r"]
 			id: "085C0374AED6D4F3"
 			rewards: [{
 				id: "18921BAEC58029AD"
@@ -2476,7 +2351,7 @@
 			}]
 			tasks: [{
 				id: "6AA1DA6B99637FDC"
-				item: "enigmaticlegacyplus:astral_fruit"
+				item: { count: 1, id: "enigmaticlegacyplus:astral_fruit" }
 				type: "item"
 			}]
 			x: 23.0d
@@ -2484,7 +2359,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["Работает как бесконечная &aкостная пыль&r"]
 			id: "5449F119CE50D88B"
 			rewards: [{
 				id: "046EE005FEB37A55"
@@ -2493,7 +2367,7 @@
 			}]
 			tasks: [{
 				id: "574ED6980BADC28A"
-				item: "enigmaticlegacyplus:infinimeal"
+				item: { count: 1, id: "enigmaticlegacyplus:infinimeal" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -2509,7 +2383,7 @@
 			}]
 			tasks: [{
 				id: "2C50A10E35D447BC"
-				item: "enigmaticlegacyplus:execution_axe"
+				item: { count: 1, id: "enigmaticlegacyplus:execution_axe" }
 				type: "item"
 			}]
 			x: -13.5d
@@ -2517,7 +2391,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["Перенос &aчар&r с предмета на книгу"]
 			id: "25DDAD13E4197ECA"
 			rewards: [{
 				id: "69A3DD6F8961EDEA"
@@ -2527,7 +2400,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "3E32558C545A0448"
-				item: "enigmaticlegacyplus:enchantment_transposer"
+				item: { count: 1, id: "enigmaticlegacyplus:enchantment_transposer" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -2538,7 +2411,6 @@
 				"25DDAD13E4197ECA"
 				"20D208B606F6F81E"
 			]
-			description: ["Переносит только &5проклятья&r с предмета на книгу"]
 			id: "1D0AE4EC551F0A88"
 			rewards: [{
 				id: "5EF75BD0E6BBA656"
@@ -2548,7 +2420,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "1785D96240E04E30"
-				item: "enigmaticlegacyplus:curse_transposer"
+				item: { count: 1, id: "enigmaticlegacyplus:curse_transposer" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -2556,7 +2428,6 @@
 		}
 		{
 			dependencies: ["20D208B606F6F81E"]
-			description: ["&n&l&#8A54F4м&#7562E5у&#5F70D7з&#4A7EC8ы&#348CBAк&#1F9AABа&r"]
 			id: "47CBE843C2C1E1D4"
 			rewards: [{
 				id: "73D22830EE6CDB65"
@@ -2566,7 +2437,7 @@
 			shape: "circle"
 			tasks: [{
 				id: "39B32437E396F844"
-				item: "enigmaticlegacyplus:quote_player"
+				item: { count: 1, id: "enigmaticlegacyplus:quote_player" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -2590,12 +2461,11 @@
 			]
 			tasks: [{
 				id: "7A1B0753DC8B7306"
-				item: "enigmaticlegacyplus:astral_dust"
+				item: { count: 1, id: "enigmaticlegacyplus:astral_dust" }
 				type: "item"
 			}]
 			x: -14.0d
 			y: 6.0d
 		}
 	]
-	title: "&n&#FF00F8E&#F912DBn&#F423BDi&#EE35A0g&#E94682m&#E35865a&#DD6947t&#D87B2Ai&#D28C0Cc &#A6A546L&#90B163e&#7ABE7Fg&#64CA9Ca&#4ED7B9c&#38E3D6y"
 }

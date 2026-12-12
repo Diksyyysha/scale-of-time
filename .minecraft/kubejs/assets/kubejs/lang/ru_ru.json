@@ -1,5 +1,27 @@
 {
   "item.kubejs.cum_bucket": "Подозрительное молоко",
   "item.kubejs.cum_bucket.description": "§aПахнет странно...",
-  "item.industrialforegoing.infinity_backpack.description": "§4Отключено"
+  "item.industrialforegoing.infinity_backpack.description": "§4Отключено",
+  "item.kubejs.hollow_weight": "Пустая гиря",
+  "item.kubejs.weight_life": "Гиря Жизни",
+  "item.kubejs.weight_source": "Гиря Источника",
+  "item.kubejs.weight_blood": "Гиря Крови",
+  "item.kubejs.weight_curse": "Гиря Проклятия",
+  "item.kubejs.weight_atom": "Гиря Атома",
+  "item.kubejs.weight_network": "Гиря Сети",
+  "item.kubejs.weight_machine": "Гиря Машин",
+  "item.kubejs.weight_light": "Гиря Света",
+  "item.kubejs.axis_of_balance": "Ось Равновесия",
+  "item.kubejs.cracked_scales": "Треснувшие Весы",
+  "item.kubejs.scales_of_time": "Весы Времени",
+  "item.kubejs.balanced_scales": "Уравновешенные Весы",
+  "block.kubejs.altar_heart": "Сердце Алтаря",
+  "tooltip.kubejs.hollow_weight": "§7Основа для любой из восьми гирь",
+  "tooltip.kubejs.weight_magic": "§dГиря Чаши Магии",
+  "tooltip.kubejs.weight_tech": "§bГиря Чаши Технологий",
+  "tooltip.kubejs.axis_of_balance": "§7Вырвана у древних чудовищ. Держит обе чаши",
+  "tooltip.kubejs.cracked_scales": "§7Без гирь они бесполезны. Пока что",
+  "tooltip.kubejs.scales_of_time": "§6Проведите обряд на Сердце Алтаря",
+  "tooltip.kubejs.balanced_scales": "§6Магия и техника наконец в равновесии",
+  "tooltip.kubejs.altar_heart": "§7Центр Алтаря Равновесия. Схема в «Хрониках Хрономанта»"
 }

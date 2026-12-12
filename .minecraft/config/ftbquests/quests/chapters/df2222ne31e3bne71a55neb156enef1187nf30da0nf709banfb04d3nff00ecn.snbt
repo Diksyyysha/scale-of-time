@@ -3,9 +3,243 @@
 	default_quest_shape: ""
 	filename: "df2222ne31e3bne71a55neb156enef1187nf30da0nf709banfb04d3nff00ecn"
 	group: "59F4B31CF7D0D74F"
+	icon: {
+		id: "kubejs:scales_of_time"
+	}
 	id: "4E476D71199E8149"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
-	title: "&#DF2222&nА&#E31E3B&nр&#E71A55&nт&#EB156E&nе&#EF1187&nф&#F30DA0&nа&#F709BA&nк&#FB04D3&nт&#FF00EC&nы"
+	quests: [
+		{
+			dependencies: ["1D6D7DCAF5943B14"]
+			id: "246EACDB4DDFCAF0"
+			rewards: [{
+				id: "4129C8731920C43A"
+				item: {
+					components: {
+						"patchouli:book": "patchouli:chronicle"
+					}
+					count: 1
+					id: "patchouli:guide_book"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "464633156EF54FAC"
+				item: { count: 1, id: "kubejs:cracked_scales" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["246EACDB4DDFCAF0"]
+			id: "7313CF78196FE948"
+			shape: "square"
+			tasks: [{
+				id: "3EE4DCA4C7813320"
+				item: { count: 1, id: "kubejs:hollow_weight" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "14253434E2DB9437"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "547941896EEEF1EA"
+				item: { count: 1, id: "kubejs:weight_life" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "52C03044B04C5D4B"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "6D8D9814445B3E5E"
+				item: { count: 1, id: "kubejs:weight_source" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "3E5A469AF21D6ADB"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "27CFC7A555076541"
+				item: { count: 1, id: "kubejs:weight_blood" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "454DE19FA37E3254"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "0C2386B493D6E6E8"
+				item: { count: 1, id: "kubejs:weight_curse" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "52FCC0B69DEC91D5"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "65BAC4FA1741E162"
+				item: { count: 1, id: "kubejs:weight_atom" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "01B15189C96F3DBA"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "55281568EC5CAF99"
+				item: { count: 1, id: "kubejs:weight_network" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "10BFBB7F154FC542"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "6250A6AB8F2C800E"
+				item: { count: 1, id: "kubejs:weight_machine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "5F29335B5DD32C5F"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "5E77DFADB87954ED"
+				item: { count: 1, id: "kubejs:weight_light" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["246EACDB4DDFCAF0"]
+			id: "1DAF339776DF49AA"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "16DF5E49A73E0E69"
+				item: { count: 1, id: "kubejs:axis_of_balance" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"14253434E2DB9437"
+				"52C03044B04C5D4B"
+				"3E5A469AF21D6ADB"
+				"454DE19FA37E3254"
+				"52FCC0B69DEC91D5"
+				"01B15189C96F3DBA"
+				"10BFBB7F154FC542"
+				"5F29335B5DD32C5F"
+				"1DAF339776DF49AA"
+			]
+			id: "6D295817BDBAA6CB"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "2BE374E310EE7CDC"
+				item: { count: 1, id: "kubejs:scales_of_time" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7313CF78196FE948"]
+			id: "756059A77E1585BB"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "5043D9F36053421C"
+				item: { count: 1, id: "kubejs:altar_heart" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"6D295817BDBAA6CB"
+				"756059A77E1585BB"
+			]
+			id: "302EE67BD1975EFF"
+			shape: "gear"
+			size: 3.0d
+			tasks: [{
+				id: "10723349EE8613FB"
+				item: { count: 1, id: "kubejs:balanced_scales" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["302EE67BD1975EFF"]
+			id: "4AAA41394B75497A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/title @p title {\"text\":\"Домой\",\"color\":\"gold\"}"
+					id: "12535C96EA8EA4C5"
+					type: "command"
+				}
+				{
+					id: "4F6CE622D2D9499A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "73D22CF396B2A732"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+	]
 }

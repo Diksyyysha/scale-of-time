@@ -1,0 +1,28 @@
+{
+  "name": "Чаша Технологий",
+  "icon": "kubejs:weight_atom",
+  "category": "patchouli:chronicle",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_atom",
+      "text": "$(l)Гиря Атома$(): Антипротонный нуклеосинтезатор Mekanism и много антиматерии."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_network",
+      "text": "$(l)Гиря Сети$(): Элитный стол. Квантовые сингулярности и компоненты MEGA."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_machine",
+      "text": "$(l)Гиря Машин$(): Камера растворения Industrial Foregoing на эфирном газе."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:weight_light",
+      "text": "$(l)Гиря Света$(): Комбинационный крафт. Солнечные панели 4 уровня, Flux и полмиллиарда FE."
+    }
+  ]
+}

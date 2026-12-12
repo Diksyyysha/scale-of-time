@@ -3,15 +3,14 @@
 	default_quest_shape: ""
 	filename: "mekanism"
 	group: "54209D604C333018"
-	icon: "mekanism:ultimate_enriching_factory"
+	icon: {
+		id: "mekanism:ultimate_enriching_factory"
+	}
 	id: "3316E8849AF2133E"
 	images: [
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "518C39A87A8C514C"
 			image: "mekanism:block/enrichment_chamber/front"
 			rotation: 0.0d
 			width: 1.0d
@@ -19,11 +18,8 @@
 			y: -12.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "23BE765CB4430A9A"
 			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -31,11 +27,8 @@
 			y: -12.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "483D072B49E3D646"
 			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -43,11 +36,8 @@
 			y: -12.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "02894A2F013D980F"
 			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -55,11 +45,8 @@
 			y: -12.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "7AC7CBD0CF390108"
 			image: "mekanism:block/factory/enriching/enriching_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -67,11 +54,8 @@
 			y: -12.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "794E59453D951C0E"
 			image: "mekanism:block/crusher/front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -79,11 +63,8 @@
 			y: -9.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "5B49339F6C883E65"
 			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -91,11 +72,8 @@
 			y: -9.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6F2A5E3358DFE2B5"
 			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -103,11 +81,8 @@
 			y: -9.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2CDA1508BBC95712"
 			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -115,11 +90,8 @@
 			y: -9.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "3F978D4C1CFE7B36"
 			image: "mekanism:block/factory/crushing/crushing_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -127,11 +99,8 @@
 			y: -9.5d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "2B124ED5D1753D27"
 			image: "mekanism:block/energized_smelter/front"
 			rotation: 0.0d
 			width: 1.0d
@@ -139,11 +108,8 @@
 			y: -7.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "222B9E12AAFB5FCD"
 			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -151,11 +117,8 @@
 			y: -7.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "05026B5EF09A6DAE"
 			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -163,11 +126,8 @@
 			y: -7.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "6B4F92A12BACCFD0"
 			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -175,11 +135,8 @@
 			y: -7.0d
 		}
 		{
-			click: ""
-			corner: false
-			dev: false
 			height: 1.0d
-			hover: [ ]
+			id: "4A11BE9012D6C103"
 			image: "mekanism:block/factory/smelting/smelting_factory_front_active"
 			rotation: 0.0d
 			width: 1.0d
@@ -191,7 +148,9 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: "mekanism:energy_tablet"
+			icon: {
+				id: "mekanism:energy_tablet"
+			}
 			id: "65A8EF176DF7E0AB"
 			rewards: [{
 				id: "7B835DDF6EBF6969"
@@ -200,10 +159,8 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "Mekanism - технический мод."
 			tasks: [{
 				id: "06AAB3FB5D074364"
-				title: "Mekanism"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -215,13 +172,15 @@
 			rewards: [{
 				count: 8
 				id: "11B143ED1E2CA5A5"
-				item: "minecraft:coal"
+				item: {
+					count: 1
+					id: "minecraft:coal"
+				}
 				type: "item"
 			}]
-			subtitle: "Первый способ выработки энергии."
 			tasks: [{
 				id: "62BB85DB18A86697"
-				item: "mekanismgenerators:heat_generator"
+				item: { count: 1, id: "mekanismgenerators:heat_generator" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -236,10 +195,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "С помощью этого механизма можно получить разные сплавы."
 			tasks: [{
 				id: "6CA6BCDEE336A164"
-				item: "mekanism:metallurgic_infuser"
+				item: { count: 1, id: "mekanism:metallurgic_infuser" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -252,7 +210,10 @@
 				{
 					count: 8
 					id: "73D2DFDC6E745579"
-					item: "minecraft:redstone"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
 					type: "item"
 				}
 				{
@@ -264,7 +225,7 @@
 			]
 			tasks: [{
 				id: "6DC86934D08AA55C"
-				item: "mekanism:alloy_infused"
+				item: { count: 1, id: "mekanism:alloy_infused" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -280,7 +241,10 @@
 				{
 					count: 2
 					id: "54EBA49105A57F5D"
-					item: "minecraft:diamond"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
 					type: "item"
 				}
 				{
@@ -292,7 +256,7 @@
 			]
 			tasks: [{
 				id: "14243BD7D0BE3269"
-				item: "mekanism:alloy_reinforced"
+				item: { count: 1, id: "mekanism:alloy_reinforced" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -308,12 +272,15 @@
 			rewards: [{
 				count: 2
 				id: "5651E582BF88D127"
-				item: "mekanism:dust_refined_obsidian"
+				item: {
+					count: 1
+					id: "mekanism:dust_refined_obsidian"
+				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "5997C35578C5D357"
-				item: "mekanism:alloy_atomic"
+				item: { count: 1, id: "mekanism:alloy_atomic" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -325,7 +292,7 @@
 			id: "72114239F2853E15"
 			tasks: [{
 				id: "4CB9BA9ADCAA0E88"
-				item: "mekanism:dust_refined_obsidian"
+				item: { count: 1, id: "mekanism:dust_refined_obsidian" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -337,12 +304,15 @@
 			rewards: [{
 				count: 2
 				id: "1BABB165EB6D9C21"
-				item: "minecraft:coal"
+				item: {
+					count: 1
+					id: "minecraft:coal"
+				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "289C898D44B18871"
-				item: "mekanism:dust_steel"
+				item: { count: 1, id: "mekanism:dust_steel" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -354,13 +324,15 @@
 			rewards: [{
 				count: 2
 				id: "1AA4AC66FA7EBE85"
-				item: "mekanism:ingot_steel"
+				item: {
+					count: 1
+					id: "mekanism:ingot_steel"
+				}
 				type: "item"
 			}]
-			subtitle: "Корпус, который используется во всех механизмах этого мода."
 			tasks: [{
 				id: "51B8803B69698DF6"
-				item: "mekanism:steel_casing"
+				item: { count: 1, id: "mekanism:steel_casing" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -375,10 +347,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "Основной полезный механизм. С помощью которого можно дробить предметы."
 			tasks: [{
 				id: "7897041408E3F6B0"
-				item: "mekanism:crusher"
+				item: { count: 1, id: "mekanism:crusher" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -393,10 +364,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "Основной полезный механизм, с помощью которого можно обогащать руды."
 			tasks: [{
 				id: "4057079B6B543FFE"
-				item: "mekanism:enrichment_chamber"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -411,10 +381,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "Основной полезный механизм. С помощью которого можно плавить предметы."
 			tasks: [{
 				id: "4B5B6515BA3AE4D4"
-				item: "mekanism:energized_smelter"
+				item: { count: 1, id: "mekanism:energized_smelter" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -432,7 +401,7 @@
 			}]
 			tasks: [{
 				id: "1210611412BBA6E0"
-				item: "mekanism:basic_control_circuit"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -453,7 +422,7 @@
 			}]
 			tasks: [{
 				id: "41A2BFAEB179CB30"
-				item: "mekanism:advanced_control_circuit"
+				item: { count: 1, id: "mekanism:advanced_control_circuit" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -474,7 +443,7 @@
 			}]
 			tasks: [{
 				id: "66DF0AEDE916EAC0"
-				item: "mekanism:elite_control_circuit"
+				item: { count: 1, id: "mekanism:elite_control_circuit" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -489,7 +458,7 @@
 			id: "2958B9165F6C25DC"
 			tasks: [{
 				id: "48ABA494CA8A47AC"
-				item: "mekanism:ultimate_control_circuit"
+				item: { count: 1, id: "mekanism:ultimate_control_circuit" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -509,7 +478,7 @@
 			}]
 			tasks: [{
 				id: "0D488734D702CF88"
-				item: "mekanism:basic_smelting_factory"
+				item: { count: 1, id: "mekanism:basic_smelting_factory" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -529,7 +498,7 @@
 			}]
 			tasks: [{
 				id: "4B85DAF70AD2E124"
-				item: "mekanism:basic_crushing_factory"
+				item: { count: 1, id: "mekanism:basic_crushing_factory" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -549,7 +518,7 @@
 			}]
 			tasks: [{
 				id: "1C173EA75E792F4B"
-				item: "mekanism:basic_enriching_factory"
+				item: { count: 1, id: "mekanism:basic_enriching_factory" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -569,7 +538,7 @@
 			}]
 			tasks: [{
 				id: "66EA035B732468A8"
-				item: "mekanism:advanced_smelting_factory"
+				item: { count: 1, id: "mekanism:advanced_smelting_factory" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -589,7 +558,7 @@
 			}]
 			tasks: [{
 				id: "1F2856AE33D4FFD8"
-				item: "mekanism:elite_smelting_factory"
+				item: { count: 1, id: "mekanism:elite_smelting_factory" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -609,7 +578,7 @@
 			}]
 			tasks: [{
 				id: "72AEEAEC84CF8FFB"
-				item: "mekanism:ultimate_smelting_factory"
+				item: { count: 1, id: "mekanism:ultimate_smelting_factory" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -629,7 +598,7 @@
 			}]
 			tasks: [{
 				id: "77436EEBF4B73318"
-				item: "mekanism:advanced_crushing_factory"
+				item: { count: 1, id: "mekanism:advanced_crushing_factory" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -649,7 +618,7 @@
 			}]
 			tasks: [{
 				id: "31921CE5D86579ED"
-				item: "mekanism:elite_crushing_factory"
+				item: { count: 1, id: "mekanism:elite_crushing_factory" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -669,7 +638,7 @@
 			}]
 			tasks: [{
 				id: "222324AED20383AF"
-				item: "mekanism:ultimate_crushing_factory"
+				item: { count: 1, id: "mekanism:ultimate_crushing_factory" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -689,7 +658,7 @@
 			}]
 			tasks: [{
 				id: "70CFC6D0C578E461"
-				item: "mekanism:advanced_enriching_factory"
+				item: { count: 1, id: "mekanism:advanced_enriching_factory" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -709,7 +678,7 @@
 			}]
 			tasks: [{
 				id: "55348208224DE397"
-				item: "mekanism:elite_enriching_factory"
+				item: { count: 1, id: "mekanism:elite_enriching_factory" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -729,7 +698,7 @@
 			}]
 			tasks: [{
 				id: "60CBDA8F661E755F"
-				item: "mekanism:ultimate_enriching_factory"
+				item: { count: 1, id: "mekanism:ultimate_enriching_factory" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -738,10 +707,9 @@
 		{
 			dependencies: ["140576223C365E4A"]
 			id: "40CD192E95473DD4"
-			subtitle: "Не плохой способ выработать энергию на начальной стадии развития."
 			tasks: [{
 				id: "6E5FF4AA716E5828"
-				item: "mekanismgenerators:wind_generator"
+				item: { count: 1, id: "mekanismgenerators:wind_generator" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -753,7 +721,7 @@
 			id: "140576223C365E4A"
 			tasks: [{
 				id: "52A0A8DC68AD4585"
-				item: "mekanism:energy_tablet"
+				item: { count: 1, id: "mekanism:energy_tablet" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -768,10 +736,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "Хороший способ хранения энергии."
 			tasks: [{
 				id: "06CED2826FFF318E"
-				item: "mekanism:basic_energy_cube"
+				item: { count: 1, id: "mekanism:basic_energy_cube" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -789,10 +756,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "Мультинструмент, который копает очень быстро. Чтобы сменить его скорость зажмите SHIFT и крутите колесиком мыши."
 			tasks: [{
 				id: "56D67DCB4A13B914"
-				item: "mekanism:atomic_disassembler"
+				item: { count: 1, id: "mekanism:atomic_disassembler" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -807,10 +773,9 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "С помощью него можно удобно настраивать свои механизмы, а так же разные трубы."
 			tasks: [{
 				id: "26DF84664EAF585F"
-				item: "mekanism:configurator"
+				item: { count: 1, id: "mekanism:configurator" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -825,15 +790,13 @@
 				table_id: 573058633436694511L
 				type: "random"
 			}]
-			subtitle: "Лук, которому вместо стрел нужна энергия."
 			tasks: [{
 				id: "17BA1CAA37EA1C9D"
-				item: "mekanism:electric_bow"
+				item: { count: 1, id: "mekanism:electric_bow" }
 				type: "item"
 			}]
 			x: 7.5d
 			y: 2.0d
 		}
 	]
-	title: "&#22FF1F&nM&#2CDB3F&ne&#35B65F&nk&#3F927F&na&#496D9F&nn&#5349BF&ni&#5C24DF&ns&#6600FF&nm"
 }

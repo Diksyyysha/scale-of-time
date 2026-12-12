@@ -1,0 +1,613 @@
+{
+	chapter.193F91842D2ED7D9.title: "&#0025DF&nI&#0030E0&nn&#003CE2&nd&#0047E3&nu&#0053E4&ns&#005EE5&nt&#006AE7&nr&#0075E8&ni&#0081E9&na&#008CEA&nl &#00A3ED&nF&#00AFEE&no&#00BAEF&nr&#00C6F1&ne&#00D1F2&ng&#00DDF3&no&#00E8F4&ni&#00F4F6&nn&#00FFF7&ng"
+	chapter.1A814590FC72653C.title: "&nIndustrial Foregoing"
+	chapter.1F2A542674D99AE4.title: "&#FFFFFF&nE&#FFF2D1&nx&#FFE6A3&nt&#FFD974&ne&#FFCD46&nn&#FFC018&nd&#D8C935&ne&#B1D251&nd &#64E38A&nC&#3DECA7&nr&#16F5C3&na&#25F5A0&nf&#34F57E&nt&#43F55B&ni&#52F539&nn&#61F516&ng"
+	chapter.272FFB945F1F89F0.title: "&n&#FF00F8E&#F912DBn&#F423BDi&#EE35A0g&#E94682m&#E35865a&#DD6947t&#D87B2Ai&#D28C0Cc &#A6A546L&#90B163e&#7ABE7Fg&#64CA9Ca&#4ED7B9c&#38E3D6y"
+	chapter.3316E8849AF2133E.title: "&#22FF1F&nM&#2CDB3F&ne&#35B65F&nk&#3F927F&na&#496D9F&nn&#5349BF&ni&#5C24DF&ns&#6600FF&nm"
+	chapter.3456E0C530C0038E.title: "&n&#FF0000E&#F10708v&#E30E0Fi&#D51517l &#B92426C&#AB2B2Er&#9D3236a&#8F393Df&#814045t"
+	chapter.3CEF855BE1798414.title: "&n&#FF00F8A&#F914D6r&#F228B5s &#E55071N&#DF644Fo&#D8782Eu&#D28C0Cv&#D28C0Ce&#D28C0Ca&#D28C0Cu"
+	chapter.4102806673CDB3DE.title: "&n&a&#56FFC8A&#5DF6C9p&#65EDCBp&#6CE4CCl&#73DACDi&#7AD1CFe&#82C8D0d &#90B6D3E&#97ADD4n&#9FA4D6e&#A69AD7r&#AD91D8g&#B488DAi&#BC7FDBs&#C376DCt&#CA6DDEi&#D163DFc&#D95AE0s &#E748E32"
+	chapter.491E207C4858ECFF.title: "&b&nMekanism: Ядерный реактор"
+	chapter.4E476D71199E8149.title: "&#FFD23C&nВ&#F5B94A&nе&#EBA058&nс&#E18766&nы &#CD5E82&nВ&#B45CFF&nр&#8F7CFF&nе&#6A9CFF&nм&#45BCFF&nе&#36D6FF&nн&#5FE2FF&nи"
+	chapter.5A95BCB1F38BADF8.title: "&#8A54F4Д&#8C50EAо&#8E4DE1б&#9149D7р&#9346CDо &#973FBAп&#993BB0о&#9C38A7ж&#9E349Dа&#A03193л&#A22D8Aо&#A42A80в&#A72676а&#A9236Dт&#AB1F63ь"
+	chapter.6C95664ADC69698A.title: "&n&#80FF00B&#76E608o&#6BCD0Ft&#61B417a&#579B1En&#4C8226i&#42692Da"
+	chapter.73C748B217E4F7AA.title: "&#DD6A33&nS&#DC6733&no&#DB6432&np&#D96232&nh&#D85F32&ni&#D75C32&ns&#D65931&nt&#D55731&ni&#D45431&nc&#D25131&na&#D14E30&nt&#D04C30&ne&#CF4930&nd &#CC432F&nB&#CB402F&na&#CA3E2F&nc&#C93B2E&nk&#C8382E&np&#C7352E&na&#C5332E&nc&#C4302D&nk&#C32D2D&ns"
+	chapter_group.54209D604C333018.title: "&#5FE2C5&nT&#3FEC8D&ne&#20F554&nc&#00FF1C&nh"
+	chapter_group.5697CD3A44EB2256.title: "&#FFFFFF&nР&#F4DDD5&nа&#EABBAC&nз&#DF9882&nн&#D57659&nо&#CA542F&nе"
+	chapter_group.59F4B31CF7D0D74F.title: "&#FFFFFF&kf&r&#A29DCD&nК&#AFABD4&nо&#BDB9DB&nн&#CAC7E2&nц&#D7D5EA&nо&#E4E3F1&nв&#F2F1F8&nк&#FFFFFF&nа&r&#FFFFFF&kf"
+	chapter_group.786039148FECCFBA.title: "&#B65FE2&nM&#B953B5&na&#BD4688&ng&#C03A5A&ni&#C32D2D&nc"
+	image.026309452583BD96.title: "Наш дискорд сервер"
+	image.2A19571A2AF07AAD.title: "Наш телеграм канал"
+	image.556DAEE8B0569BAE.title: "What are you doing with my Blood?"
+	quest.001AE81227DAF5C5.quest_desc: ["Броня, оружие и инстурменты"]
+	quest.0031FD8E2CC68594.quest_subtitle: "Хороший способ хранения энергии."
+	quest.00B8C79C4553F433.quest_desc: [" В это время была &bмана&f?.. Звучит сложно, но на деле оказалось все проще."]
+	quest.0104C2E2E30B966B.quest_desc: [
+		"Is the &cBlood Chest&r not working fast enough? Do you have too many items that need to be repaired? You can make a &cColossal Blood Chest&r to solve these problems."
+		""
+		"To build one, you need to make 25 &9Reinforced Undead Planks&r. Using these, you want to make a 3x3x3 hollow cube, then place a &cColossal Blood Chest&r block to close off the multiblock structure. If done right, you'll have a massive &cBlood Chest&r you can now use. Some might call is colossal."
+		""
+		"This also allows you to upgrade it using &6Promises&r."
+		""
+		""
+		"{image:atm:textures/questpics/evilcraft/bloodchest.png width:250 height:200 align:1}"
+	]
+	quest.0104C2E2E30B966B.quest_subtitle: "Papa Blood Chest"
+	quest.0104C2E2E30B966B.title: "&aColossal Repairs&r"
+	quest.026A71F98A52E3A5.quest_desc: [
+		"Within villages, there are &ointeresting&r villagers that just so happen to be &dWerewolves&r."
+		""
+		"Slaying these beasts will give you &dWerewolf Flesh&r."
+	]
+	quest.0330479544A13698.quest_desc: [" Чтобы призвать Дикого, создайте скрижаль призыва, нажмите ПКМ по ритуальной жаровне и бросьте в неё рог, шип и крыло Дикаря. После этого появится босс, с которого выпадает &l&5дань уважения диким&r."]
+	quest.03F7CAC2ED33A645.quest_desc: [
+		""
+		"{image:kubejs:textures/quests/magic_apparatus.png width:190 height:150 align:1}"
+	]
+	quest.03F7CAC2ED33A645.title: "Чародейский аппарат"
+	quest.0424BD7E78D3CA8F.quest_desc: ["&o&8Неизвестно как получить&r&r  "]
+	quest.0424BD7E78D3CA8F.title: "&eАмулет вознесения&r"
+	quest.043568080A07BD71.quest_desc: ["Вы будете притягивать к себе все предметы в радиусе 8 блоков &8(Эту функцию можно отключить в инвентаре)&r"]
+	quest.0563F0FE59623813.quest_desc: [" Выглядит очень странно и интересно... Попробую посадить его и обложить вокруг камнем/древесиной."]
+	quest.06094615950AC062.title: "Other Conveyor Upgrades"
+	quest.062798D0DC2BC51B.quest_desc: ["Телепортирует к месту вашей последней смерти, но у вас будет &4половина сердца&r\\n\\nТолько для &5проклятых&r"]
+	quest.065B70A9AA8BE8E8.quest_subtitle: "С помощью него можно удобно настраивать свои механизмы, а так же разные трубы."
+	quest.066438B01655D866.quest_desc: [
+		"Хотя их &dСущность&r полезна, мы также можем захватить этих Духов для дальнейшего использования. Звучит зловеще, не так ли?"
+		""
+		"Чтобы стать Охотником на Духов, вам сначала нужно создать &dФокус Мести&r. Он используется для &aЗаморозки Духов&r на месте, затем вы размещаете &9Коробку Вечного Закрытия&r рядом с Духом. Затем он засосет Духа для дальнейшего использования."
+	]
+	quest.066438B01655D866.title: "Захват &dДухов&r"
+	quest.07310CC937B4EC70.quest_desc: [
+		" Тут представлен простейший автокрафт верстака и максимально возможная мэ сеть."
+		""
+		"{image:kubejs:textures/quests/me2.png width:190 height:100 align:1}"
+	]
+	quest.080232FE1C2B809B.quest_desc: [
+		"&bArs Nouveau"
+		"&bBotania"
+		"&bEnigmatic Legacy"
+		"&bEvilCraft"
+		"&9Mekanism"
+		"&9Applied Energistics 2"
+		"&9Industrial Foregoing"
+		"&9Flux Networks"
+	]
+	quest.080232FE1C2B809B.quest_subtitle: "Техномагическая РПГ сборка по майнкрафту на версии 1.21.1"
+	quest.080232FE1C2B809B.title: "Scale of Time"
+	quest.080B5CD84BBBE085.quest_desc: ["Искаженное сердце открывает доступ к новым &3свиткам&r которые могут быть полезны "]
+	quest.085C0374AED6D4F3.quest_desc: ["+1 ячейка для &eкольца&r &o&8Неизвестно как получить&r&r"]
+	quest.08A759F46B413CA0.quest_desc: ["&8&mКогда найдешь его, попробуй использовать...&r&r"]
+	quest.0B41B979AAFB0B34.quest_desc: ["Эффект &8иссушения&r при атаке и &aиммунитет&r к негативным эффектам"]
+	quest.0B41B979AAFB0B34.title: "Жемчуг бездны"
+	quest.0B9F2B443813F43C.quest_desc: [
+		"Вы когда-нибудь хотели иметь возможность атаковать мобов лопатой, и это было бы больно? Я бы спросил почему, но это EvilCraft."
+		""
+		"Ну, не ищите дальше! Это служит и оружием, и инструментом для разрушения мягких вещей!"
+	]
+	quest.0B9F2B443813F43C.title: "&aОстрые &cКогти"
+	quest.0BB0DF36B079558F.quest_desc: [
+		"The &6Entangled Chalice&r is just like an Ender Tank."
+		""
+		"When placed in the world, it can pump in Blood. When activated in your inventory, it will try to fill up your items that use &cBlood&r as a resource."
+		""
+		"If you want to make more Chalices using the same network, just use the crafting recipe that uses a Chalice instead of a gold ingot."
+	]
+	quest.0BB0DF36B079558F.title: "&dEntangled Chalice&r"
+	quest.0D47AF5AE8AA4024.quest_desc: ["Даёт возможность открывать &dэндер-сундук&r из инвентаря и по горячей клавише. Не нужен тем, у кого надето &5Кольцо Семи Проклятий&r"]
+	quest.0DEE1EAE195A6D92.quest_desc: [" Для того, чтобы получше понять магию придется найти &eарчивудскую древесину"]
+	quest.0DEE1EAE195A6D92.title: "Арчивуд!"
+	quest.0E2269C7178D613D.quest_desc: [" Позволяет привязаться к любой точке мира с помощью комбинации Shift + ПКМ, а затем мгновенно телепортироваться к ней из любого места, потратив сам свиток."]
+	quest.0E8647B8EB4AAC41.title: "Pink Slime \\& Liquid Meat"
+	quest.0EAF01037BB20BCB.quest_subtitle: "Summons Zombies"
+	quest.0EC2053B191C55C6.quest_desc: [
+		"Extracts latex from logs."
+		""
+		"Check JEI for acceptable logs and latex amounts."
+	]
+	quest.0F49ED3CE506B789.quest_desc: [" Цветок, который вырабатывает ману за счет того, что кушает разную еду."]
+	quest.10798D61B1E7F0DD.quest_subtitle: "Основной полезный механизм. С помощью которого можно дробить предметы."
+	quest.10EF30B919EBA5C6.quest_desc: [
+		"Это кирка с надписью Fortune V. Вот и все."
+		""
+		"Она точно не призовет духов, когда вы копаете. &oОпределенно не призовет.&r"
+	]
+	quest.10EF30B919EBA5C6.title: "Мстительная кирка"
+	quest.11072F3C4805062D.quest_desc: ["Полёт в пределах &bМаяка&r за счёт &aОпыта&r"]
+	quest.12F3A604329EC604.quest_subtitle: "Increases the Efficiency of EvilCraft Machines"
+	quest.141440E7A1D1B25B.quest_desc: [" Для того чтобы получить &5Исходный самоцвет &fнужно в камеру впитывания положить 1 &1лазурит &fи подождать немного."]
+	quest.151E8E326F1A0AD2.quest_desc: ["Удивительно, но это сработало!!!"]
+	quest.151E8E326F1A0AD2.title: "Жизнь!"
+	quest.15CF089C660EE431.quest_desc: [" Удобный способ переносить ману из бассейнов в механизмы."]
+	quest.171CE43D7C1A2B03.quest_desc: [
+		"&4D1kyyysha&f: Dev, Quests, Translator, Custom crafts."
+		"&4X1kkan&f: Dev, Quests, Resource Pack."
+	]
+	quest.174438ADACB503E2.quest_desc: ["Хранилище для накопленного &aОпыта&r"]
+	quest.189003B4D057A1AA.quest_desc: ["Создаётся из &5Нечистивой сущности&r"]
+	quest.191BACFFAEA4C7C7.quest_subtitle: "Основной полезный механизм. С помощью которого можно плавить предметы."
+	quest.1942EB13C94BB458.quest_desc: [""]
+	quest.199E7C89584C3DB1.quest_subtitle: "Removes Bad Potion Effects"
+	quest.1A36998263FFF6C9.quest_desc: ["Большая &eмобильность&r и &aнеуязвимость&r к урону от падения"]
+	quest.1A37DFE9E064526D.quest_subtitle: "Мультинструмент, который копает очень быстро. Чтобы сменить его скорость зажмите SHIFT и крутите колесиком мыши."
+	quest.1A815EE1CF604CE6.title: "Комплект брони колдуна 1 уровня"
+	quest.1B841CE97AF31255.quest_desc: ["Чтобы создать &6глифы &fвам понадобится данный писарский стол."]
+	quest.1B96B03DB8FCAA36.quest_desc: ["Повышенный радиус подроба сфер &aОпыта&r, а также возможность совершенствовать свои &eспособности&r в зависимости от накопленного &aОпыта&r\\n\\nТолько для &5проклятых&r"]
+	quest.1D0966690CE9B6AD.quest_desc: ["Камни стихий нельзя скрафтить, только найти &8(но есть исключения)&r"]
+	quest.1D0AE4EC551F0A88.quest_desc: ["Переносит только &5проклятья&r с предмета на книгу"]
+	quest.1D6D7DCAF5943B14.quest_desc: [
+		" Вы боец «Мордоворотов», элитного отряда государства Артрит. Десятилетия войны с Империей Зла обернулись поражением на всех фронтах, и Совет решился на запретное: &dОбряд Переноса&r. Его описание нашли в руинах &5Хрономантов&r, забытой цивилизации, которая когда-то хранила &6Весы Времени&r, артефакт, способный уравновесить или опрокинуть саму историю."
+		""
+		" Хрономанты не делили мир на магию и машины: их маги строили реакторы, а инженеры говорили с духами. Но однажды одна сторона захотела перевесить другую. Весы треснули, восемь гирь разлетелись по эпохам, а цивилизация исчезла за одну ночь."
+		""
+		" Обряд забросил вас в эпоху, где гири ещё можно найти. Поток времени не прощает чужаков: всё снаряжение растворилось в нём, кроме амулетов, путеводителей и того, что вы сжимали в руке, &6Треснувших Весов&r. Без гирь они бесполезны."
+		""
+		" Соберите четыре гири &dЧаши Магии&r и четыре гири &bЧаши Технологий&r, отнимите у древних чудовищ &eОсь Равновесия&r и восстановите Весы. Только на &6Алтаре Равновесия&r, где магия и техника стоят друг напротив друга, Весы смогут вернуть вас домой. Подробности в главе &6Весы Времени&r."
+		""
+		" Времени у вас достаточно. Верно же?"
+	]
+	quest.1D794DE95C9FF6C7.quest_subtitle: "Increase the Speed of EvilCraft Machines"
+	quest.1DA0A87C471A38AC.quest_desc: [
+		"&cEvilCraft&r has its own Mob Farm!"
+		""
+		"To start this, you'll need to craft at least 33 &cDark Blood Bricks&r. With these, we'll build a structure that is strong enough to contain the summoned spirits."
+		""
+		"You'll also need a spirit trapped in a &9Box of Eternal Closure&r. This will determine the drops you'll get."
+		""
+		"To build this, you need to build a cuboid structure with enough room for the mob to spawn. The minimum size is 3x4x3, which has enough room to spawn mobs like zombies. Make sure to place a &9Spirit Furnace&r on one of the faces so you can interact with the structure."
+		""
+		"If you want to spawn bigger mobs, you'll need to make a bigger structure."
+		""
+		"{image:atm:textures/questpics/evilcraft/evilcraft_spiritfurnace.png width:125 height:150 align:1}"
+	]
+	quest.1DA0A87C471A38AC.title: "&aMob Farms using&r &cBlood&r!"
+	quest.1E3471513C75CC54.quest_desc: [
+		"Если оставить ведро крови на земле достаточно долго, оно высохнет и превратится в &cЗатвердевшую кровь&r."
+		""
+		"Помимо того, что это невероятно негигиенично, нам нужны все виды крови для нашего прогресса. Даже засохшая кровь."
+		""
+		"Она снова превратится в кровь под дождем или при разбивании ее обычными инструментами. Если вы разобьете ее с помощью &9Огнива&r, то вместо этого получите &dОсколки крови&r."
+	]
+	quest.1E3471513C75CC54.title: "Сушка... &cКрови?&r"
+	quest.1F70574DB2132758.quest_subtitle: "Лук, которому вместо стрел нужна энергия."
+	quest.1F8BC2A4CF055038.quest_subtitle: "A Reusable Ender Pearl"
+	quest.20CD3EA71CF9FFD1.quest_desc: [" С помощью поставщика и шаблонов в нем можно поставлять нужные ресурсы для крафта в тот или иной механизм, либо в молекулярный сборщик."]
+	quest.20CD3EA71CF9FFD1.title: "МЭ поставщик шаблонов"
+	quest.20D208B606F6F81E.quest_desc: ["Артефакты, которые можно случайно найти в &eсундуках&r или &aскрафтить&r"]
+	quest.20D208B606F6F81E.title: "Артефакты"
+	quest.21EF9A40FB01EADC.quest_desc: ["Доступные для создания книги из мода &5Enigmatic Legacy&r могут помочь вам как и в выживании с проклятиями, так и без таковых. Пассивно активны если находятся в вашем &aинвентаре&r"]
+	quest.23E374F0E7F1D896.quest_desc: [" Генерирует &dИсток &fблагодаря убийству мобов и разведению животных."]
+	quest.24BA09ABE6005D4A.quest_desc: ["Довольно редкий артефакт, используется во многих крафтах."]
+	quest.25616C4260F9DFBE.quest_desc: ["При попадании по противнику в броске &4не выпадает обратно&r"]
+	quest.25DDAD13E4197ECA.quest_desc: ["Перенос &aчар&r с предмета на книгу"]
+	quest.26C290F0EA33D11C.quest_desc: ["Странно, но это кольцо вы не брали с собой во время ритуала. Похоже, оно само нашло вас когда ваш амулет пробудился. От этого кольца исходит зловещяя аура, но при этом манящая, как-будто скрывает в себе невоображаемые силы... &7Вы не уверены, стоит ли его надевать, и как это обернётся для вас в дальнейшем.&r"]
+	quest.26F4CE907ABE8FDC.quest_desc: ["Выпадает с &5иссушителя&r, используется в крафтах проклятых предметов"]
+	quest.28BF66D1B8CD4D44.quest_desc: [
+		"&dМетлы&r можно сделать из частей метлы. Каждая метла состоит из 3 частей: стержня, колпачка и щетки."
+		""
+		"Каждую часть можно создать, комбинируя голую часть с определенными предметами, чтобы придать им определенные модификаторы. Поскольку модификаторов слишком много, чтобы их вводить, обязательно проверьте руководство для получения дополнительной информации!"
+		""
+		"Чтобы создать метлу, просто поместите каждую часть на верстак. Для правильной работы метлы потребуется кровь."
+	]
+	quest.28BF66D1B8CD4D44.quest_subtitle: "Broom Broom"
+	quest.28BF66D1B8CD4D44.title: "&cКровавые&r &dМётла&r"
+	quest.290FAB3DE8FD04E7.quest_desc: ["Works like the &aMace of Distortion&r, except it causes an AoE explosion instead."]
+	quest.293B314B23F4B0AC.quest_desc: ["Вместе со снаряжением&7(которого у вас более нет)&r вам дали по загадочному амулету который должен был помочь в поисках потерянных артефактов. Однако, с перемещением в это время артефакты преобразились и стали обладать новыми свойствами которых не бывало ранге. Вместе с этим амулеты стали неким оберегом для вас и вашей души, так, что даже не надевая их можно почувствовать всю мощь что таится в них"]
+	quest.293B314B23F4B0AC.title: "Проклятье?"
+	quest.2BA9D7312EB4E927.quest_desc: [" Для того, чтобы получить флюисовый кристалл нужно кинуть в воду 1 заряженный кристалл истинного кварца, кварц и редстоун."]
+	quest.2C43FBF6C4D6F25C.quest_desc: [" С помощью этого стола можно применять нити в магические доспехи."]
+	quest.2CB69634F6A6E53E.quest_desc: [
+		"Трудно не заметить подобные структуры, из их центра светит яркий луч в небо."
+		""
+		"В центре &9темного храма&r есть &aПогодный аккумулятор&r. "
+		""
+		"Мы можем улучшить его и исплользовать для создания некоторых предметов которые понядобятся нам по пути, включая &dГромовых бомб&r!"
+	]
+	quest.2CB69634F6A6E53E.title: "&9Тёмные храмы&r"
+	quest.2CCFEE98FE3B2E97.title: "Blocks"
+	quest.2DD0A6A988C9917D.quest_desc: ["Основа для крафта \\n\\nТолько для &5проклятых&r"]
+	quest.2E08BB1601EEC864.title: "Комплект брони боевого мага 1 уровня"
+	quest.2E2B1F298EE407DA.title: "Комплект брони чародея 1 уровня"
+	quest.2EB2A4C7A1121061.quest_desc: ["Только для &5проклятых&r"]
+	quest.2F1252C4360498D8.quest_desc: ["+1 слот к &eамулетам&r"]
+	quest.2FEA30467DFED421.quest_desc: ["&m&8Бесполезен&r&r"]
+	quest.3027584AA6138E6D.title: "Conveyor Insertion \\& Extraction"
+	quest.3046C0365AE04F88.quest_desc: ["Собирает урожай в области 3x3x3, вспахивает землю областью 3x3x1. Можно отключить эту функцию"]
+	quest.31459C83C36E5A63.quest_desc: ["Копает 3x3x1. Можно отключить эту функцию"]
+	quest.31C2EE3D0B9F33C9.quest_desc: ["Основа свитков доступных с самого начала"]
+	quest.31FD9EA513E0D010.quest_desc: [
+		"&cEvilCraft&r — магический мод, основанный на довольно злых вещах. Собирайте кровь своих врагов и используйте силу древнего источника зла!"
+		""
+		"Все в этом моде можно найти в путеводителе, &aИстоки Тьмы&r."
+		""
+		"Для начала найдите себе &9Тёмные камни&r."
+	]
+	quest.31FD9EA513E0D010.title: "&aДобро пожаловать в &r&cEvilCraft&r!"
+	quest.339DF320DDCAD98B.title: "Item \\& Fluid Transport"
+	quest.33EBC06722DD2077.quest_desc: [" В нем можно хранить &l&dИсток&r."]
+	quest.35EBB98E1E74AEEE.quest_desc: ["&8&o&m???&r&r&r"]
+	quest.35EBB98E1E74AEEE.title: "???"
+	quest.35F5A04AB524413A.quest_desc: ["Крайне полезный амулет"]
+	quest.35FA55BE8DF49EE8.quest_desc: [
+		"Using the power of a slain &9Vengeance Spirit&r, we can use the Blood Infuser to create &dGarmonbozia&r."
+		""
+		"This is &dPain&r and &dSorrow&r materialized. It's also the high-end crafting material for powerful tools and items in EvilCraft."
+	]
+	quest.35FA55BE8DF49EE8.title: "&dGarmonbozia&r"
+	quest.35FAF591C5DDCB8C.quest_desc: [" Чтобы призвать &4Стража Гайи&r, необходимо построить конструкцию, которую можно визуализировать с помощью &2лексикона Botania&r."]
+	quest.3621D379AD715164.quest_desc: ["&8Я бы не советовал...&r"]
+	quest.368AF2BDF9BD379C.quest_desc: ["Только для носящих кольцо семи проклятий"]
+	quest.378F86FFCC2A3932.quest_subtitle: "Документация Ars Nouveau"
+	quest.3A627B23650EDF95.quest_desc: ["Используется для создания &5Злобного клинка&r"]
+	quest.3A75C6427D62A967.quest_desc: ["Позволяет самопроизвольно ускорятся на &aпробел&r. Тратит &cпрочность&r во время этого ускорения"]
+	quest.3AEEFD0FD84ACD51.quest_desc: ["Вы не сможете наносить &4урон&r мирным мобам с этой книгой в инвентаре. Хоглины становятся &oнейтральными&r\\n\\n&2Можно усовершенствовать&r"]
+	quest.3B16BDE5DD0B5503.quest_desc: [" Существует большое разнообразие &l&4ритуалов&r, которые могут помочь вам выжить в этом мире."]
+	quest.3B59A583494E7FD9.quest_desc: [" Блуждаю по миру вы можете наткнуться на магические цветы. &aОщущение будто я коснулся чего-то мистического?.."]
+	quest.3C9ABC69F3A4C5B6.quest_desc: ["Телепортирует все предметы в радиусе 16 блоков в ваш инвентарь &8(Так-же может быть выключен в инвентаре)&r"]
+	quest.3D87AEA9638717CD.quest_desc: [" Улучшенная книга заклинаний, с помощью которой можно использовать &6глифы &f3 уровня."]
+	quest.3DD510C1DBF9457E.quest_desc: ["Крайне полезный и не дорогой амулет"]
+	quest.3DFD0DE7F6E49FAF.quest_desc: ["Удобный предмет для экономии места в инвентаре и одновременного использования книг"]
+	quest.3E18770ED40D7F18.quest_desc: [
+		" Блуждая по миру вы можете найти метеорит, но если удача не на вашей стороне стоит сделать метеоритный компас."
+		""
+		""
+		"{image:kubejs:textures/quests/meteorite.png width:190 height:100 align:1}"
+		"{image:kubejs:textures/quests/meteorite2.png width:190 height:100 align:1}"
+	]
+	quest.3E18770ED40D7F18.quest_subtitle: "Найдите метеорит!"
+	quest.3E18770ED40D7F18.title: "Начало чего-то большего"
+	quest.3E6706BC4C318A40.title: "Other Machines"
+	quest.3ED3FFEB3DECCB26.quest_desc: ["Даёт временную &aнеуязвимость&r от огня и не только"]
+	quest.40888A2C17D8FFF6.quest_desc: [
+		"Используя Кровавый наполнитель, вы можете создавать &cСаженцы Дерева Мёртвых&r, которые вырастают в &dДеревья Мёртвых&r."
+		""
+		"Бревна и доски полезны для создания нескольких инструментов и предметов в EvilCraft."
+	]
+	quest.40888A2C17D8FFF6.title: "Деревья Мёртвых"
+	quest.4096F4A501AB0261.quest_desc: ["Похоже вы всё таки осмелились экипировать данное &5кольцо&r. Чтож, возможно, всё не так уж и плохо если вы, конечно, не надели его &oв самом начале своего пути&r. В таком случае придётся вам не сладко... Но и без плюсов не обойтись, кольцо даёт доступ к новым, ранее неизвестным знаниям, которые помогут вам пережить бремя ношения этого кольца, пока вы не найдёте способ &cизбавится&r от кольца, либо &eослабить&r его действие."]
+	quest.4096F4A501AB0261.title: "Первородный грех"
+	quest.40CD192E95473DD4.quest_subtitle: "Не плохой способ выработать энергию на начальной стадии развития."
+	quest.418284BCF1994D71.quest_subtitle: "Улучшенный вырезатель"
+	quest.41E8550FC36ABCA5.quest_desc: ["Для того чтобы посмотреть крафты Бесконечных инструментов наведитесь в JEI на &bЭлитный&r/&aМаксимальный&r верстак и нажмите на кнопку U."]
+	quest.422A36EEB6675EE7.quest_desc: ["Амулеты это сильные артефакты которые могут помочь в разных ситуациях. Некоторые из них можно скрафтить, а некоторые только найти."]
+	quest.427C3AFC0FF131CD.title: "Fluids"
+	quest.42F62FA0AC5A1ADB.quest_desc: ["Нажмите ПКМ с мечом в руках чтобы отскочить назад"]
+	quest.43412BB4DC6EC1DF.quest_desc: [" Инструмент для настройки Реле источника и автоматизации существ."]
+	quest.43E0F077DA351EFA.quest_desc: ["Только для &5проклятых&r"]
+	quest.4504F50AD140E8A0.quest_desc: ["Только для &5проклятых&r"]
+	quest.4659E3BEFF2C683C.quest_desc: ["Урон полученный вашими питомцами будет перенаправлен &4Вам&r. Таким образом ваши питомцы не смогут умереть пока не умрёте &4Вы&r &8(в пределах 24 блоках от вас)&r\\n\\n&2Можно усовершенствовать&r"]
+	quest.47CBE843C2C1E1D4.quest_desc: ["&n&l&#8A54F4м&#7562E5у&#5F70D7з&#4A7EC8ы&#348CBAк&#1F9AABа&r"]
+	quest.485AFAE5BBEF2FC7.title: "Animals"
+	quest.4978A9B616362CCE.title: "&aРанг 2&r: Больше &cКрови&r"
+	quest.4A34355DCC0E40AE.quest_desc: ["Рекомендуется носить данный камень без брони"]
+	quest.4B9875CEC3393F0E.quest_desc: ["На &aПКМ&r можно бросить клинки. Клинки проклинают жертву нанося &cкритический&r урон\\n\\nТолько для &5проклятых&r"]
+	quest.4CEFC0B31305D8C6.quest_desc: ["Увеличивает ваши &eхарактеристики&r в зависимости от количества &5проклятий&r на вашем снаряжении"]
+	quest.4D7B6842B9F53459.quest_desc: ["Gives you a speed boost + step height!"]
+	quest.4DF7E2149F4BD8CC.quest_desc: ["To insert the desired potion, just right click with the &2Primed Pendant&r in hand to open its inventory."]
+	quest.4DF7E2149F4BD8CC.quest_subtitle: "Applies Potion Effects"
+	quest.4E2ADDCDC5DF12BB.quest_desc: ["Неуязвимость к заморозке + заморозка противника при атаке"]
+	quest.4EBED8ABC8C863A4.title: "&aRank 3&r: Even More &cBlood&r"
+	quest.4EE4A3E51D257631.quest_desc: [" С помощью него можно управлять разными механизмами из этого мода."]
+	quest.4EE4F7FE3B8095BF.quest_desc: ["&n&lОчень&r&r могущественный предмет"]
+	quest.4EE4F7FE3B8095BF.title: "&5Бесконечность"
+	quest.50869C575438EEEE.quest_desc: [" Генерирует &dИсток &fблагодаря поглощению еды."]
+	quest.50E91BE96A69487A.quest_desc: [" Гайя 2 уровня. С него падают кости судьбы, а с костей падают &4мощные &rреликвии."]
+	quest.51B24CC5E9332C1E.quest_desc: [
+		"Иногда, когда вы убиваете моба, появляется &dДух Мести&r."
+		""
+		"Их &dСущность&r, похоже, полезна для создания более продвинутых предметов в EvilCraft."
+		""
+		"Не нашли много Духов? Сделайте &9Кольцо Мести&r и включите его, чтобы привлечь больше Духов во время сражений."
+	]
+	quest.51B24CC5E9332C1E.title: "Месть &dДухов&r"
+	quest.51DD317C37546466.quest_desc: ["&8Пути назад нет...&r"]
+	quest.523BCDA7CA265EEF.quest_desc: [" Комплекты брони 2 и 3 уровня делаются на чародейском аппарате, подробный рецепт находится в JEI."]
+	quest.523BCDA7CA265EEF.title: "Комплекты брони 2, 3 уровня"
+	quest.525517F1625A9BCB.quest_desc: [
+		"Моб слишком сильно ударился об пол и разбрызгал свою &cКровь&r повсюду? О нет!"
+		""
+		"В любом случае."
+		""
+		"Вы можете использовать &cКровавый пьедестал&r, чтобы поглотить эту драгоценную &cКровь&r для дальнейшего использования!"
+		""
+		"Хотите автоматизировать сбор крови? Поместите &9Шипованную пластину&r на вершину пьедестала, а затем поставьте на нее моба."
+	]
+	quest.525517F1625A9BCB.title: "&aСбор&r &cПятен крови&r"
+	quest.5263BD9D86087E68.quest_desc: [" С помощью него можно сделать руны."]
+	quest.529974AB7D0F0ADE.quest_subtitle: "Основной полезный механизм, с помощью которого можно обогащать руды."
+	quest.530A234C2B93EF5F.quest_desc: ["Похоже, эта книга может помочь мне разгадать тайны всех этих амулетов и колец. Нужно будет обязательно её прочитать"]
+	quest.5329EC9BD9E981E1.quest_subtitle: "С помощью этого механизма можно получить разные сплавы."
+	quest.540B857F043C24D5.title: "Bio Power"
+	quest.5449F119CE50D88B.quest_desc: ["Работает как бесконечная &aкостная пыль&r"]
+	quest.55820773BDD5319D.quest_desc: ["Добро пожаловать в &aIndustrial Foregoing&f!"]
+	quest.55820773BDD5319D.title: "Industrial Foregoing"
+	quest.56404AEAE44047E3.quest_desc: ["Предметы после смерти телепортируются к вам, но сам свиток остаётся на месте вашей смерти"]
+	quest.568ECD27F37FAD36.quest_desc: ["Можно комбинировать с &9зельями&r"]
+	quest.56FB82DEB944F758.quest_desc: ["Holding right click will charge up the Mace to do an AoE attack using &cBlood&r. Sneak-right clicking will change the power level. The higher the power level, the more damage it will do at a higher cost of Blood."]
+	quest.5746F6C7EBE48584.quest_desc: [" Улучшенная книга заклинаний, с помощью которой можно использовать &6глифы &f2 уровня."]
+	quest.58F658F40936C903.quest_desc: [
+		" Самая простая мэ сеть."
+		""
+		"{image:kubejs:textures/quests/me.png width:190 height:100 align:1}"
+	]
+	quest.58F658F40936C903.title: "Первая МЭ сеть"
+	quest.59036A2741E7A8AA.quest_desc: [
+		"Хотите создать яйцо призива из духа, которого вы поймали в этой коробке?"
+		""
+		"&9Раниматор Духов&r делает именно это. Дайте ему много &cКрови&r и яйцо, и, конечно, &9Коробку Вечного Закрытия&r с Духом, из которого вы хотите создать яйцо призива, и он попытается создать яйцо призива!"
+		""
+		"Примечание: некоторые мобы не могут быть использованы для создания яиц."
+	]
+	quest.59036A2741E7A8AA.title: "&aСоздание&r &9Яиц Призива&r"
+	quest.59F24080ABF20FFD.quest_desc: ["&o&8Неизвестно как получить&r&r"]
+	quest.5A8F4CA0F09F4842.quest_desc: [
+		"Нужно снять &dЧары&r с найденного предмета? Может быть, вы хотите снять проклятие? Это можно сделать с помощью &cОчистителя&r."
+		""
+		"Для этого сначала поместите не менее 3 ведер крови в Очиститель. затем бросьте туда предмет, с которого вы хотите снять чары."
+		""
+		"Затем добавьте &cКровавую Книгу&r. Кровавая Книга поглотит одно из чар с предмета и превратит его в книгу чар."
+	]
+	quest.5A8F4CA0F09F4842.title: "Удаление &dЧар&r и &dПроклятий&r"
+	quest.5D9387FB7A693E22.quest_desc: ["&4Фантомы&r больше не будут появлятся по близости. Ваши характеристики в темноте будут &eповышены&r"]
+	quest.5E5452E6F71654C9.quest_desc: ["Возвращает к месту спавна, или кровати, если имеется"]
+	quest.5E87BB7E73B6101F.quest_desc: [" Генерирует &dИсток &fблагодаря сжиганию горющих блоков, предметов."]
+	quest.600F66B13B29708B.quest_desc: ["Either with the flesh of &aPlayers&r or &dWerewolves&r, you can create an &aInfinite Food Source&r using the power of Garmonbozia!"]
+	quest.601A9DF1B2D01E4F.quest_desc: ["Чистое сердце? Может ли оно помочь с проклятьями?"]
+	quest.60E53E8E03525581.title: "Портал в Эльфхейм"
+	quest.619D6682FACE8A07.title: "Заготовки!"
+	quest.61A04C6152C6D909.quest_desc: [
+		" На первой фотографии показано как выглядит сама структура. А на второй фотографии как выглядит внутри."
+		""
+		"{image:kubejs:textures/quests/reactor.png width:190 height:100 align:1}"
+		"{image:kubejs:textures/quests/reactor2.png width:190 height:100 align:1}"
+		""
+		"&a В дальнейшем можно увеличить в длину, ширину и в высоту."
+		""
+		"&a В один из четырех портов мы вводим воду для того, чтобы остужать реактор. В другой мы вводим ядерное топливо, а из других извлекаем ядерные отходы и пар. Для того, чтобы поменять режим порта ввод/вывод кликаем &4конфигуратором &aSHIFT+ПКМ."
+	]
+	quest.61A04C6152C6D909.quest_subtitle: "Мультиблочная структура."
+	quest.61A04C6152C6D909.title: "Ядерный реактор"
+	quest.61ADF81CD1E19A14.quest_desc: ["Будет очень полезен для шахтёров"]
+	quest.62884C9595B63406.quest_desc: ["Когда находится в инвентаре:\\n\\nУвеличивает в 1,5 раз &aурон &rпо &cРазбойникам&r\\nУменьшает в половину &aурон&r от &cРазбойников&r\\nОдин раз может уберечь от &4Смерти&r"]
+	quest.62A262A706CFCAF0.quest_desc: [
+		"Мы больше не будем создавать Тёмные усиленные камни, используя лужи крови."
+		""
+		"Вместо этого мы можем заставить &9Кровавый наполнитель&r делать всю грязную работу за нас. Это позволит вам напрямую наполнять предметы кровью!"
+		""
+		"Их также можно улучшить с помощью &6Обещаний&r. Это одна из основных машин, используемых для прогресса!"
+	]
+	quest.62A262A706CFCAF0.title: "&cКровавый наполнитель&r"
+	quest.62CE0FFAF6352287.quest_desc: [
+		"Машины EvilCraft можно модернизировать с помощью &6Обещаний&r. Каждое Обещание будет иметь разные эффекты, но сначала нам нужно будет модернизировать наш Кровавый наполнитель, чтобы разблокировать больше рецептов."
+		""
+		"Для этого нам нужно создать &6Promise of Tenacity: Tier 1&r. Обычно это просто увеличивает емкость хранилища машины. Для Кровавого Наполнителя это разблокирует больше рецептов!"
+	]
+	quest.62CE0FFAF6352287.title: "&aУлучшение наших машин&r"
+	quest.63AE4568375DD1BF.quest_desc: ["With &dGarmonbozia&r, we can now create our own &aEnvironmental Accumulator&r. That's a lot to type out, I'm gonna be honest."]
+	quest.63AE4568375DD1BF.title: "Our Own Weather Accumulator"
+	quest.64D4A7EA9D2881BE.quest_desc: ["Огромный + к защите и другие преимущества"]
+	quest.64EC182B81BD8B86.quest_desc: [
+		"Для продвижения нам нужно будет создать наш первый &5Тёмный усиленный камень&r."
+		""
+		"Для этого вам нужно будет собрать не менее 5 ведер крови в вашем &aЭкстрактор Крови&r. После того, как вы собрали, сделайте отверстие с не менее чем 5 блоками пространства, а затем заполните его кровью."
+		""
+		"После того, как вы создали свою лужу крови, бросьте в нее &9Тёмный камень&r, чтобы наполнить ее."
+	]
+	quest.64EC182B81BD8B86.title: "&dНаполнение Темных камней&r &cКровью&r"
+	quest.64F7C9AFD4BBB7E9.quest_desc: ["Основа для колец, также добавляет +1 к &aброне&r"]
+	quest.655D52905B760B9B.quest_desc: ["Похоже, книга не имеет всех знаний без самостоятельного изучения и прямого взаимодействия с предметами "]
+	quest.656FAC5943911C87.quest_desc: [" Для не большой мэ сети достаточно 1 МЭ-регулятора. Но максимально возможный это 7 на 7 на 7 каркас из МЭ-регуляторов"]
+	quest.65A8EF176DF7E0AB.quest_subtitle: "Mekanism - технический мод."
+	quest.66992D4545E6918D.quest_desc: ["Можно найти только в Энде&8&m(или если вам очень повезло)&r&r"]
+	quest.66CD3ED3E3E73CB7.quest_desc: [" Хмм... Что можно с этим сделать? Возможно налить воды и смешать с лепестками разных цветочков??"]
+	quest.674E2690D66ECD6E.quest_desc: [
+		"When it's a thunderstorm, throwing in a &aWeather Container&r into the &aEnvironmental Accumulator&r will harness the power of the storm."
+		""
+		"Using this, we can create items that allow us to control Lightning at will."
+	]
+	quest.674E2690D66ECD6E.title: "&aВы были&r &9поражены громом&r"
+	quest.67953E8ACD48198E.quest_desc: [" Хранилище &bманы&r."]
+	quest.68295385731298E6.quest_desc: ["Один из самых сильнейших камней стихий"]
+	quest.68318811CCC28320.quest_desc: [
+		"Комбинация &aЗатвердевших осколков крови&r с &9Тёмным усиленным камнем&r создаст Кровавые Инфузионные Ядра."
+		""
+		"&9Кровавые Инфузионные Ядра&r являются основными компонентами для крафта нескольких машин в EvilCraft."
+	]
+	quest.68318811CCC28320.title: "&aИнфузионные ядра&r"
+	quest.69C20FABEFF369FF.quest_desc: ["Чувствуйте себя как рыба в воде"]
+	quest.6A8F1B36A36E9593.title: "Процессоры"
+	quest.6AB77E19482D5A1F.quest_desc: ["Соедините в крафте с любым снаряжением для полной его &2починки&r"]
+	quest.6C001E18093FC037.title: "Plants"
+	quest.6C26BAFEE7EE70C3.quest_desc: ["Требует жертву в виде &lАмулет вознесения&r "]
+	quest.6C26BAFEE7EE70C3.title: "&5Амулет презрения&r"
+	quest.6CA1D90CCE17097D.quest_subtitle: "A One-Time Use Lightning Scepter"
+	quest.6DF255311B1EA37F.quest_desc: [" Цветок, который генерирует ману используя горящие предметы. (по типу уголь, доски, палки, бревна и т.п.)"]
+	quest.6F3FE4C7DB6320D4.quest_desc: ["Полёт в любом месте в обмен на большой объём &aОпыта&r. В пределах &bМаяка&r опыт не снимается"]
+	quest.6F4DF6A9ADCCE602.quest_desc: [" Создает портал не тратя свиток, в который можно войти и попасть к привязанным координатам."]
+	quest.6FE98ABF50A42EBD.quest_subtitle: "Первый способ выработки энергии."
+	quest.70700609D19D0AD9.quest_desc: ["Бросок можно &eусилить&r после удерживания &aПКМ&r до трёх звуковых сигналов"]
+	quest.72B6D877A1591133.quest_desc: [" Цветок, который генерирует ману если будет рядом вода."]
+	quest.730CE84F669768CD.quest_desc: ["Только для &5проклятых&r"]
+	quest.7344A2C37E70F0B3.quest_desc: ["Часть Сердца Земли. Требуется 8 частей чтобы воссоздать &aСердце Земли&r"]
+	quest.73688A1DCDB791FA.quest_desc: ["Это кольцо является основой большинства акссесуаров, при обычном ношении повышает &eудачу&r владельца"]
+	quest.7463837C46345755.quest_desc: [" Чтобы начать изучать магию вам понадобится эта книга, в ней ты сможешь хранить и создавать свои &eзаклинания"]
+	quest.74B0308336F5E017.quest_desc: [
+		"&cКровавый сундук&r можно использовать для ремонта предметов с помощью &cКрови&r."
+		""
+		"Однако отремонтированные предметы могут стать &dПроклятыми&r...."
+	]
+	quest.74B0308336F5E017.title: "Ремонт инструментов с помощью &cКрови&r"
+	quest.753B3EF7CC94A6DD.quest_desc: [
+		"This is a unique drop from &aPlayers&r, including when you die!"
+		""
+		"You &ocould&r get this by dying over and over, or by participating in PvP. Same thing!"
+	]
+	quest.75BA10C45E3C14D1.quest_desc: [" Генерирует &dИсток &fблагодаря поглощение зелий из соседних банок с зельями."]
+	quest.75CF9EAB75C3907E.quest_desc: [
+		"Используя силу &9Темных камней&r, мы можем создавать &aТемные резервуары&r."
+		""
+		"Они могут вместить 16 ведер любой жидкости, которую вы захотите, но вам, вероятно, понадобится это для всей &cКрови&r, которую вы будете собирать."
+		""
+		"Нужно, чтобы вмещалось больше? Просто объедините его в сетке крафта с другим Темным резервуаром."
+	]
+	quest.75CF9EAB75C3907E.title: "&aХранение&r &cЖидкостей&r"
+	quest.76722BE98E0B5F42.quest_subtitle: "Корпус, который используется во всех механизмах этого мода."
+	quest.7678D2492099FA9F.title: "&5Бремя опустошения"
+	quest.77B5B23A2C01ED7E.quest_desc: [
+		"The &9Kineticator&r works like a magnet for items and experience."
+		""
+		"The &eReverse Kineticator&r will instead repel items and experience."
+	]
+	quest.77B5B23A2C01ED7E.quest_subtitle: "Magnets"
+	quest.783ED4885DC395E1.quest_subtitle: "С помощью этой карты можно ускорить большинство механизмов из AE2."
+	quest.79C8FE83542AF275.quest_desc: ["Вам явно пришлось пройти через многое чтобы заполучить &l&o&5его&r"]
+	quest.79C8FE83542AF275.title: "&5Сердце бездны"
+	quest.7A93F07BE2E6EC97.quest_desc: [
+		"Когда идет дождь, бросьте &aПогодный контейнер&r, чтобы использовать силу дождя."
+		""
+		"С его помощью вы можете создать &9Бесконечное ведро воды&r или &9Бесконечный источник воды&r. Это оба невероятно полезные предметы!"
+	]
+	quest.7A93F07BE2E6EC97.title: "&aПусть будет&r &9Дождь&r"
+	quest.7B49437784697661.quest_desc: ["Такой амулет будет полезен только в связке с чем-то другим..."]
+	quest.7B524DAD8A33BF85.quest_desc: [
+		"Нужно больше крови от врагов? Конечно, нужно!"
+		""
+		"&dВенозный мечь&r позволяет собирать больше крови, а также больше трофеев с прикрепленной к нему добычей!"
+	]
+	quest.7B524DAD8A33BF85.title: "Венозный мечь"
+	quest.7C01C87C2A697A37.quest_desc: ["+1 к зачарованию &eудачи&r и не только"]
+	quest.7CC7D7A9705443DD.quest_desc: ["Универсальное кольцо"]
+	quest.7E39FB9F3E973009.quest_desc: [
+		"Suggestion:"
+		"Use some sort of wither-proof glass."
+	]
+	quest.7E79F52147B606F9.quest_desc: [
+		"Чтобы начать собирать кровь, нам нужно создать &cЭкстрактор крови&r."
+		""
+		"Пока он у вас в инвентаре, убийство мобов будет собирать кровь в экстрактор. &cКровь&r — важный ресурс в EvilCraft."
+		""
+		"Нужно увеличить хранилище экстрактора? Просто создайте еще один, а затем объедините их в сетке крафта!"
+		""
+		"Их также можно использовать для извлечения крови из &cЗастоев Крови&r, которые вы найдете (или создадите) на земле."
+		""
+		"Наконец, при наличии достаточного количества крови вы можете скрытно щелкнуть правой кнопкой мыши по земле, чтобы поставить ведро с кровью."
+	]
+	quest.7E79F52147B606F9.title: "&aСбор&r &cКрови&r"
+	quest.7F10733C49A1BCDF.quest_desc: [" Генерирует &dИсток &fблагодаря росту урожая и деревьев."]
+	task.06AAB3FB5D074364.title: "Mekanism"
+	task.0CBA68FE53885C9A.title: "Первая МЭ сеть"
+	task.0D92BA6CC88506E3.title: "Мистические растения!"
+	task.15A3B04F538788B1.title: "Исследование"
+	task.1AFD44C4291DAB59.title: "Убить стража Гайи"
+	task.1B2C20409AC96532.title: "Экипировка"
+	task.2AE56532511CAF67.title: "Глифы 2 уровня"
+	task.2F423A6DA86E409D.title: "Глифы 1 уровня"
+	task.371F40A649D43A99.title: "Камни стихий"
+	task.3D4B791A0B8CBA96.title: "Кольцо семи проклятий"
+	task.3DA764165C02351B.title: "Extended Crafting"
+	task.3E6BD80AD061738C.title: "Scale of time"
+	task.3FB4D1D4B26F3097.title: "Создатели сборки"
+	task.4CD2C34A23DBF314.title: "Автоматизация верстака"
+	task.50BBA8188E832D7D.title: "Артефакты"
+	task.5285B5062B6A5C74.title: "Полезные артефакты"
+	task.529AF6004FE7819C.title: "Sanguinary Pedestal"
+	task.52D6F14FEB974305.title: "Visit a Dark Temple"
+	task.56B539332C5883D1.title: "Глифы 3 уровня"
+	task.5A11B16F91313690.title: "Наденьте кольцо семи проклятий"
+	task.67CD06242E0C8681.title: "Книги"
+	task.74BD072BCE434F1B.title: "Цветы вырабатывающие ману!"
+	task.7880A3E0E6694E65.title: "Предыстория"
+	task.7BE40B5584A32A4C.title: "Амулеты"
+	chapter.4E476D71199E8149.chapter_subtitle: [
+		"Финал сборки: восемь гирь, Ось и Алтарь Равновесия"
+	]
+	quest.246EACDB4DDFCAF0.title: "Треснувшие Весы"
+	quest.246EACDB4DDFCAF0.quest_desc: [
+		"Всё, что осталось от Весов Времени. Без гирь они бесполезны."
+		""
+		"Записи последнего Хрономанта расскажут, где искать гири и как вернуть Весам силу."
+	]
+	quest.246EACDB4DDFCAF0.quest_subtitle: "С чего всё началось"
+	quest.7313CF78196FE948.title: "Пустая гиря"
+	quest.7313CF78196FE948.quest_desc: [
+		"Каждая из восьми гирь начинается с пустой формы."
+		""
+		"Делается на &eПродвинутом столе&r Extended Crafting из кристалтина, чёрного железа и звезды Незера. Понадобится восемь штук."
+	]
+	quest.14253434E2DB9437.title: "Гиря Жизни"
+	quest.14253434E2DB9437.quest_desc: [
+		"&aBotania&r: &eТерра-плита&r. Дух Гайи, терасталь, драконий камень и два миллиона маны."
+	]
+	quest.14253434E2DB9437.quest_subtitle: "Чаша Магии"
+	quest.52C03044B04C5D4B.title: "Гиря Источника"
+	quest.52C03044B04C5D4B.quest_desc: [
+		"&dArs Nouveau&r: &eАппарат зачарования&r. Четыре стихийных фокуса Ars Elemental, дань Вильдена и 10 000 источника."
+	]
+	quest.52C03044B04C5D4B.quest_subtitle: "Чаша Магии"
+	quest.3E5A469AF21D6ADB.title: "Гиря Крови"
+	quest.3E5A469AF21D6ADB.quest_desc: [
+		"&cEvilCraft&r: &eЭлитный стол&r. Тёмная сила, сферы крови, эссенция мщения и усиленные инвертированные потенции."
+	]
+	quest.3E5A469AF21D6ADB.quest_subtitle: "Чаша Магии"
+	quest.454DE19FA37E3254.title: "Гиря Проклятия"
+	quest.454DE19FA37E3254.quest_desc: [
+		"&5Enigmatic Legacy&r: &eЭлитный стол&r. Этериум, Сердце Космоса и Сердце Бездны. Последнее падает только с Дракона, убитого в Кольце Семи Проклятий."
+	]
+	quest.454DE19FA37E3254.quest_subtitle: "Чаша Магии"
+	quest.52FCC0B69DEC91D5.title: "Гиря Атома"
+	quest.52FCC0B69DEC91D5.quest_desc: [
+		"&aMekanism&r: &eАнтипротонный нуклеосинтезатор&r. 4000 mB антиматерии."
+	]
+	quest.52FCC0B69DEC91D5.quest_subtitle: "Чаша Технологий"
+	quest.01B15189C96F3DBA.title: "Гиря Сети"
+	quest.01B15189C96F3DBA.quest_desc: [
+		"&9Applied Energistics 2&r: &eЭлитный стол&r. Квантовые сингулярности, ME-контроллеры, компоненты 256k и 256M MEGA."
+	]
+	quest.01B15189C96F3DBA.quest_subtitle: "Чаша Технологий"
+	quest.10BFBB7F154FC542.title: "Гиря Машин"
+	quest.10BFBB7F154FC542.quest_desc: [
+		"&dIndustrial Foregoing&r: &eКамера растворения&r на эфирном газе. Розовая слизь, высший каркас, лазерный бур и генератор звезды Незера."
+	]
+	quest.10BFBB7F154FC542.quest_subtitle: "Чаша Технологий"
+	quest.5F29335B5DD32C5F.title: "Гиря Света"
+	quest.5F29335B5DD32C5F.quest_desc: [
+		"&eSolar Panels + Flux Networks&r: &eКомбинационный крафт&r. Четыре солнечные панели 4 уровня, огромное хранилище Flux и 500 млн FE."
+	]
+	quest.5F29335B5DD32C5F.quest_subtitle: "Чаша Технологий"
+	quest.1DAF339776DF49AA.title: "Ось Равновесия"
+	quest.1DAF339776DF49AA.quest_desc: [
+		"Ось держат древние чудовища. Собирается на &eАбсолютном столе&r 9x9 из трофеев боссов:"
+		""
+		"&6Cataclysm&r: игнитий, визерит, ядро пустоты, когти прилива, чудовищный рог, курсиум, древний металл, эссенция бури"
+		"&6Mowzie's Mobs&r: солнечный лик, ледяной кристалл, кованый шлем, клык наги"
+	]
+	quest.1DAF339776DF49AA.quest_subtitle: "Трофеи боссов"
+	quest.6D295817BDBAA6CB.title: "Весы Времени"
+	quest.6D295817BDBAA6CB.quest_desc: [
+		"Треснувшие Весы кладутся в &eЯдро крафта&r Extended Crafting, восемь гирь и Ось на пьедесталы вокруг."
+		""
+		"Ядру понадобится &c2 миллиарда FE&r. Подведите Flux."
+	]
+	quest.6D295817BDBAA6CB.quest_subtitle: "Магия и техника в одних руках"
+	quest.756059A77E1585BB.title: "Сердце Алтаря"
+	quest.756059A77E1585BB.quest_desc: [
+		"Центр Алтаря Равновесия. Делается на &eЭлитном столе&r."
+		""
+		"Схема постройки и голограмма есть в книге &5Хроники Хрономанта&r."
+	]
+	quest.302EE67BD1975EFF.title: "Обряд Равновесия"
+	quest.302EE67BD1975EFF.quest_desc: [
+		"Постройте Алтарь Равновесия по схеме из книги, возьмите Весы Времени в руку и нажмите ПКМ по Сердцу Алтаря."
+		""
+		"Если чего-то не хватает, Сердце скажет, каких блоков. Во время обряда отойдите от колонн."
+	]
+	quest.302EE67BD1975EFF.quest_subtitle: "Финал"
+	quest.4AAA41394B75497A.title: "Эпилог"
+	quest.4AAA41394B75497A.quest_desc: [
+		" Чаши замирают вровень, и на миг вы видите всю историю сразу. Империя Зла была основана потомками тех Хрономантов, что когда-то перевесили Весы в свою сторону. Победить её силой значит повторить их ошибку."
+		""
+		" Вы возвращаетесь в Артрит не с оружием, а с равновесием. Что вы с ним сделаете, решать вам."
+		""
+		"&6Спасибо, что прошли Scale of Time!"
+	]
+}

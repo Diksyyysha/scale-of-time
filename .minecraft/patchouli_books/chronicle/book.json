@@ -1,0 +1,10 @@
+{
+  "name": "Хроники Хрономанта",
+  "landing_text": "Записи последнего Хрономанта о Весах Времени, восьми гирях и Алтаре Равновесия.$(br2)Читай по порядку.",
+  "version": 1,
+  "i18n": false,
+  "show_progress": false,
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "model": "patchouli:book_purple",
+  "use_resource_pack": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Сборка Весов",
+  "icon": "kubejs:scales_of_time",
+  "category": "patchouli:chronicle",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:scales_of_time",
+      "text": "Положи Треснувшие Весы в Ядро крафта Extended Crafting, а восемь гирь и Ось на пьедесталы вокруг. Ядру нужно два миллиарда FE."
+    }
+  ]
+}

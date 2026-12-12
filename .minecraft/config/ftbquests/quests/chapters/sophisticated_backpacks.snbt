@@ -4,8 +4,11 @@
 	filename: "sophisticated_backpacks"
 	group: "5697CD3A44EB2256"
 	hide_quest_until_deps_visible: true
-	icon: "sophisticatedbackpacks:backpack"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
 	id: "73C748B217E4F7AA"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -18,7 +21,7 @@
 			}]
 			tasks: [{
 				id: "012D41A5A5ECD93C"
-				item: "sophisticatedbackpacks:backpack"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -29,7 +32,7 @@
 			id: "313D0C9BCFF60E0B"
 			tasks: [{
 				id: "441E41DA7AB431DE"
-				item: "sophisticatedbackpacks:iron_backpack"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -40,7 +43,7 @@
 			id: "2BFD88F40ED29403"
 			tasks: [{
 				id: "30764A1C21D92AF1"
-				item: "sophisticatedbackpacks:gold_backpack"
+				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -51,7 +54,7 @@
 			id: "5194A01718F84C9C"
 			tasks: [{
 				id: "5AC259F4152BC625"
-				item: "sophisticatedbackpacks:diamond_backpack"
+				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -62,7 +65,7 @@
 			id: "6DED77B235C6A7DF"
 			tasks: [{
 				id: "2FA1D90F0889604D"
-				item: "sophisticatedbackpacks:netherite_backpack"
+				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
 				type: "item"
 			}]
 			x: -5.5d
@@ -75,7 +78,10 @@
 				{
 					count: 2
 					id: "0A6F76CD1C64A45E"
-					item: "sophisticatedbackpacks:upgrade_base"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
 					type: "item"
 				}
 				{
@@ -86,7 +92,7 @@
 			]
 			tasks: [{
 				id: "5EBBDF1F889F1A21"
-				item: "sophisticatedbackpacks:upgrade_base"
+				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -110,7 +116,7 @@
 			]
 			tasks: [{
 				id: "29C5B6D0C0E85543"
-				item: "sophisticatedbackpacks:pickup_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -121,7 +127,7 @@
 			id: "4EC5B5C32E46F9D6"
 			tasks: [{
 				id: "4165906B95E1F262"
-				item: "sophisticatedbackpacks:advanced_pickup_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_pickup_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -145,7 +151,7 @@
 			]
 			tasks: [{
 				id: "72B9720E5A47989E"
-				item: "sophisticatedbackpacks:filter_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:filter_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -156,7 +162,7 @@
 			id: "7EBC1F0006C21E3D"
 			tasks: [{
 				id: "47D1C3507AEEEA05"
-				item: "sophisticatedbackpacks:advanced_filter_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_filter_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -180,7 +186,7 @@
 			]
 			tasks: [{
 				id: "047DFE44E1CFA2E0"
-				item: "sophisticatedbackpacks:magnet_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -191,7 +197,7 @@
 			id: "0B0D90CCA75663AC"
 			tasks: [{
 				id: "4060DC55DFF50D5C"
-				item: "sophisticatedbackpacks:advanced_magnet_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_magnet_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -215,7 +221,7 @@
 			]
 			tasks: [{
 				id: "0A776D0AD401E4E6"
-				item: "sophisticatedbackpacks:compacting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -226,7 +232,7 @@
 			id: "674A3683EA67ABC3"
 			tasks: [{
 				id: "1E93B39DC31EA572"
-				item: "sophisticatedbackpacks:advanced_compacting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_compacting_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -250,7 +256,7 @@
 			]
 			tasks: [{
 				id: "41217BECDDF0EF76"
-				item: "sophisticatedbackpacks:void_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -261,7 +267,7 @@
 			id: "09C4F636AFF7FB38"
 			tasks: [{
 				id: "2DDD23E00AE72F46"
-				item: "sophisticatedbackpacks:advanced_void_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_void_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -285,7 +291,7 @@
 			]
 			tasks: [{
 				id: "4E0C16AF33F4BF19"
-				item: "sophisticatedbackpacks:restock_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:restock_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -296,7 +302,7 @@
 			id: "583121D4DFEF6FBD"
 			tasks: [{
 				id: "61C0B77045278FFE"
-				item: "sophisticatedbackpacks:advanced_restock_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_restock_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -320,7 +326,7 @@
 			]
 			tasks: [{
 				id: "379F8D6528B9102C"
-				item: "sophisticatedbackpacks:deposit_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:deposit_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -331,7 +337,7 @@
 			id: "66D453AF91764C6A"
 			tasks: [{
 				id: "2217C81B9C8CF794"
-				item: "sophisticatedbackpacks:advanced_deposit_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_deposit_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -355,7 +361,7 @@
 			]
 			tasks: [{
 				id: "289D79AC72FC361B"
-				item: "sophisticatedbackpacks:refill_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -366,7 +372,7 @@
 			id: "172CA0B7CD4EFDEE"
 			tasks: [{
 				id: "74A10D874032180E"
-				item: "sophisticatedbackpacks:advanced_refill_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_refill_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -390,7 +396,7 @@
 			]
 			tasks: [{
 				id: "20B224D454F0C07D"
-				item: "sophisticatedbackpacks:crafting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -414,7 +420,7 @@
 			]
 			tasks: [{
 				id: "3E2B5A2CCDB1A6AB"
-				item: "sophisticatedbackpacks:stonecutter_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:stonecutter_upgrade" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -425,7 +431,7 @@
 			id: "46CD975D85143C8E"
 			tasks: [{
 				id: "4A526464DEFDF2FC"
-				item: "sophisticatedbackpacks:tank_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -436,7 +442,7 @@
 			id: "69AA2CC79750B9D5"
 			tasks: [{
 				id: "19C45D09F4B34EEF"
-				item: "sophisticatedbackpacks:inception_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -447,7 +453,7 @@
 			id: "0687A90BC5AF46E6"
 			tasks: [{
 				id: "2CAF070494237E9D"
-				item: "sophisticatedbackpacks:everlasting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -458,7 +464,7 @@
 			id: "1F7BC4873F75A0F4"
 			tasks: [{
 				id: "7C0DD1E3FCF35187"
-				item: "sophisticatedbackpacks:jukebox_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:jukebox_upgrade" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -469,7 +475,7 @@
 			id: "4A63FCF87707A8E0"
 			tasks: [{
 				id: "583461BBB95DB14D"
-				item: "sophisticatedbackpacks:battery_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:battery_upgrade" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -493,7 +499,7 @@
 			]
 			tasks: [{
 				id: "5334C12B91AD8B0F"
-				item: "sophisticatedbackpacks:smelting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:smelting_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -504,7 +510,7 @@
 			id: "0920848CBEBAAA3F"
 			tasks: [{
 				id: "2C4539126076EC30"
-				item: "sophisticatedbackpacks:auto_smelting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:auto_smelting_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -528,7 +534,7 @@
 			]
 			tasks: [{
 				id: "5A6359C15239E7F9"
-				item: "sophisticatedbackpacks:tool_swapper_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -539,7 +545,7 @@
 			id: "34115510182091BC"
 			tasks: [{
 				id: "20A0526BEDC4A9E3"
-				item: "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_tool_swapper_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -563,7 +569,7 @@
 			]
 			tasks: [{
 				id: "7C93D5162E1A9BBE"
-				item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -574,7 +580,7 @@
 			id: "54D64946BDF15E10"
 			tasks: [{
 				id: "2943385327805E1D"
-				item: "sophisticatedbackpacks:stack_upgrade_tier_2"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -585,7 +591,7 @@
 			id: "03611CC28E6BF7E2"
 			tasks: [{
 				id: "71A468AE12164521"
-				item: "sophisticatedbackpacks:stack_upgrade_tier_3"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -596,7 +602,7 @@
 			id: "58D06D1A36610958"
 			tasks: [{
 				id: "37D6489BB655F210"
-				item: "sophisticatedbackpacks:stack_upgrade_tier_4"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -620,7 +626,7 @@
 			]
 			tasks: [{
 				id: "0C0B4ABFD1533126"
-				item: "sophisticatedbackpacks:pump_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:pump_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -631,7 +637,7 @@
 			id: "5BEC00D47192E4E8"
 			tasks: [{
 				id: "6A658A613E982C87"
-				item: "sophisticatedbackpacks:advanced_pump_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_pump_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -642,7 +648,7 @@
 			id: "62180C83BD4498DA"
 			tasks: [{
 				id: "2AA4CF3F630DA051"
-				item: "sophisticatedbackpacks:xp_pump_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:xp_pump_upgrade" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -666,7 +672,7 @@
 			]
 			tasks: [{
 				id: "6209411A08DACF75"
-				item: "sophisticatedbackpacks:smoking_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:smoking_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -677,7 +683,7 @@
 			id: "2B55D6D2AE2410C8"
 			tasks: [{
 				id: "667EC0210247A3CE"
-				item: "sophisticatedbackpacks:auto_smoking_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:auto_smoking_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -701,7 +707,7 @@
 			]
 			tasks: [{
 				id: "47E94D14D2A102D5"
-				item: "sophisticatedbackpacks:blasting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:blasting_upgrade" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -712,12 +718,11 @@
 			id: "601868A4BACBC334"
 			tasks: [{
 				id: "462F578A1FA84CE4"
-				item: "sophisticatedbackpacks:auto_blasting_upgrade"
+				item: { count: 1, id: "sophisticatedbackpacks:auto_blasting_upgrade" }
 				type: "item"
 			}]
 			x: 7.5d
 			y: -8.5d
 		}
 	]
-	title: "&#DD6A33&nS&#DC6733&no&#DB6432&np&#D96232&nh&#D85F32&ni&#D75C32&ns&#D65931&nt&#D55731&ni&#D45431&nc&#D25131&na&#D14E30&nt&#D04C30&ne&#CF4930&nd &#CC432F&nB&#CB402F&na&#CA3E2F&nc&#C93B2E&nk&#C8382E&np&#C7352E&na&#C5332E&nc&#C4302D&nk&#C32D2D&ns"
 }

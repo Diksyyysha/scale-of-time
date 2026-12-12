@@ -3,10 +3,12 @@
 	default_quest_shape: ""
 	filename: "industrial_foregoing1"
 	group: "54209D604C333018"
-	icon: "industrialforegoing:machine_frame_supreme"
+	icon: {
+		id: "industrialforegoing:machine_frame_supreme"
+	}
 	id: "1A814590FC72653C"
-	order_index: 6
+	images: [ ]
+	order_index: 4
 	quest_links: [ ]
 	quests: [ ]
-	title: "&nIndustrial Foregoing"
 }

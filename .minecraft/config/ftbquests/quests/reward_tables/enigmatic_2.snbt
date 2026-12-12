@@ -1,23 +1,26 @@
 {
 	hide_tooltip: true
-	icon: "enigmaticlegacyplus:the_cube"
 	id: "27A303CE4EA6A2D6"
 	loot_size: 1
-	order_index: 5
+	order_index: 4
 	rewards: [
-		{ item: "enigmaticlegacyplus:eye_of_nebula" }
-		{ item: "enigmaticlegacyplus:golem_heart" }
-		{ item: "enigmaticlegacyplus:blazing_core" }
-		{ item: "enigmaticlegacyplus:void_pearl" }
-		{ item: "enigmaticlegacyplus:ocean_stone" }
-		{ item: "enigmaticlegacyplus:angel_blessing" }
+		{ id: "0E9C1048632E0C03", item: { count: 1, id: "enigmaticlegacyplus:eye_of_nebula" } }
+		{ id: "48E3F7ACAA2227D9", item: { count: 1, id: "enigmaticlegacyplus:golem_heart" } }
+		{ id: "52027873422005BE", item: { count: 1, id: "enigmaticlegacyplus:blazing_core" } }
+		{ id: "281F7B80FEE985D1", item: { count: 1, id: "enigmaticlegacyplus:void_pearl" } }
+		{ id: "4DC31B3E9747FC82", item: { count: 1, id: "enigmaticlegacyplus:ocean_stone" } }
+		{ id: "379D0DF22A1C3182", item: { count: 1, id: "enigmaticlegacyplus:angel_blessing" } }
+		{ id: "1829B8CA17486C65", item: { count: 1, id: "enigmaticlegacyplus:etherium_core" } }
+		{ id: "6BF917B741AEF9C0", item: { count: 1, id: "enigmaticlegacyplus:forgotten_ice" } }
+		{ id: "18550FA9644AFFED", item: { count: 1, id: "enigmaticlegacyplus:lost_engine" } }
+		{ id: "1503B5CB0E455535", item: { count: 1, id: "enigmaticlegacyplus:revival_leaf" } }
 		{
-			item: "enigmaticlegacyplus:etherium_core"
+			id: "3CBD1F12152FDAEF"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:the_cube"
+			}
+			weight: 1.0E-4f
 		}
-		{ item: "enigmaticlegacyplus:forgotten_ice" }
-		{ item: "enigmaticlegacyplus:lost_engine" }
-		{ item: "enigmaticlegacyplus:revival_leaf" }
-		{ item: "enigmaticlegacyplus:the_cube", weight: 1.0E-4f }
 	]
-	title: "Enigmatic: Камни стихий"
 }

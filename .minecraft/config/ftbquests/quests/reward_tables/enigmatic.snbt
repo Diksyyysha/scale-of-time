@@ -1,36 +1,126 @@
 {
 	hide_tooltip: true
-	icon: "enigmaticlegacyplus:etherium_ore"
 	id: "29901C3FC0B6A037"
 	loot_size: 1
-	order_index: 2
+	order_index: 1
 	rewards: [
 		{
 			count: 3
-			item: "enigmaticlegacyplus:lore_fragment"
+			id: "5C35A1C2CB2487E7"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:lore_fragment"
+			}
 			weight: 2.0f
 		}
-		{ item: "enigmaticlegacyplus:iron_ring", weight: 1.5f }
-		{ count: 3, item: "enigmaticlegacyplus:earth_heart_fragment" }
-		{ item: "enigmaticlegacyplus:cosmic_cake", weight: 0.1f }
-		{ item: "enigmaticlegacyplus:golden_ring", weight: 1.2f }
 		{
-			item: "enigmaticlegacyplus:earth_heart"
+			id: "16237A8E0A3E2CE5"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:iron_ring"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 3
+			id: "7F170AE3035E5A91"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:earth_heart_fragment"
+			}
+		}
+		{
+			id: "65A17617775372A7"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:cosmic_cake"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "557C5B4649C70BBC"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:golden_ring"
+			}
+			weight: 1.2f
+		}
+		{
+			id: "07408D8507F60C98"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:earth_heart"
+			}
 			weight: 0.8f
 		}
-		{ item: "enigmaticlegacyplus:etherium_ore", weight: 0.2f }
-		{ count: 3, item: "enigmaticlegacyplus:astral_dust", weight: 0.4f }
-		{ count: 2, item: "enigmaticlegacyplus:blank_scroll" }
-		{ item: "enigmaticlegacyplus:darkest_scroll" }
 		{
-			item: "enigmaticlegacyplus:extradimensional_eye"
+			id: "7DC7965B4A774C56"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:etherium_ore"
+			}
+			weight: 0.2f
+		}
+		{
+			count: 3
+			id: "2224F81D35F9CB42"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:astral_dust"
+			}
+			weight: 0.4f
+		}
+		{
+			count: 2
+			id: "254F5B1ED9FCA712"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:blank_scroll"
+			}
+		}
+		{ id: "435426086EADD773", item: { count: 1, id: "enigmaticlegacyplus:darkest_scroll" } }
+		{
+			id: "64732D1D88881D5F"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:extradimensional_eye"
+			}
 			weight: 0.7f
 		}
-		{ item: "enigmaticlegacyplus:recall_potion" }
-		{ item: "enigmaticlegacyplus:soul_crystal", weight: 0.4f }
-		{ count: 3, item: "enigmaticlegacyplus:mending_mixture", weight: 0.8f }
-		{ item: "enigmaticlegacyplus:twisted_heart", weight: 0.3f }
-		{ count: 2, item: "enigmaticlegacyplus:evil_essence", weight: 0.2f }
+		{ id: "0439E04109446F13", item: { count: 1, id: "enigmaticlegacyplus:recall_potion" } }
+		{
+			id: "70A5A6EB54C21921"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:soul_crystal"
+			}
+			weight: 0.4f
+		}
+		{
+			count: 3
+			id: "363F814FE8789CAB"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:mending_mixture"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "16344E701E43E4C7"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:twisted_heart"
+			}
+			weight: 0.3f
+		}
+		{
+			count: 2
+			id: "76986DB65CAE17F0"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:evil_essence"
+			}
+			weight: 0.2f
+		}
 	]
-	title: "Enigmatic: Resources"
 }

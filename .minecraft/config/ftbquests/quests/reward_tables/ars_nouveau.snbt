@@ -1,20 +1,103 @@
 {
 	id: "35FD3A21D10ADCEC"
 	loot_size: 1
-	order_index: 3
+	order_index: 2
 	rewards: [
-		{ count: 4, item: "ars_nouveau:source_gem" }
-		{ count: 4, item: "ars_nouveau:magebloom_fiber" }
-		{ count: 2, item: "ars_nouveau:fire_essence" }
-		{ count: 2, item: "ars_nouveau:water_essence" }
-		{ count: 2, item: "ars_nouveau:manipulation_essence" }
-		{ count: 2, item: "ars_nouveau:earth_essence" }
-		{ count: 2, item: "ars_nouveau:air_essence" }
-		{ count: 2, item: "ars_nouveau:conjuration_essence" }
-		{ count: 2, item: "ars_nouveau:abjuration_essence" }
-		{ count: 4, item: "ars_nouveau:wilden_horn" }
-		{ count: 4, item: "ars_nouveau:wilden_spike" }
-		{ count: 4, item: "ars_nouveau:wilden_wing" }
+		{
+			count: 4
+			id: "51E1C1D75AD52DD4"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+		}
+		{
+			count: 4
+			id: "5CF9FB317141AE85"
+			item: {
+				count: 1
+				id: "ars_nouveau:magebloom_fiber"
+			}
+		}
+		{
+			count: 2
+			id: "55C1473C22D49189"
+			item: {
+				count: 1
+				id: "ars_nouveau:fire_essence"
+			}
+		}
+		{
+			count: 2
+			id: "53E9EF6D0026FA53"
+			item: {
+				count: 1
+				id: "ars_nouveau:water_essence"
+			}
+		}
+		{
+			count: 2
+			id: "19967764F40A4026"
+			item: {
+				count: 1
+				id: "ars_nouveau:manipulation_essence"
+			}
+		}
+		{
+			count: 2
+			id: "3900E3B51EA4E85A"
+			item: {
+				count: 1
+				id: "ars_nouveau:earth_essence"
+			}
+		}
+		{
+			count: 2
+			id: "27EB04171751257E"
+			item: {
+				count: 1
+				id: "ars_nouveau:air_essence"
+			}
+		}
+		{
+			count: 2
+			id: "0F6C295B120242B3"
+			item: {
+				count: 1
+				id: "ars_nouveau:conjuration_essence"
+			}
+		}
+		{
+			count: 2
+			id: "556605553DFF0DE6"
+			item: {
+				count: 1
+				id: "ars_nouveau:abjuration_essence"
+			}
+		}
+		{
+			count: 4
+			id: "0961D50FCBA60ACC"
+			item: {
+				count: 1
+				id: "ars_nouveau:wilden_horn"
+			}
+		}
+		{
+			count: 4
+			id: "6A2C5D5507A97247"
+			item: {
+				count: 1
+				id: "ars_nouveau:wilden_spike"
+			}
+		}
+		{
+			count: 4
+			id: "5CE8C98114D04DD1"
+			item: {
+				count: 1
+				id: "ars_nouveau:wilden_wing"
+			}
+		}
 	]
-	title: "Ars Nouveau"
 }

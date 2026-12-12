@@ -1,0 +1,17 @@
+{
+  "name": "Обряд",
+  "icon": "kubejs:balanced_scales",
+  "category": "patchouli:chronicle",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Возьми Весы Времени в руку и нажми ПКМ по Сердцу Алтаря. Если постройка неполная, Сердце скажет, каких блоков не хватает.$(br2)Во время обряда отойди от колонн: в них ударит молния."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:balanced_scales",
+      "text": "Уравновешенные Весы. Путь домой открыт."
+    }
+  ]
+}
