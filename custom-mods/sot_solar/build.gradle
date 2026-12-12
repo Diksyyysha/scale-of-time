@@ -11,6 +11,11 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 neoForge {
     version = project.neo_version
+    runs {
+        client {
+            client()
+        }
+    }
     mods {
         "${mod_id}" { sourceSet(sourceSets.main) }
     }
