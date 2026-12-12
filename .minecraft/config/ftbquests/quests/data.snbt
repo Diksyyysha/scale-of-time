@@ -6,51 +6,44 @@
 	default_reward_team: true
 	detection_delay: 20
 	disable_gui: false
+	drop_book_on_death: false
 	drop_loot_crates: true
 	emergency_items: [
-		{ Count: 1b, id: "minecraft:recovery_compass" }
-		{ Count: 1b, id: "enigmaticlegacy:the_acknowledgment" }
 		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
-				"patchouli:book": "parcool:parcool_guide"
-			}
+			count: 1
+			id: "minecraft:recovery_compass"
 		}
 		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
+			count: 1
+			id: "enigmaticlegacyplus:the_acknowledgment"
+		}
+		{
+			components: {
 				"patchouli:book": "extendedcrafting:guide"
 			}
+			count: 1
+			id: "patchouli:guide_book"
 		}
 		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
-				"patchouli:book": "thermal:guidebook"
-			}
-		}
-		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
-				"patchouli:book": "simplyswords:runic_grimoire"
-			}
-		}
-		{
-			Count: 1b
-			id: "patchouli:guide_book"
-			tag: {
+			components: {
 				"patchouli:book": "industrialforegoing:industrial_foregoing"
 			}
+			count: 1
+			id: "patchouli:guide_book"
 		}
-		{ Count: 1b, id: "ars_nouveau:worn_notebook" }
-		{ Count: 1b, id: "minecraft:cooked_porkchop" }
+		{
+			count: 1
+			id: "ars_nouveau:worn_notebook"
+		}
+		{
+			count: 1
+			id: "minecraft:cooked_porkchop"
+		}
 	]
 	emergency_items_cooldown: 2500
+	fallback_locale: ""
 	grid_scale: 0.5d
-	icon: "kubejs:scale_of_time"
+	hide_excluded_quests: false
 	lock_message: ""
 	loot_crate_no_drop: {
 		boss: 0
@@ -58,7 +51,22 @@
 		passive: 4000
 	}
 	pause_game: false
+	presets: {
+		goal: {
+			shape: "hexagon"
+			size: 2.0d
+		}
+		info: {
+			shape: "gear"
+			size: 1.0d
+		}
+		normal: {
+			shape: "square"
+			size: 1.0d
+		}
+	}
 	progression_mode: "linear"
-	title: "&#8A54F4S&#815AEEc&#7860E8a&#6F66E2l&#666BDCe &#5577D0o&#4C7DC9f &#3A89BDt&#318EB7i&#2894B1m&#1F9AABe"
+	show_lock_icons: true
+	verify_on_load: false
 	version: 13
 }

@@ -1,16 +1,13 @@
-filename = 'lionfishapi-1.8.jar'
-name = 'Lionfish API'
+filename = 'lionfishapi-3.1.jar'
+name = 'Lionfish-API'
 side = 'both'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'release'
 
 [download]
-hash = 'a558231433ff18d89b836a535625b85b47934657'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'fdd90f19d0424c3a837111291d6ac1547d62cbcedd43b74d3a8946912f9c5212a5ea239a6969eccf678289bcb77cbb9a937db01fdaf60e57826f9a99893d19cb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar'
 
-[update.curseforge]
-file-id = 5314835
-project-id = 1001614
+[update.modrinth]
+mod-id = 'FoVacERa'
+version = 'fTRMVgyZ'

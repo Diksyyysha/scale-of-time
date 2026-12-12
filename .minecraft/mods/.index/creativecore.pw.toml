@@ -1,13 +1,13 @@
-filename = 'CreativeCore_FORGE_v2.11.28_mc1.19.2.jar'
+filename = 'CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar'
 name = 'CreativeCore'
 side = 'both'
 
 [download]
-hash = '455061d6b23b35b7f75aabadc9a522a464b68201'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '1fe17027412d408241c834e42254077502b15aa85d48459e8193a93b79a49b8f5fb182be61b4d73a0a9c907778d0971ed483f214f37733080eebd788f3bf99a0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar'
 
-[update.curseforge]
-file-id = 5491926
-project-id = 257814
+[update.modrinth]
+mod-id = 'OsZiaDHq'
+version = '7vkRUaIC'

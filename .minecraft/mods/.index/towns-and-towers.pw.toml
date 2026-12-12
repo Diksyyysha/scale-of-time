@@ -1,13 +1,13 @@
-filename = 'Towns-and-Towers-v.1.10-_FORGE-1.19.2_.jar'
+filename = 't_and_t-fabric-neoforge-1.13.11.jar'
 name = 'Towns and Towers'
 side = 'both'
 
 [download]
-hash = 'cbf11b607e1096f45aa8018e2e306403b8e2db00'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar'
 
-[update.curseforge]
-file-id = 4086903
-project-id = 626761
+[update.modrinth]
+mod-id = 'DjLobEOy'
+version = 'DZxwgj6V'

@@ -1,13 +1,13 @@
-filename = 'ExtendedCrafting-1.19.2-5.1.10.jar'
+filename = 'ExtendedCrafting-1.21.1-7.0.9.jar'
 name = 'Extended Crafting'
 side = 'both'
 
 [download]
-hash = '8e8971a023f7b2d26fe6854523141dd5812c59a2'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '643a123df03d9a6cd597dce657b41914618093db8cf854b23c7d890434f41081380a2a675bde82943303d8114cb902e25f80d4eed267e15d74822e24ad15d196'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/5JMG1gql/versions/Oxp773uX/ExtendedCrafting-1.21.1-7.0.9.jar'
 
-[update.curseforge]
-file-id = 4991289
-project-id = 268387
+[update.modrinth]
+mod-id = '5JMG1gql'
+version = 'Oxp773uX'

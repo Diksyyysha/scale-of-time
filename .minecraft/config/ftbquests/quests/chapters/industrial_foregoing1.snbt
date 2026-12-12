@@ -1,12 +1,373 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "industrial_foregoing"
+	filename: "industrial_foregoing1"
 	group: "54209D604C333018"
-	icon: "industrialforegoing:machine_frame_supreme"
+	icon: {
+		id: "fluxnetworks:flux_controller"
+	}
 	id: "1A814590FC72653C"
-	order_index: 6
+	images: [ ]
+	order_index: 4
 	quest_links: [ ]
-	quests: [ ]
-	title: "&nIndustrial Foregoing"
+	quests: [
+		{
+			icon: {
+				id: "fluxnetworks:flux_core"
+			}
+			id: "568746AA64C3593C"
+			rewards: [{
+				id: "476676EBEA1A8418"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "17A70EA4B012F290"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["568746AA64C3593C"]
+			id: "38A66C162945C1A6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B6FAC2539C88E82"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "124947E47144C6D3"
+				item: { count: 1, id: "fluxnetworks:flux_dust" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["38A66C162945C1A6"]
+			id: "0C0FD5A89FDA8CCD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FF76EB8E3FE2478"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "66057F2501D79641"
+				item: { count: 1, id: "fluxnetworks:flux_core" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0C0FD5A89FDA8CCD"]
+			id: "4EB0176ABCF197D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34E640392AED32E3"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49B87EB1A6BBEC11"
+				item: { count: 1, id: "fluxnetworks:flux_configurator" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0C0FD5A89FDA8CCD"]
+			id: "4E4D091DF190ABAF"
+			rewards: [
+				{
+					id: "6494CEFC86424088"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0947C4E14BBCBD0B"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "02AC22378ED7B579"
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4E4D091DF190ABAF"]
+			id: "2B148E6B2C7E762C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10DC7300C6AB884A"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5531A42B9D019E01"
+				item: { count: 1, id: "fluxnetworks:flux_plug" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["4E4D091DF190ABAF"]
+			id: "4CD0988B0F5C4243"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "38769381546B953D"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "72555D78AC162F6B"
+				item: { count: 1, id: "fluxnetworks:flux_point" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"4CD0988B0F5C4243"
+				"2B148E6B2C7E762C"
+			]
+			id: "4B9291B9619A5F05"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6504C3AC63EEC962"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "35695D00A67325F1"
+				item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4B9291B9619A5F05"]
+			id: "640D98E281ACA786"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E05A30845BB7B7F"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6C12F8E81008FBBF"
+				item: { count: 1, id: "fluxnetworks:herculean_flux_storage" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["640D98E281ACA786"]
+			id: "314F8D0254EAF32E"
+			rewards: [
+				{
+					id: "631CE9F20111882D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11002A017C135149"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "429FC646B276957F"
+				item: { count: 1, id: "fluxnetworks:gargantuan_flux_storage" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["568746AA64C3593C"]
+			id: "1501DA5B20C7F06A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D27F8F655B1FFE8"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "364F17F03B4E63E1"
+				item: { count: 1, id: "rftoolsbase:machine_frame" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1501DA5B20C7F06A"]
+			id: "7F1EAC7430C594C8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68DC6155CFC0DD94"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5023DDEF3A575B46"
+				item: { components: { "ftbquests:missing_item": "xnet:netcable" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F1EAC7430C594C8"]
+			id: "5032A0B04055C6D4"
+			rewards: [
+				{
+					id: "589983EA8935E415"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36759B5F55DC74E4"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "03795DDC18150A36"
+				item: { count: 1, id: "xnet:controller" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5032A0B04055C6D4"]
+			id: "7DB57386EBF2FF02"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CC475DBD4CF4040"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2D7D13DC6C9F98C0"
+				item: { components: { "ftbquests:missing_item": "xnet:connector" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5032A0B04055C6D4"]
+			id: "3996A04DD4E1DFAE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6AC0F34DF27A647D"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "027F185196978519"
+				item: { components: { "ftbquests:missing_item": "xnet:advanced_connector" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7DB57386EBF2FF02"]
+			id: "0EAA79989867761B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02F2B9F56FCD2C7F"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4406E40EB1393C0A"
+				item: { count: 1, id: "xnet:router" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0EAA79989867761B"]
+			id: "238FC471C3DDDA86"
+			rewards: [
+				{
+					id: "38EB60A615903FF9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23D5386BC5CCAF03"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4B28DB64FAD635AE"
+					item: { count: 1, id: "xnet:wireless_router" }
+					type: "item"
+				}
+				{
+					id: "227B0C395A632B0E"
+					item: { count: 1, id: "xnet:antenna" }
+					type: "item"
+				}
+				{
+					id: "6C39FE08018468E5"
+					item: { count: 1, id: "xnet:antenna_base" }
+					type: "item"
+				}
+				{
+					id: "2E571C3EE91D2ED4"
+					item: { count: 1, id: "xnet:antenna_dish" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1501DA5B20C7F06A"]
+			id: "2E4502D96871670A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "233D9D854CB8957A"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77ED4790B97832D3"
+				item: { count: 1, id: "rftoolsbase:smartwrench" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+	]
 }

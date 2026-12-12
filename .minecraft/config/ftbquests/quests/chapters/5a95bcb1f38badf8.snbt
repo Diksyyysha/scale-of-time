@@ -1,0 +1,519 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	filename: "5a95bcb1f38badf8"
+	group: ""
+	icon: {
+		id: "kubejs:scale_of_time"
+	}
+	id: "5A95BCB1F38BADF8"
+	images: [
+		{
+			height: 12.0d
+			id: "1F9907994DEE393F"
+			image: "kubejs:textures/quests/scale_of_time.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: -0.4d
+			y: -5.0d
+		}
+		{
+			alpha: 155
+			height: 5.0d
+			id: "7FD51481AF618C48"
+			image: "enigmaticlegacyplus:item/storage_crystal"
+			rotation: 0.0d
+			width: 5.0d
+			x: -0.2d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			id: "0E3843E299D2482C"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 5.65d
+		}
+		{
+			height: 1.0d
+			id: "2B9C68A01B5EEC86"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 2.25d
+		}
+		{
+			height: 1.0d
+			id: "61BCD4FF093B5D74"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 1.4d
+		}
+		{
+			height: 1.0d
+			id: "118F5D771D3DCAE6"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 3.95d
+		}
+		{
+			height: 1.0d
+			id: "75830018E636EAF4"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 3.1d
+		}
+		{
+			height: 1.0d
+			id: "6DA2E21613D9FCD0"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 0.55d
+		}
+		{
+			height: 1.0d
+			id: "11FDF78901BF3CC2"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 2.25d
+		}
+		{
+			height: 1.0d
+			id: "4A1BDFF4612C5C4F"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: -0.3d
+		}
+		{
+			height: 1.0d
+			id: "7D8541150E05F0B1"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 4.8d
+		}
+		{
+			height: 1.0d
+			id: "5D2309C72BA5C7B9"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 3.1d
+		}
+		{
+			height: 1.0d
+			id: "46B62A0CA46FC7E4"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 1.4d
+		}
+		{
+			height: 1.0d
+			id: "1ED130A5F32945CD"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: -1.15d
+		}
+		{
+			height: 1.0d
+			id: "13A932829C402675"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 3.95d
+		}
+		{
+			height: 1.0d
+			id: "0FD2F41F56C729A3"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 4.8d
+		}
+		{
+			height: 1.0d
+			id: "6EF04F8231F1B162"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 5.65d
+		}
+		{
+			height: 1.0d
+			id: "7171D817890F0954"
+			image: "ae2:block/controller_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "2E45086BC9CDA894"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: 2.4d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "1CE4A39A32650C98"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: 1.55d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "3AF6D99B0B284E66"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.7d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "73138DD1254EF0FC"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -0.15d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "68F8DDEAB79A56D5"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "5CAE9500B5006D30"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -1.85d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "295450A134AAD8D2"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -2.7d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "64CFC252EFB64157"
+			image: "ae2:block/controller_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			id: "023A9E3E954C72E0"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: 0.55d
+		}
+		{
+			height: 1.0d
+			id: "6A14BCEC1F1B440C"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: -0.3d
+		}
+		{
+			height: 1.0d
+			id: "4E04AF1FADF357C3"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: -1.15d
+		}
+		{
+			height: 1.0d
+			id: "18341BAF9002493D"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "1C34369719A939AB"
+			image: "ae2:block/controller_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.55d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "4496DB465B26F33A"
+			image: "ae2:block/controller_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "784B872B32D7B473"
+			image: "ae2:block/controller_column_lights"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.25d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "6C0DFF32721A2263"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: 2.4d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "695ECAA608682B60"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: 1.55d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "3475DD396FDC321A"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.7d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "2AF642AA0D9B180F"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -0.15d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "0C473377F20BD614"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -1.0d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "7B855C10DE8F6DC9"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -1.85d
+			y: -2.85d
+		}
+		{
+			height: 1.0d
+			id: "10361B41B1218485"
+			image: "ae2:block/controller_column_lights"
+			rotation: 90.0d
+			width: 1.0d
+			x: -2.7d
+			y: -2.85d
+		}
+		{
+			click_action: "open_uri:https://discord.gg/682xgRjZYN"
+			height: 3.2d
+			id: "026309452583BD96"
+			image: "kubejs:textures/quests/discord.png"
+			rotation: 0.0d
+			width: 4.2d
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			click_action: "open_uri:https://t.me/scale_of_time"
+			height: 2.5d
+			id: "2A19571A2AF07AAD"
+			image: "kubejs:textures/quests/telegram.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -6.0d
+			y: 1.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:scale_of_time"
+			}
+			id: "080232FE1C2B809B"
+			rewards: [
+				{
+					id: "7C651A17A82583AD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "50C0E4B54D3D8BC0"
+					item: {
+						count: 1
+						id: "botania:lexica_botania"
+					}
+					type: "item"
+				}
+				{
+					id: "31D0F9149D07D306"
+					item: {
+						count: 1
+						id: "ars_nouveau:worn_notebook"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			tasks: [{
+				id: "3E6BD80AD061738C"
+				type: "checkmark"
+			}]
+			x: -0.22500000000000003d
+			y: -0.9750000000000001d
+		}
+		{
+			dependencies: ["171CE43D7C1A2B03"]
+			icon: {
+				id: "kubejs:scale_of_time_1"
+			}
+			id: "1D6D7DCAF5943B14"
+			rewards: [{
+				auto: "invisible"
+				command: "/title @p title {\"text\":\"Вперед к новым приключениям!!!\",\"color\":\"blue\"}"
+				id: "2FE485454A888320"
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 3.0d
+			tasks: [{
+				id: "7880A3E0E6694E65"
+				type: "checkmark"
+			}]
+			x: -0.22500000000000003d
+			y: 4.525d
+		}
+		{
+			dependencies: ["080232FE1C2B809B"]
+			icon: {
+				id: "rftoolsbase:manual"
+			}
+			id: "171CE43D7C1A2B03"
+			rewards: [
+				{
+					id: "7D8E38BE037BF3F6"
+					item: {
+						components: {
+							"minecraft:profile": {
+								id: [I;
+									329510678
+									-824491978
+									-1701993276
+									1073641301
+								]
+								name: "D1kyyysha"
+								properties: [{
+									name: "textures"
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTczNjI3ODExNDUxMSwKICAicHJvZmlsZUlkIiA6ICIxM2EzZWYxNmNlZGI0MDM2OWE4ZGE0YzQzZmZlNzc1NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEMWt5eXlzaGEiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWYyYjM1M2I5MzA5NTRlOTYxNWIwOGI4NGRkZGZlMjUxNDMyYWNmOGFlN2Y5MTY5MTgzYTE3NjVmYWQ2MzJmNSIKICAgIH0KICB9Cn0="
+								}]
+							}
+						}
+						count: 1
+						id: "evilcraft:flesh_humanoid"
+					}
+					type: "item"
+				}
+				{
+					id: "495EBCA6094EAB94"
+					item: {
+						components: {
+							"minecraft:profile": {
+								id: [I;
+									-1348492847
+									-623423865
+									-1206326589
+									1991955133
+								]
+								name: "X1kkan"
+								properties: [{
+									name: "textures"
+									signature: "ahhwoUqeQ6pAwYmSonF/UjtzGFXiwxMDAUBCzLgMX7AZ+4hixKKLZbNCsCHkRpkgmZDk2Sd6cmgXTdRAmpmgXy0Q18PSxUO/MQZ5liex9AEDtEi4GI45jPQ+2fs3M1QURhI524gB3aRsjITsJg62hYRwhfAYAuZNHMzRci8o3tVBLUJzKWHBPTMFeQukerJG9pR4XbOPiI4D/iOxliJ9aVfuPoF/Dm/yxSvJ19gzqiwD5+KvDdQ0WjapMa75tNx5mxMxzf4lLgEGil+JmVEzcOMcMtR83ckMAOND2ffnrZ9B74K82EsakcbRiX/5uhu6ib9YIXA5CDRpg9WkdMwhl4oskotJpYa1Dlh+zlFh2Gax4Oqky4xnEJUZgaSqwzrraW8N7Q1B2RGhYS7jKpFBnGVpHMmtteXQZrcKbROuSl/pUrCWCktFYbA9Z8kZDBWPZMAZPfek2tdJpU9y7XoqaYHynKa5hJOmwlLBk9OxRh1mi5AxPCZ4GdhIlEHiRrkaqQvgoo4VHVXgy3ntUJRdERh+tbKESDk+GI+YqqOwkpNLm1i2rVCe038z2Yd7MG9Twd8vnJXssunWHgemkk0TrNLivJIppksYIf/qKHt6IbVeIJJBoGVcrZWA04gxkY1Hu/RBRs1vBDva57Inur4vHR1IZURm+YTDhJmXHuLcBxw="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTczNjI3ODIwMDE0MywKICAicHJvZmlsZUlkIiA6ICJhZjlmYTFkMWRhZDc0ZTg3YjgxOGVhYzM3NmJhZDJiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJYMWtrYW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDljN2QyYjRmMGY0NDc4MWEwZWUwZTdlZjRjMjNhYzAwNmU5MTllN2U5Nzg2ZjVjMTM5NDdlNTQyMzU5NTRjMyIKICAgIH0KICB9Cn0="
+								}]
+							}
+						}
+						count: 1
+						id: "evilcraft:flesh_humanoid"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3FB4D1D4B26F3097"
+				type: "checkmark"
+			}]
+			x: -0.22500000000000003d
+			y: 1.525d
+		}
+	]
+}

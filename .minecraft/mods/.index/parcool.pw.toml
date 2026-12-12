@@ -1,13 +1,13 @@
-filename = 'ParCool-1.19.2-3.3.1.0.jar'
-name = 'ParCool! ~ Minecraft Parkour ~'
+filename = 'ParCool-1.21.1-4.0.2.0.jar'
+name = 'ParCool!'
 side = 'both'
 
 [download]
-hash = 'e1b57c68d7c87ce0e4fddc37cae11b3fd2ef4adc'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '9616bfac6f6385dbb4de46a2db1d0220911cf066559f10aa89b8391412dae9a15faa505626198981233dafd4dd7a37845003143b94eb618ca15643ea33b4fc9b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Fsvx2bdR/versions/kMBO0X7s/ParCool-1.21.1-4.0.2.0.jar'
 
-[update.curseforge]
-file-id = 6035543
-project-id = 482378
+[update.modrinth]
+mod-id = 'Fsvx2bdR'
+version = 'kMBO0X7s'

@@ -1,13 +1,13 @@
-filename = 'gravestone-forge-1.19.2-1.0.24.jar'
+filename = 'gravestone-neoforge-1.21.1-1.0.40.jar'
 name = 'GraveStone Mod'
 side = 'both'
 
 [download]
-hash = 'de3f1135c252cac322c8e115628044e4b30270db'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '5504a222d4085da1898ff6d4dff8eb1821fd14a8caaaac785554277147f984262e63925a411db3f1a34e9c7874652fb6737176bea4c0c3f01243f5eae4ea6eaa'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RYtXKJPr/versions/rMGJpjaM/gravestone-neoforge-1.21.1-1.0.40.jar'
 
-[update.curseforge]
-file-id = 5794077
-project-id = 238551
+[update.modrinth]
+mod-id = 'RYtXKJPr'
+version = 'rMGJpjaM'

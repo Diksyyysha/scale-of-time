@@ -1,13 +1,13 @@
-filename = 'CyclopsCore-1.19.2-1.19.5.jar'
+filename = 'cyclopscore-1.21.1-neoforge-1.30.2.jar'
 name = 'Cyclops Core'
 side = 'both'
 
 [download]
-hash = 'e9f2a7dfc7216dd6bacb9c3e790e64205604493f'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'c5e7d8680963501908eec19b009e2f8b7265768a13f69bb4d581ad71d16c2e2aa11497da64ac7bae9a561009663fea7fc655a7029a68e3d2579a53f63419564b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Z9DM0LJ4/versions/mbABgx56/cyclopscore-1.21.1-neoforge-1.30.2.jar'
 
-[update.curseforge]
-file-id = 5583714
-project-id = 232758
+[update.modrinth]
+mod-id = 'Z9DM0LJ4'
+version = 'mbABgx56'

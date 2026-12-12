@@ -1,16 +1,13 @@
-filename = 'PuzzlesLib-v4.4.3-1.19.2-Forge.jar'
-name = 'Puzzles Lib [Forge & Fabric]'
+filename = 'puzzleslib-v21.1.66-mc1.21.1+neoforge.jar'
+name = 'Puzzles Lib'
 side = 'both'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'release'
 
 [download]
-hash = 'ad531f214a2def16ff670cc94c0ea2ab40773b09'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'd265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar'
 
-[update.curseforge]
-file-id = 4600775
-project-id = 495476
+[update.modrinth]
+mod-id = 'QAGBst4M'
+version = 'kmN5PWk9'

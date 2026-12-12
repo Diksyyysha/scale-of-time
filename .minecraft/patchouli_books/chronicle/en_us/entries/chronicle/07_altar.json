@@ -1,0 +1,91 @@
+{
+  "name": "Алтарь Равновесия",
+  "icon": "kubejs:altar_heart",
+  "category": "patchouli:chronicle",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Весы не вернут тебя сами. Их нужно уравновесить на Алтаре, где магия и техника стоят друг напротив друга.$(br2)Пол 9x9: половина из живокаменных кирпичей, половина из кирпичей небесного камня, по центру чёрное железо и кристалтин под Сердцем."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:altar_heart",
+      "text": "Сердце Алтаря делается на Элитном столе. Поставь его в центр постройки."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "Алтарь Равновесия",
+      "multiblock": {
+        "mapping": {
+          "A": "botania:gaia_pylon",
+          "B": "mekanism:supercharged_coil",
+          "C": "botania:livingrock_bricks",
+          "D": "ae2:sky_stone_brick",
+          "E": "ars_nouveau:arcane_pedestal",
+          "F": "mekanism:steel_casing",
+          "G": "botania:mana_pool",
+          "H": "evilcraft:dark_power_gem_block",
+          "I": "fluxnetworks:flux_block",
+          "J": "ae2:controller",
+          "K": "extendedcrafting:black_iron_block",
+          "L": "extendedcrafting:crystaltine_block",
+          "0": "kubejs:altar_heart"
+        },
+        "pattern": [
+          [
+            "A_______B",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "A_______B"
+          ],
+          [
+            "C_______D",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "_________",
+            "C_______D"
+          ],
+          [
+            "C_______D",
+            "_________",
+            "__E___F__",
+            "_________",
+            "_G_H0I_J_",
+            "_________",
+            "__E___F__",
+            "_________",
+            "C_______D"
+          ],
+          [
+            "CCCCKDDDD",
+            "CCCCKDDDD",
+            "CCCCKDDDD",
+            "CCCCKDDDD",
+            "CCCCLDDDD",
+            "CCCCKDDDD",
+            "CCCCKDDDD",
+            "CCCCKDDDD",
+            "CCCCKDDDD"
+          ]
+        ],
+        "symmetrical": false
+      },
+      "enable_visualize": true,
+      "text": "Нажми на глаз, чтобы увидеть голограмму постройки в мире."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Магическая сторона$(): бассейн маны, тёмный блок силы EvilCraft, два магических пьедестала Ars, колонны из живокамня с пилонами Гайи.$(br2)$(l)Техническая сторона$(): блок Flux, ME-контроллер, два стальных корпуса Mekanism, колонны из небесного камня со сверхзаряженными катушками."
+    }
+  ]
+}

@@ -1,16 +1,13 @@
-filename = 'CraftTweaker-forge-1.19.2-10.1.55.jar'
+filename = 'CraftTweaker-neoforge-1.21.1-21.0.38.jar'
 name = 'CraftTweaker'
 side = 'both'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'release'
 
 [download]
-hash = 'c05b2dd767f56e0be0074259bb6fed78144ab7b5'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '2534b0914b3323799410dc246c10376e8172f4f01694094831f9beacd202d4244e6cf788a5dfcad09608977df2afdacd2704bdd96e49eb36c9cc0d75ea42fef1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Xg35A4rS/versions/BVOSHJwc/CraftTweaker-neoforge-1.21.1-21.0.38.jar'
 
-[update.curseforge]
-file-id = 5210437
-project-id = 239197
+[update.modrinth]
+mod-id = 'Xg35A4rS'
+version = 'BVOSHJwc'

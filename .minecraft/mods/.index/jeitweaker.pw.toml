@@ -1,16 +1,13 @@
-filename = 'JeiTweaker-forge-1.19.2-4.0.13.jar'
+filename = 'JeiTweaker-neoforge-1.21.1-21.1.8.jar'
 name = 'JEITweaker'
 side = 'both'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'beta'
 
 [download]
-hash = '64345aa8d7d73c8e62880fffbf07885d9111abba'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'b8b7155271938adca83dfd4c484f6b86ff58a71370119c542b3ea4ec3d1d321b583abb7f6c8a0df8b6e109fff84dbe7e67b291babeadf3e54517a467d3b266ed'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/EiEOyeoL/versions/L3ZLeuJM/JeiTweaker-neoforge-1.21.1-21.1.8.jar'
 
-[update.curseforge]
-file-id = 4781703
-project-id = 368718
+[update.modrinth]
+mod-id = 'EiEOyeoL'
+version = 'L3ZLeuJM'

@@ -130,8 +130,6 @@ key_keybind.name.ZOOM:key.keyboard.c
 key_key.modernfix.config:key.keyboard.unknown
 key_key.evilcraft.fart:key.keyboard.p
 key_key.evilcraft.exaltedCrafting:key.keyboard.c
-key_key.evilcraft.fart:key.keyboard.p
-key_key.evilcraft.exaltedCrafting:key.keyboard.c
 key_keybind.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_keybind.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_keybind.sophisticatedbackpacks.tool_swap:key.keyboard.unknown

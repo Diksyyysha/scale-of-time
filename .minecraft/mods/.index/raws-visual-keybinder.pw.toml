@@ -1,16 +1,13 @@
-filename = 'visual_keybinder-1.19.2 - 0.1.6.jar'
+filename = 'visual_keybinder-1.21.1-0.1.13-neoforge.jar'
 name = "Raw's Visual keybinder"
 side = 'client'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.19.2' ]
-x-prismlauncher-release-type = 'release'
 
 [download]
-hash = '5c28e1029d76f3d93a22ff391942b428c8a340e9'
+hash = '58204c60c8f8b983dcb184b6104193ebf488b79f'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 5770313
+file-id = 8055151
 project-id = 1020759

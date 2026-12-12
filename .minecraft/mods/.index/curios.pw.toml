@@ -1,13 +1,13 @@
-filename = 'curios-forge-1.19.2-5.1.6.4.jar'
-name = 'Curios API (Forge/NeoForge)'
+filename = 'curios-neoforge-9.6.1+1.21.1.jar'
+name = 'Curios API'
 side = 'both'
 
 [download]
-hash = 'a55e17db774bd5ab957966a09b42297ceafc70e1'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar'
 
-[update.curseforge]
-file-id = 5843737
-project-id = 309927
+[update.modrinth]
+mod-id = 'vvuO3ImH'
+version = '8lywiRts'

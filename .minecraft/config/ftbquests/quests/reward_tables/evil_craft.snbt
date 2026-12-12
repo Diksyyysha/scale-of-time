@@ -1,36 +1,60 @@
 {
-	icon: "evilcraft:condensed_blood"
 	id: "56AFCB54A493E1A3"
 	loot_size: 1
-	order_index: 7
+	order_index: 6
 	rewards: [
-		{ count: 8, item: "evilcraft:dark_gem", weight: 1.5f }
-		{ count: 2, item: "evilcraft:dark_power_gem" }
-		{ count: 4, item: "evilcraft:hardened_blood_shard" }
-		{ count: 4, item: "evilcraft:dark_gem_crushed", weight: 1.5f }
 		{
+			count: 8
+			id: "69933810FF46ED4F"
 			item: {
-				Count: 1b
-				ForgeCaps: {
-					Parent: {
-						Amount: 0
-						FluidName: "minecraft:empty"
-						capacity: 16000
-					}
-				}
-				id: "evilcraft:dark_tank"
-				tag: {
-					Fluid: {
-						Amount: 0
-						FluidName: "minecraft:empty"
-					}
-					capacity: 16000
-				}
+				count: 1
+				id: "evilcraft:dark_gem"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "28A14E28CD1C94BC"
+			item: {
+				count: 1
+				id: "evilcraft:dark_power_gem"
 			}
 		}
-		{ item: "evilcraft:blood_orb_empty" }
-		{ item: "evilcraft:garmonbozia", weight: 0.091f }
-		{ count: 8, item: "evilcraft:condensed_blood", weight: 2.0f }
+		{
+			count: 4
+			id: "3A3F2B3B8058E7EC"
+			item: {
+				count: 1
+				id: "evilcraft:hardened_blood_shard"
+			}
+		}
+		{
+			count: 4
+			id: "1BA8F5E9DCF3A558"
+			item: {
+				count: 1
+				id: "evilcraft:dark_gem_crushed"
+			}
+			weight: 1.5f
+		}
+		{ id: "24254CCEE228E2CE", item: { count: 1, id: "evilcraft:dark_tank" } }
+		{ id: "6C8877839667FB4F", item: { count: 1, id: "evilcraft:blood_orb_empty" } }
+		{
+			id: "77B09021A0A47632"
+			item: {
+				count: 1
+				id: "evilcraft:garmonbozia"
+			}
+			weight: 0.091f
+		}
+		{
+			count: 8
+			id: "4789B59940B76C7B"
+			item: {
+				count: 1
+				id: "evilcraft:condensed_blood"
+			}
+			weight: 2.0f
+		}
 	]
-	title: "EvilCraft"
 }

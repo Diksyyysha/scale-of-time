@@ -1,13 +1,13 @@
-filename = 'Patchouli-1.19.2-77.jar'
+filename = 'Patchouli-1.21.1-93-NEOFORGE.jar'
 name = 'Patchouli'
 side = 'both'
 
 [download]
-hash = 'cfccf39046a5d375647c6b85d8191b76bbd5f9d6'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar'
 
-[update.curseforge]
-file-id = 4031402
-project-id = 306770
+[update.modrinth]
+mod-id = 'nU0bVIaL'
+version = 'BIogJv2D'

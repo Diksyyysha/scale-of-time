@@ -1,13 +1,13 @@
-filename = 'EnchantmentDescriptions-Forge-1.19.2-13.0.20.jar'
+filename = 'enchdesc-neoforge-1.21.1-21.1.11.jar'
 name = 'Enchantment Descriptions'
 side = 'both'
 
 [download]
-hash = 'd2b94b8d824bb3bbb1b28a015f84926b415ad49d'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'b12eb7f5fe460b865d54c23aee04bb72ea47fd9681d29cf46d96ad672cbe8e5bb5cbce5b87baafc69146aee468c567cf6eeedc42fec08169fb4395c39ef92252'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UVtY3ZAC/versions/IktklYWh/enchdesc-neoforge-1.21.1-21.1.11.jar'
 
-[update.curseforge]
-file-id = 5015022
-project-id = 250419
+[update.modrinth]
+mod-id = 'UVtY3ZAC'
+version = 'IktklYWh'

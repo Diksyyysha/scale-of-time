@@ -1,13 +1,13 @@
-filename = 'cloth-config-8.3.134-forge.jar'
-name = 'Cloth Config API (Fabric/Forge/NeoForge)'
+filename = 'cloth-config-15.0.140-neoforge.jar'
+name = 'Cloth Config API'
 side = 'both'
 
 [download]
-hash = 'e2a3a4e9eeae37b7e79aa8e72bb2834675fe4fe5'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar'
 
-[update.curseforge]
-file-id = 5729096
-project-id = 348521
+[update.modrinth]
+mod-id = '9s6osm5g'
+version = 'izKINKFg'

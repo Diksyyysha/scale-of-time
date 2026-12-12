@@ -1,13 +1,13 @@
-filename = 'relics-1.19.2-0.6.2.4.jar'
+filename = 'relics-1.21.1-0.10.7.8.jar'
 name = 'Relics'
 side = 'both'
 
 [download]
-hash = 'ae8013c6519f533b757c20b9e8e65b85810a43e9'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'eee8bc6a1c676f6c513d59732f12bb6415cc7c7fb639ad8f9d7dc9958e4b6726226106715119d8c083c49628db1cf7e3a433716425016d6d025d1730885fbce1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OCJRPujW/versions/nvZZMhJS/relics-1.21.1-0.10.7.8.jar'
 
-[update.curseforge]
-file-id = 5207659
-project-id = 445274
+[update.modrinth]
+mod-id = 'OCJRPujW'
+version = 'nvZZMhJS'

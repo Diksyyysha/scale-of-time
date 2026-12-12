@@ -1,13 +1,13 @@
-filename = 'kubejs-mekanism-1902.1.5-build.20.jar'
+filename = 'kubejs-mekanism-neoforge-2101.1.7-build.18.jar'
 name = 'KubeJS Mekanism'
 side = 'both'
 
 [download]
-hash = 'b97dc005958154c87233f09d54de16433d83f3dd'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = 'c03228f4442db31eb7b9c485a9e2fa5e9b08f0d6faa97a8a0a905d8f8169e7efe8c04fbf82dcf3f8d5a8a46c280a54d8a608bf9897786fa8819d857af1a17e54'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sY2Fy24K/versions/sbx1D4Jz/kubejs-mekanism-neoforge-2101.1.7-build.18.jar'
 
-[update.curseforge]
-file-id = 4842864
-project-id = 418651
+[update.modrinth]
+mod-id = 'sY2Fy24K'
+version = 'sbx1D4Jz'

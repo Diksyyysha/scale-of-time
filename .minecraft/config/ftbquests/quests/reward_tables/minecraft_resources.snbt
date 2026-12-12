@@ -1,17 +1,78 @@
 {
-	icon: "minecraft:diamond"
 	id: "72E1ECA16DD07BE1"
 	loot_size: 1
-	order_index: 6
+	order_index: 5
 	rewards: [
-		{ count: 32, item: "minecraft:glass" }
-		{ count: 64, item: "minecraft:grass_block", weight: 2.0f }
-		{ count: 16, item: "minecraft:oak_log", weight: 1.5f }
-		{ count: 16, item: "minecraft:copper_ingot", weight: 0.8f }
-		{ count: 12, item: "minecraft:iron_ingot", weight: 0.6f }
-		{ count: 8, item: "minecraft:gold_ingot", weight: 0.4f }
-		{ count: 6, item: "minecraft:emerald", weight: 0.2f }
-		{ count: 4, item: "minecraft:diamond", weight: 0.1f }
+		{
+			count: 32
+			id: "4FB1F1D4A981A52D"
+			item: {
+				count: 1
+				id: "minecraft:glass"
+			}
+		}
+		{
+			count: 64
+			id: "665E64CB95C9D58F"
+			item: {
+				count: 1
+				id: "minecraft:grass_block"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "7E3714FF90972D18"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 16
+			id: "1F2C7C8EEDB82A10"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 0.8f
+		}
+		{
+			count: 12
+			id: "00F22090F135E867"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 0.6f
+		}
+		{
+			count: 8
+			id: "5AA66593C482A6AE"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 0.4f
+		}
+		{
+			count: 6
+			id: "584FB05F3A10D243"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 0.2f
+		}
+		{
+			count: 4
+			id: "377C54A4DF2AC0DB"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 0.1f
+		}
 	]
-	title: "Minecraft: Resources"
 }

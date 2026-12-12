@@ -1,13 +1,13 @@
-filename = 'supermartijn642configlib-1.1.8-forge-mc1.19.jar'
+filename = 'supermartijn642configlib-1.1.8-neoforge-mc1.21.jar'
 name = "SuperMartijn642's Config Lib"
 side = 'both'
 
 [download]
-hash = 'b63571ac8574efccc636b164512f110b756f5f1c'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '768d8ca178c5e653986f5131b7aeb7fa57ce7d32c16ed399ced01b273565a2b640130c55c7092747efeff40dbb0348876b18b415f59b0d16dd2c7f32f1798ce2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar'
 
-[update.curseforge]
-file-id = 4715406
-project-id = 438332
+[update.modrinth]
+mod-id = 'LN9BxssP'
+version = 'qKL9jM75'

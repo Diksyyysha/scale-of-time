@@ -1,4 +1,4 @@
-mods.extendedcrafting.TableCrafting.addShaped("Infinity_Drill", 0, <item:industrialforegoing:infinity_drill>.withTag({CanCharge: 1, Special: 0, Selected: "POOR", Energy: 0, Fluid: {FluidName: "biofuel", Amount: 0}}), [
+<recipetype:extendedcrafting:table>.addShaped("infinity_drill", 0, <item:industrialforegoing:infinity_drill>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:air>], 
@@ -8,7 +8,7 @@ mods.extendedcrafting.TableCrafting.addShaped("Infinity_Drill", 0, <item:industr
 	[<item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>]
 ]);
 
-mods.extendedcrafting.TableCrafting.addShaped("Infinity_Saw", 0, <item:industrialforegoing:infinity_saw>.withTag({CanCharge: 1, Special: 0, Selected: "POOR", Energy: 0, Fluid: {FluidName: "biofuel", Amount: 0}}), [
+<recipetype:extendedcrafting:table>.addShaped("infinity_saw", 0, <item:industrialforegoing:infinity_saw>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:minecraft:netherite_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:air>], 
@@ -18,7 +18,7 @@ mods.extendedcrafting.TableCrafting.addShaped("Infinity_Saw", 0, <item:industria
 	[<item:mekanism:advanced_energy_cube>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>]
 ]);
 
-mods.extendedcrafting.TableCrafting.addShaped("Infinity_Hammer", 0, <item:industrialforegoing:infinity_hammer>.withTag({CanCharge: 1, Energy: 0, Fluid: {FluidName: "biofuel", Amount: 0}, Special: 0, Selected: "POOR", Beheading: 0}), [
+<recipetype:extendedcrafting:table>.addShaped("infinity_hammer", 0, <item:industrialforegoing:infinity_hammer>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:netherite_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:minecraft:netherite_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:extendedcrafting:enhanced_ender_ingot>, <item:minecraft:netherite_ingot>], 
@@ -30,7 +30,7 @@ mods.extendedcrafting.TableCrafting.addShaped("Infinity_Hammer", 0, <item:indust
 	[<item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>]
 ]);
 
-mods.extendedcrafting.TableCrafting.addShaped("Infinity_Trident", 0, <item:industrialforegoing:infinity_trident>.withTag({CanCharge: 1, Riptide: 0, Channeling: 0, Energy: 0, Fluid: {FluidName: "biofuel", Amount: 0}, Special: 0, Selected: "POOR", Loyalty: 0}), [
+<recipetype:extendedcrafting:table>.addShaped("infinity_trident", 0, <item:industrialforegoing:infinity_trident>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:air>, <item:minecraft:netherite_ingot>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:air>, <item:minecraft:netherite_ingot>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:extendedcrafting:enhanced_ender_ingot>, <item:minecraft:netherite_ingot>, <item:minecraft:air>, <item:minecraft:netherite_ingot>], 
@@ -40,13 +40,13 @@ mods.extendedcrafting.TableCrafting.addShaped("Infinity_Trident", 0, <item:indus
 	[<item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>]
 ]);
 
-mods.extendedcrafting.TableCrafting.addShaped("Infinity_Nuke", 0, <item:industrialforegoing:infinity_nuke>.withTag({CanCharge: 1, Special: 0, Selected: "POOR", Energy: 0, Fluid: {FluidName: "biofuel", Amount: 0}}), [
+<recipetype:extendedcrafting:table>.addShaped("infinity_nuke", 0, <item:industrialforegoing:infinity_nuke>, [
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanism:pellet_polonium>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanismadditions:obsidian_tnt>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
-	[<item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:evilcraft:lightning_bomb>, <item:thermal:fire_tnt>, <item:thermal:lightning_tnt>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>], 
-	[<item:mekanism:ingot_steel>, <item:mekanism:pellet_polonium>, <item:mekanismadditions:obsidian_tnt>, <item:thermal:slime_tnt>, <item:minecraft:tnt>, <item:thermal:redstone_tnt>, <item:mekanismadditions:obsidian_tnt>, <item:mekanism:pellet_polonium>, <item:mekanism:ingot_steel>], 
-	[<item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:thermal:ender_tnt>, <item:thermal:ice_tnt>, <item:thermal:phyto_tnt>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>], 
+	[<item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:evilcraft:lightning_bomb>, <item:minecraft:tnt>, <item:minecraft:tnt>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>], 
+	[<item:mekanism:ingot_steel>, <item:mekanism:pellet_polonium>, <item:mekanismadditions:obsidian_tnt>, <item:minecraft:tnt>, <item:minecraft:tnt>, <item:minecraft:tnt>, <item:mekanismadditions:obsidian_tnt>, <item:mekanism:pellet_polonium>, <item:mekanism:ingot_steel>], 
+	[<item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:tnt>, <item:minecraft:tnt>, <item:minecraft:tnt>, <item:mekanism:ingot_steel>, <item:mekanism:ingot_steel>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanismadditions:obsidian_tnt>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:mekanism:pellet_polonium>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>], 
 	[<item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:mekanism:ingot_steel>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>, <item:minecraft:air>]

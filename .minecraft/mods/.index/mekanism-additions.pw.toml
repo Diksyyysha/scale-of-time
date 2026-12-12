@@ -1,13 +1,13 @@
-filename = 'MekanismAdditions-1.19.2-10.3.9.13.jar'
+filename = 'MekanismAdditions-1.21.1-10.7.19.85.jar'
 name = 'Mekanism Additions'
 side = 'both'
 
 [download]
-hash = 'dc30f0a613cc2d324224b427631df5fe1ab52a23'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+hash = '6bdd4b00d19f316c7486ec27e78fe1204427fea4ad1c15c13a395956c4d1d7eb7f55438f0399b623820eae02fa5a690cece6cbb57c1b5923e1185c389bf0ddb7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/a6F3uASn/versions/6mkdykZa/MekanismAdditions-1.21.1-10.7.19.85.jar'
 
-[update.curseforge]
-file-id = 4644797
-project-id = 345425
+[update.modrinth]
+mod-id = 'a6F3uASn'
+version = '6mkdykZa'

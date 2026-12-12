@@ -3,15 +3,14 @@
 	default_quest_shape: ""
 	filename: "ars_nouveau"
 	group: "786039148FECCFBA"
-	icon: "ars_nouveau:creative_spell_book"
+	icon: {
+		id: "ars_nouveau:creative_spell_book"
+	}
 	id: "3CEF855BE1798414"
 	images: [{
-		click: ""
-		corner: false
-		dev: false
 		height: 1.0d
-		hover: [ ]
-		image: "ars_nouveau:blocks/manabloom/stage4"
+		id: "0C10C0D92784C407"
+		image: "ars_nouveau:block/manabloom/stage4"
 		rotation: 0.0d
 		width: 1.0d
 		x: 18.0d
@@ -22,7 +21,6 @@
 	quests: [
 		{
 			dependencies: ["378F86FFCC2A3932"]
-			description: [" Чтобы начать изучать магию вам понадобится эта книга, в ней ты сможешь хранить и создавать свои &eзаклинания"]
 			id: "7463837C46345755"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -32,7 +30,7 @@
 			}]
 			tasks: [{
 				id: "5EF32BDD33E1F419"
-				item: "ars_nouveau:novice_spell_book"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -40,7 +38,6 @@
 		}
 		{
 			dependencies: ["7463837C46345755"]
-			description: [" Улучшенная книга заклинаний, с помощью которой можно использовать &6глифы &f2 уровня."]
 			id: "5746F6C7EBE48584"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -50,7 +47,7 @@
 			}]
 			tasks: [{
 				id: "425D2799D57AD5B6"
-				item: "ars_nouveau:apprentice_spell_book"
+				item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -58,7 +55,6 @@
 		}
 		{
 			dependencies: ["5746F6C7EBE48584"]
-			description: [" Улучшенная книга заклинаний, с помощью которой можно использовать &6глифы &f3 уровня."]
 			id: "3D87AEA9638717CD"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -68,7 +64,7 @@
 			}]
 			tasks: [{
 				id: "7F82F81836E5C611"
-				item: "ars_nouveau:archmage_spell_book"
+				item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -77,7 +73,6 @@
 		{
 			dependencies: ["7463837C46345755"]
 			dependency_requirement: "one_completed"
-			description: [" Для того, чтобы получше понять магию придется найти &eарчивудскую древесину"]
 			id: "0DEE1EAE195A6D92"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -88,32 +83,30 @@
 			tasks: [
 				{
 					id: "7852A25F204300DD"
-					item: "ars_nouveau:blue_archwood_log"
+					item: { count: 1, id: "ars_nouveau:blue_archwood_log" }
 					type: "item"
 				}
 				{
 					id: "14F702AE82D36C54"
-					item: "ars_nouveau:purple_archwood_log"
+					item: { count: 1, id: "ars_nouveau:purple_archwood_log" }
 					type: "item"
 				}
 				{
 					id: "35E8A5C8C98E6254"
-					item: "ars_nouveau:green_archwood_log"
+					item: { count: 1, id: "ars_nouveau:green_archwood_log" }
 					type: "item"
 				}
 				{
 					id: "76025C5CA1CDCE1B"
-					item: "ars_nouveau:red_archwood_log"
+					item: { count: 1, id: "ars_nouveau:red_archwood_log" }
 					type: "item"
 				}
 			]
-			title: "Арчивуд!"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0DEE1EAE195A6D92"]
-			description: ["Чтобы создать &6глифы &fвам понадобится данный писарский стол."]
 			id: "1B841CE97AF31255"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -123,7 +116,7 @@
 			}]
 			tasks: [{
 				id: "2D4DFE0EC960635D"
-				item: "ars_nouveau:scribes_table"
+				item: { count: 1, id: "ars_nouveau:scribes_table" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -131,8 +124,9 @@
 		}
 		{
 			dependencies: ["0DEE1EAE195A6D92"]
-			description: [""]
-			icon: "ars_nouveau:imbuement_chamber"
+			icon: {
+				id: "ars_nouveau:imbuement_chamber"
+			}
 			id: "1942EB13C94BB458"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -142,7 +136,7 @@
 			}]
 			tasks: [{
 				id: "7E1CA3C8007DC7B1"
-				item: "ars_nouveau:imbuement_chamber"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -150,7 +144,6 @@
 		}
 		{
 			dependencies: ["1942EB13C94BB458"]
-			description: [" Для того чтобы получить &5Исходный самоцвет &fнужно в камеру впитывания положить 1 &1лазурит &fи подождать немного."]
 			id: "141440E7A1D1B25B"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -160,7 +153,7 @@
 			}]
 			tasks: [{
 				id: "727136B1737DC86B"
-				item: "ars_nouveau:source_gem"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -168,11 +161,12 @@
 		}
 		{
 			dependencies: ["1B841CE97AF31255"]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "ars_nouveau:novice_spell_book"
+			}
 			id: "61525979D9C0AED8"
 			tasks: [{
 				id: "2F423A6DA86E409D"
-				title: "Глифы 1 уровня"
 				type: "checkmark"
 			}]
 			x: -2.0d
@@ -189,7 +183,7 @@
 			}]
 			tasks: [{
 				id: "2FCD9F8531077918"
-				item: "ars_nouveau:glyph_amplify"
+				item: { count: 1, id: "ars_nouveau:glyph_amplify" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -206,7 +200,7 @@
 			}]
 			tasks: [{
 				id: "3B3962F431FF7C34"
-				item: "ars_nouveau:glyph_sensitive"
+				item: { count: 1, id: "ars_nouveau:glyph_sensitive" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -223,7 +217,7 @@
 			}]
 			tasks: [{
 				id: "3E95846EFEF2F65A"
-				item: "ars_nouveau:glyph_randomize"
+				item: { count: 1, id: "ars_nouveau:glyph_randomize" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -240,7 +234,7 @@
 			}]
 			tasks: [{
 				id: "45A9A5DECB414834"
-				item: "ars_nouveau:glyph_underfoot"
+				item: { count: 1, id: "ars_nouveau:glyph_underfoot" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -257,7 +251,7 @@
 			}]
 			tasks: [{
 				id: "7C0A993A824AA01D"
-				item: "ars_nouveau:glyph_evaporate"
+				item: { count: 1, id: "ars_nouveau:glyph_evaporate" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -274,7 +268,7 @@
 			}]
 			tasks: [{
 				id: "2842D883F769D0B3"
-				item: "ars_nouveau:glyph_freeze"
+				item: { count: 1, id: "ars_nouveau:glyph_freeze" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -291,7 +285,7 @@
 			}]
 			tasks: [{
 				id: "7F84156EBA2115DF"
-				item: "ars_nouveau:glyph_interact"
+				item: { count: 1, id: "ars_nouveau:glyph_interact" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -308,7 +302,7 @@
 			}]
 			tasks: [{
 				id: "35E37104810D607E"
-				item: "ars_nouveau:glyph_bounce"
+				item: { count: 1, id: "ars_nouveau:glyph_bounce" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -325,7 +319,7 @@
 			}]
 			tasks: [{
 				id: "3372132751C39B17"
-				item: "ars_nouveau:glyph_launch"
+				item: { count: 1, id: "ars_nouveau:glyph_launch" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -342,7 +336,7 @@
 			}]
 			tasks: [{
 				id: "0F59DF70AEAD41D6"
-				item: "ars_nouveau:glyph_dispel"
+				item: { count: 1, id: "ars_nouveau:glyph_dispel" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -359,7 +353,7 @@
 			}]
 			tasks: [{
 				id: "67F6A570C3F544A5"
-				item: "ars_nouveau:glyph_gust"
+				item: { count: 1, id: "ars_nouveau:glyph_gust" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -376,7 +370,7 @@
 			}]
 			tasks: [{
 				id: "4503C0F9577C1EFA"
-				item: "ars_nouveau:glyph_redstone_signal"
+				item: { count: 1, id: "ars_nouveau:glyph_redstone_signal" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -393,7 +387,7 @@
 			}]
 			tasks: [{
 				id: "68700B49DACD618B"
-				item: "ars_nouveau:glyph_craft"
+				item: { count: 1, id: "ars_nouveau:glyph_craft" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -410,7 +404,7 @@
 			}]
 			tasks: [{
 				id: "3367DCAE9206503A"
-				item: "ars_nouveau:glyph_rotate"
+				item: { count: 1, id: "ars_nouveau:glyph_rotate" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -427,7 +421,7 @@
 			}]
 			tasks: [{
 				id: "16DCB16679BB9C9B"
-				item: "ars_nouveau:glyph_pickup"
+				item: { count: 1, id: "ars_nouveau:glyph_pickup" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -444,7 +438,7 @@
 			}]
 			tasks: [{
 				id: "3CAC03F41895F583"
-				item: "ars_nouveau:glyph_snare"
+				item: { count: 1, id: "ars_nouveau:glyph_snare" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -461,7 +455,7 @@
 			}]
 			tasks: [{
 				id: "6AFC1BC6342B7C2B"
-				item: "ars_nouveau:glyph_summon_wolves"
+				item: { count: 1, id: "ars_nouveau:glyph_summon_wolves" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -478,7 +472,7 @@
 			}]
 			tasks: [{
 				id: "7E52AC92F5092244"
-				item: "ars_nouveau:glyph_phantom_block"
+				item: { count: 1, id: "ars_nouveau:glyph_phantom_block" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -495,7 +489,7 @@
 			}]
 			tasks: [{
 				id: "086DF628C27B74CD"
-				item: "ars_nouveau:glyph_cut"
+				item: { count: 1, id: "ars_nouveau:glyph_cut" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -512,7 +506,7 @@
 			}]
 			tasks: [{
 				id: "434A856EA2317C7C"
-				item: "ars_elemental:glyph_spark"
+				item: { count: 1, id: "ars_elemental:glyph_spark" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -529,7 +523,7 @@
 			}]
 			tasks: [{
 				id: "6F0D9BF704F668EB"
-				item: "ars_elemental:glyph_conjure_terrain"
+				item: { count: 1, id: "ars_elemental:glyph_conjure_terrain" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -546,7 +540,7 @@
 			}]
 			tasks: [{
 				id: "753A0AE2E09F0288"
-				item: "ars_nouveau:glyph_leap"
+				item: { count: 1, id: "ars_nouveau:glyph_leap" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -563,7 +557,7 @@
 			}]
 			tasks: [{
 				id: "2D72539F85B180C8"
-				item: "ars_nouveau:glyph_fell"
+				item: { count: 1, id: "ars_nouveau:glyph_fell" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -580,7 +574,7 @@
 			}]
 			tasks: [{
 				id: "5CC44B17ACDE03CD"
-				item: "ars_nouveau:glyph_harvest"
+				item: { count: 1, id: "ars_nouveau:glyph_harvest" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -597,7 +591,7 @@
 			}]
 			tasks: [{
 				id: "12EC5158BE91D3D7"
-				item: "ars_nouveau:glyph_place_block"
+				item: { count: 1, id: "ars_nouveau:glyph_place_block" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -614,7 +608,7 @@
 			}]
 			tasks: [{
 				id: "04D0B16E9AF5C3CD"
-				item: "ars_nouveau:glyph_ignite"
+				item: { count: 1, id: "ars_nouveau:glyph_ignite" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -631,7 +625,7 @@
 			}]
 			tasks: [{
 				id: "649D00C0C8336484"
-				item: "ars_nouveau:glyph_toss"
+				item: { count: 1, id: "ars_nouveau:glyph_toss" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -648,7 +642,7 @@
 			}]
 			tasks: [{
 				id: "180EBD8E397D11AC"
-				item: "ars_nouveau:glyph_light"
+				item: { count: 1, id: "ars_nouveau:glyph_light" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -665,7 +659,7 @@
 			}]
 			tasks: [{
 				id: "40555D09C035AFE9"
-				item: "ars_nouveau:glyph_delay"
+				item: { count: 1, id: "ars_nouveau:glyph_delay" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -682,7 +676,7 @@
 			}]
 			tasks: [{
 				id: "67BBC654B1F81656"
-				item: "ars_nouveau:glyph_pull"
+				item: { count: 1, id: "ars_nouveau:glyph_pull" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -699,7 +693,7 @@
 			}]
 			tasks: [{
 				id: "45D77674B85C5D91"
-				item: "ars_nouveau:glyph_rune"
+				item: { count: 1, id: "ars_nouveau:glyph_rune" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -716,7 +710,7 @@
 			}]
 			tasks: [{
 				id: "6F400BAFA6AA5F57"
-				item: "ars_nouveau:glyph_summon_steed"
+				item: { count: 1, id: "ars_nouveau:glyph_summon_steed" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -724,11 +718,12 @@
 		}
 		{
 			dependencies: ["1B841CE97AF31255"]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "ars_nouveau:apprentice_spell_book"
+			}
 			id: "18F3C50DAAD55E64"
 			tasks: [{
 				id: "2AE56532511CAF67"
-				title: "Глифы 2 уровня"
 				type: "checkmark"
 			}]
 			x: 2.0d
@@ -745,7 +740,7 @@
 			}]
 			tasks: [{
 				id: "318EF9789916FAE2"
-				item: "ars_nouveau:glyph_aoe"
+				item: { count: 1, id: "ars_nouveau:glyph_aoe" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -762,7 +757,7 @@
 			}]
 			tasks: [{
 				id: "6DF5D3AA6B31208E"
-				item: "ars_nouveau:glyph_fortune"
+				item: { count: 1, id: "ars_nouveau:glyph_fortune" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -779,7 +774,7 @@
 			}]
 			tasks: [{
 				id: "20EECA2DDD78CEED"
-				item: "ars_nouveau:glyph_dampen"
+				item: { count: 1, id: "ars_nouveau:glyph_dampen" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -796,7 +791,7 @@
 			}]
 			tasks: [{
 				id: "22C3454371B84497"
-				item: "ars_nouveau:glyph_decelerate"
+				item: { count: 1, id: "ars_nouveau:glyph_decelerate" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -813,7 +808,7 @@
 			}]
 			tasks: [{
 				id: "799443C41DA23283"
-				item: "ars_nouveau:glyph_duration_down"
+				item: { count: 1, id: "ars_nouveau:glyph_duration_down" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -830,7 +825,7 @@
 			}]
 			tasks: [{
 				id: "3D3A2D2BFA9E9885"
-				item: "ars_nouveau:glyph_pierce"
+				item: { count: 1, id: "ars_nouveau:glyph_pierce" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -847,7 +842,7 @@
 			}]
 			tasks: [{
 				id: "7A43E752B28BB094"
-				item: "ars_nouveau:glyph_extend_time"
+				item: { count: 1, id: "ars_nouveau:glyph_extend_time" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -864,7 +859,7 @@
 			}]
 			tasks: [{
 				id: "77BA899B0C4EF885"
-				item: "ars_nouveau:glyph_accelerate"
+				item: { count: 1, id: "ars_nouveau:glyph_accelerate" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -881,7 +876,7 @@
 			}]
 			tasks: [{
 				id: "493DFC38E7D33D4F"
-				item: "ars_nouveau:glyph_extract"
+				item: { count: 1, id: "ars_nouveau:glyph_extract" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -898,7 +893,7 @@
 			}]
 			tasks: [{
 				id: "3C7693110B7AB29E"
-				item: "ars_elemental:glyph_curved_projectile"
+				item: { count: 1, id: "ars_elemental:glyph_arc_projectile" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -915,7 +910,7 @@
 			}]
 			tasks: [{
 				id: "24BB8DA85A17DB62"
-				item: "ars_elemental:glyph_propagator_arc"
+				item: { count: 1, id: "ars_elemental:glyph_propagator_arc" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -932,7 +927,7 @@
 			}]
 			tasks: [{
 				id: "2F6E197AB248F319"
-				item: "ars_nouveau:glyph_name"
+				item: { count: 1, id: "ars_nouveau:glyph_name" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -949,7 +944,7 @@
 			}]
 			tasks: [{
 				id: "1E0DC7C17724D63D"
-				item: "ars_nouveau:glyph_sense_magic"
+				item: { count: 1, id: "ars_nouveau:glyph_sense_magic" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -966,7 +961,7 @@
 			}]
 			tasks: [{
 				id: "0BBF3228754C49D4"
-				item: "ars_nouveau:glyph_slowfall"
+				item: { count: 1, id: "ars_nouveau:glyph_slowfall" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -983,7 +978,7 @@
 			}]
 			tasks: [{
 				id: "3CD4F41F514298D7"
-				item: "ars_nouveau:glyph_explosion"
+				item: { count: 1, id: "ars_nouveau:glyph_explosion" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1000,7 +995,7 @@
 			}]
 			tasks: [{
 				id: "21792BB22874F2BB"
-				item: "ars_nouveau:glyph_ender_inventory"
+				item: { count: 1, id: "ars_nouveau:glyph_ender_inventory" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1017,7 +1012,7 @@
 			}]
 			tasks: [{
 				id: "27410D8419AAF266"
-				item: "ars_nouveau:glyph_exchange"
+				item: { count: 1, id: "ars_nouveau:glyph_exchange" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1034,7 +1029,7 @@
 			}]
 			tasks: [{
 				id: "0001EFC6C52A884D"
-				item: "ars_nouveau:glyph_heal"
+				item: { count: 1, id: "ars_nouveau:glyph_heal" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1051,7 +1046,7 @@
 			}]
 			tasks: [{
 				id: "488E3245FB65385C"
-				item: "ars_nouveau:glyph_infuse"
+				item: { count: 1, id: "ars_nouveau:glyph_infuse" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1068,7 +1063,7 @@
 			}]
 			tasks: [{
 				id: "0630C9571050287E"
-				item: "ars_nouveau:glyph_invisibility"
+				item: { count: 1, id: "ars_nouveau:glyph_invisibility" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1085,7 +1080,7 @@
 			}]
 			tasks: [{
 				id: "34240E757ADFC9D1"
-				item: "ars_elemental:glyph_bubble_shield"
+				item: { count: 1, id: "ars_elemental:glyph_bubble_shield" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1102,7 +1097,7 @@
 			}]
 			tasks: [{
 				id: "530D0D4C0917B4B3"
-				item: "ars_elemental:glyph_charm"
+				item: { count: 1, id: "ars_elemental:glyph_charm" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1119,7 +1114,7 @@
 			}]
 			tasks: [{
 				id: "4317EE2BBD3D0DFA"
-				item: "ars_nouveau:glyph_cold_snap"
+				item: { count: 1, id: "ars_nouveau:glyph_cold_snap" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1136,7 +1131,7 @@
 			}]
 			tasks: [{
 				id: "004728310B6A4298"
-				item: "ars_elemental:glyph_discharge"
+				item: { count: 1, id: "ars_elemental:glyph_discharge" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1153,7 +1148,7 @@
 			}]
 			tasks: [{
 				id: "75EEEB7383A5B930"
-				item: "ars_elemental:glyph_envenom"
+				item: { count: 1, id: "ars_elemental:glyph_envenom" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1170,7 +1165,7 @@
 			}]
 			tasks: [{
 				id: "6B3E5B7C5E91189D"
-				item: "ars_elemental:glyph_phantom_grasp"
+				item: { count: 1, id: "ars_elemental:glyph_phantom_grasp" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1187,7 +1182,7 @@
 			}]
 			tasks: [{
 				id: "639E7FA7C2B3E71B"
-				item: "ars_elemental:glyph_poison_spores"
+				item: { count: 1, id: "ars_elemental:glyph_poison_spores" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1204,7 +1199,7 @@
 			}]
 			tasks: [{
 				id: "730BAD7DAF9BF6DE"
-				item: "ars_nouveau:glyph_conjure_water"
+				item: { count: 1, id: "ars_nouveau:glyph_conjure_water" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1221,7 +1216,7 @@
 			}]
 			tasks: [{
 				id: "6A5C059A69F90962"
-				item: "ars_elemental:glyph_spike"
+				item: { count: 1, id: "ars_elemental:glyph_spike" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1238,7 +1233,7 @@
 			}]
 			tasks: [{
 				id: "28CB28E6799E20A4"
-				item: "ars_elemental:glyph_watery_grave"
+				item: { count: 1, id: "ars_elemental:glyph_watery_grave" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1255,7 +1250,7 @@
 			}]
 			tasks: [{
 				id: "358C154B352625C7"
-				item: "ars_nouveau:glyph_crush"
+				item: { count: 1, id: "ars_nouveau:glyph_crush" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1272,7 +1267,7 @@
 			}]
 			tasks: [{
 				id: "4B0273C2C20CEA1E"
-				item: "ars_nouveau:glyph_animate_block"
+				item: { count: 1, id: "ars_nouveau:glyph_animate_block" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1289,7 +1284,7 @@
 			}]
 			tasks: [{
 				id: "6A2E22505CD9553C"
-				item: "ars_nouveau:glyph_grow"
+				item: { count: 1, id: "ars_nouveau:glyph_grow" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1306,7 +1301,7 @@
 			}]
 			tasks: [{
 				id: "72A06968C3D0FCB9"
-				item: "ars_nouveau:glyph_gravity"
+				item: { count: 1, id: "ars_nouveau:glyph_gravity" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1323,7 +1318,7 @@
 			}]
 			tasks: [{
 				id: "19D86028E5F06F3D"
-				item: "ars_nouveau:glyph_flare"
+				item: { count: 1, id: "ars_nouveau:glyph_flare" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1340,7 +1335,7 @@
 			}]
 			tasks: [{
 				id: "765AB52CF92EBAF7"
-				item: "ars_nouveau:glyph_firework"
+				item: { count: 1, id: "ars_nouveau:glyph_firework" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1357,7 +1352,7 @@
 			}]
 			tasks: [{
 				id: "322ABF1F86CA8D71"
-				item: "ars_nouveau:glyph_smelt"
+				item: { count: 1, id: "ars_nouveau:glyph_smelt" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1374,7 +1369,7 @@
 			}]
 			tasks: [{
 				id: "1A24395AF63C406E"
-				item: "ars_nouveau:glyph_wind_shear"
+				item: { count: 1, id: "ars_nouveau:glyph_wind_shear" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -1382,11 +1377,12 @@
 		}
 		{
 			dependencies: ["1B841CE97AF31255"]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "ars_nouveau:archmage_spell_book"
+			}
 			id: "0568DBFE5E2A119D"
 			tasks: [{
 				id: "56B539332C5883D1"
-				title: "Глифы 3 уровня"
 				type: "checkmark"
 			}]
 			x: 6.0d
@@ -1403,7 +1399,7 @@
 			}]
 			tasks: [{
 				id: "302002797D0DAD28"
-				item: "ars_elemental:glyph_homing_projectile"
+				item: { count: 1, id: "ars_elemental:glyph_homing_projectile" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -1420,7 +1416,7 @@
 			}]
 			tasks: [{
 				id: "1E648FF90BD68E9F"
-				item: "ars_nouveau:glyph_orbit"
+				item: { count: 1, id: "ars_nouveau:glyph_orbit" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -1437,7 +1433,7 @@
 			}]
 			tasks: [{
 				id: "0F90E9AE90EBAB56"
-				item: "ars_nouveau:glyph_split"
+				item: { count: 1, id: "ars_nouveau:glyph_split" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1454,7 +1450,7 @@
 			}]
 			tasks: [{
 				id: "755A02A3D85C65A1"
-				item: "ars_elemental:glyph_propagator_homing"
+				item: { count: 1, id: "ars_elemental:glyph_propagator_homing" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1471,7 +1467,7 @@
 			}]
 			tasks: [{
 				id: "5CD9B971C40C911A"
-				item: "ars_nouveau:burst"
+				item: { count: 1, id: "ars_nouveau:glyph_burst" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1488,7 +1484,7 @@
 			}]
 			tasks: [{
 				id: "17A0AA837AD9D215"
-				item: "ars_nouveau:glyph_intangible"
+				item: { count: 1, id: "ars_nouveau:glyph_intangible" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1505,7 +1501,7 @@
 			}]
 			tasks: [{
 				id: "2D5E18A4D1CFA30D"
-				item: "ars_nouveau:glyph_fangs"
+				item: { count: 1, id: "ars_nouveau:glyph_fangs" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1522,7 +1518,7 @@
 			}]
 			tasks: [{
 				id: "2A5822D8ED173118"
-				item: "ars_nouveau:glyph_blink"
+				item: { count: 1, id: "ars_nouveau:glyph_blink" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1539,7 +1535,7 @@
 			}]
 			tasks: [{
 				id: "44347F915C398F1A"
-				item: "ars_nouveau:glyph_lightning"
+				item: { count: 1, id: "ars_nouveau:glyph_lightning" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1556,7 +1552,7 @@
 			}]
 			tasks: [{
 				id: "1BBA7EDCCC5B9B19"
-				item: "ars_elemental:glyph_life_link"
+				item: { count: 1, id: "ars_elemental:glyph_life_link" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1573,7 +1569,7 @@
 			}]
 			tasks: [{
 				id: "10AE3759EF0ED0B5"
-				item: "ars_nouveau:glyph_wither"
+				item: { count: 1, id: "ars_nouveau:glyph_wither" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1590,7 +1586,7 @@
 			}]
 			tasks: [{
 				id: "6DA080FC602F9952"
-				item: "ars_nouveau:glyph_summon_vex"
+				item: { count: 1, id: "ars_nouveau:glyph_summon_vex" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1607,7 +1603,7 @@
 			}]
 			tasks: [{
 				id: "55B90B6CD0595AA7"
-				item: "ars_nouveau:glyph_linger"
+				item: { count: 1, id: "ars_nouveau:glyph_linger" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1624,7 +1620,7 @@
 			}]
 			tasks: [{
 				id: "43BB0B87B36A3B39"
-				item: "ars_nouveau:glyph_hex"
+				item: { count: 1, id: "ars_nouveau:glyph_hex" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1641,7 +1637,7 @@
 			}]
 			tasks: [{
 				id: "388B3AC570B8337F"
-				item: "ars_nouveau:glyph_summon_decoy"
+				item: { count: 1, id: "ars_nouveau:glyph_summon_decoy" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1658,7 +1654,7 @@
 			}]
 			tasks: [{
 				id: "6B67C759C90F9C34"
-				item: "ars_nouveau:glyph_summon_undead"
+				item: { count: 1, id: "ars_nouveau:glyph_summon_undead" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1675,7 +1671,7 @@
 			}]
 			tasks: [{
 				id: "4A59B9193C1BACE6"
-				item: "ars_nouveau:glyph_glide"
+				item: { count: 1, id: "ars_nouveau:glyph_glide" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -1692,7 +1688,7 @@
 			}]
 			tasks: [{
 				id: "1FD64AE048044228"
-				item: "ars_nouveau:glyph_wall"
+				item: { count: 1, id: "ars_nouveau:glyph_wall" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -1703,11 +1699,9 @@
 				"141440E7A1D1B25B"
 				"442B875F12AF7256"
 			]
-			description: [
-				""
-				"{image:ftbquests:textures/item/magic_apparatus.png width:190 height:150 align:1}"
-			]
-			icon: "ars_nouveau:enchanting_apparatus"
+			icon: {
+				id: "ars_nouveau:enchanting_apparatus"
+			}
 			id: "03F7CAC2ED33A645"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1718,22 +1712,21 @@
 			tasks: [
 				{
 					id: "3F127E4D073554FA"
-					item: "ars_nouveau:arcane_core"
+					item: { count: 1, id: "ars_nouveau:arcane_core" }
 					type: "item"
 				}
 				{
 					id: "60817DF4EBA4164E"
-					item: "ars_nouveau:enchanting_apparatus"
+					item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "41FEF0E420746282"
-					item: "ars_nouveau:arcane_pedestal"
+					item: { count: 1, id: "ars_nouveau:arcane_pedestal" }
 					type: "item"
 				}
 			]
-			title: "Чародейский аппарат"
 			x: 16.0d
 			y: 0.0d
 		}
@@ -1748,7 +1741,7 @@
 			}]
 			tasks: [{
 				id: "06DC1EBBEDFD6E62"
-				item: "ars_nouveau:sourcestone"
+				item: { count: 1, id: "ars_nouveau:sourcestone" }
 				type: "item"
 			}]
 			x: 16.0d
@@ -1765,7 +1758,7 @@
 			}]
 			tasks: [{
 				id: "7164DF848168CFC2"
-				item: "ars_nouveau:magebloom_crop"
+				item: { count: 1, id: "ars_nouveau:magebloom_crop" }
 				type: "item"
 			}]
 			x: 18.0d
@@ -1782,7 +1775,7 @@
 			}]
 			tasks: [{
 				id: "67278E4E3997D94A"
-				item: "ars_nouveau:magebloom_fiber"
+				item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
 				type: "item"
 			}]
 			x: 20.0d
@@ -1790,7 +1783,6 @@
 		}
 		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Генерирует &dИсток &fблагодаря сжиганию горющих блоков, предметов."]
 			id: "5E87BB7E73B6101F"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1800,7 +1792,7 @@
 			}]
 			tasks: [{
 				id: "77BF44FCD645E2A9"
-				item: "ars_nouveau:volcanic_sourcelink"
+				item: { count: 1, id: "ars_nouveau:volcanic_sourcelink" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -1808,7 +1800,6 @@
 		}
 		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Генерирует &dИсток &fблагодаря росту урожая и деревьев."]
 			id: "7F10733C49A1BCDF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1818,7 +1809,7 @@
 			}]
 			tasks: [{
 				id: "5E15A674AD23CACE"
-				item: "ars_nouveau:agronomic_sourcelink"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
 				type: "item"
 			}]
 			x: 16.0d
@@ -1826,7 +1817,6 @@
 		}
 		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Генерирует &dИсток &fблагодаря поглощение зелий из соседних банок с зельями."]
 			id: "75BA10C45E3C14D1"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1836,7 +1826,7 @@
 			}]
 			tasks: [{
 				id: "3DDFEBBC5A3B7D08"
-				item: "ars_nouveau:alchemical_sourcelink"
+				item: { count: 1, id: "ars_nouveau:alchemical_sourcelink" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -1844,7 +1834,6 @@
 		}
 		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Генерирует &dИсток &fблагодаря убийству мобов и разведению животных."]
 			id: "23E374F0E7F1D896"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1854,7 +1843,7 @@
 			}]
 			tasks: [{
 				id: "59A4EE5E37FBDE68"
-				item: "ars_nouveau:vitalic_sourcelink"
+				item: { count: 1, id: "ars_nouveau:vitalic_sourcelink" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -1862,7 +1851,6 @@
 		}
 		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Генерирует &dИсток &fблагодаря поглощению еды."]
 			id: "50869C575438EEEE"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1872,7 +1860,7 @@
 			}]
 			tasks: [{
 				id: "70BA956B833C26B9"
-				item: "ars_nouveau:mycelial_sourcelink"
+				item: { count: 1, id: "ars_nouveau:mycelial_sourcelink" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -1889,7 +1877,7 @@
 			}]
 			tasks: [{
 				id: "44C6D3D35C7ED5B4"
-				item: "ars_nouveau:water_essence"
+				item: { count: 1, id: "ars_nouveau:water_essence" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1906,7 +1894,7 @@
 			}]
 			tasks: [{
 				id: "2E7B4F86B210B118"
-				item: "ars_nouveau:fire_essence"
+				item: { count: 1, id: "ars_nouveau:fire_essence" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -1923,7 +1911,7 @@
 			}]
 			tasks: [{
 				id: "7853CBE3315A3799"
-				item: "ars_nouveau:earth_essence"
+				item: { count: 1, id: "ars_nouveau:earth_essence" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1940,7 +1928,7 @@
 			}]
 			tasks: [{
 				id: "6D6DD8EB294BF831"
-				item: "ars_nouveau:air_essence"
+				item: { count: 1, id: "ars_nouveau:air_essence" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -1957,7 +1945,7 @@
 			}]
 			tasks: [{
 				id: "3820281E1408539E"
-				item: "ars_nouveau:abjuration_essence"
+				item: { count: 1, id: "ars_nouveau:abjuration_essence" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -1974,7 +1962,7 @@
 			}]
 			tasks: [{
 				id: "053A9019F048C5E6"
-				item: "ars_nouveau:conjuration_essence"
+				item: { count: 1, id: "ars_nouveau:conjuration_essence" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -1991,32 +1979,14 @@
 			}]
 			tasks: [{
 				id: "6B01FD5B856190D0"
-				item: "ars_nouveau:manipulation_essence"
+				item: { count: 1, id: "ars_nouveau:manipulation_essence" }
 				type: "item"
 			}]
 			x: 7.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["1942EB13C94BB458"]
-			id: "6547200E7CA5E7C5"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "224ED221BC0FF753"
-				table_id: 3890329570033458412L
-				type: "random"
-			}]
-			tasks: [{
-				id: "66945CD7121E8D6B"
-				item: "ars_elemental:anima_essence"
-				type: "item"
-			}]
-			x: 7.0d
-			y: -1.5d
-		}
-		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Позволяет привязаться к любой точке мира с помощью комбинации Shift + ПКМ, а затем мгновенно телепортироваться к ней из любого места, потратив сам свиток."]
 			id: "0E2269C7178D613D"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2026,11 +1996,7 @@
 			}]
 			tasks: [{
 				id: "14018DBF6A8A4076"
-				item: {
-					Count: 1b
-					id: "ars_nouveau:warp_scroll"
-					tag: { }
-				}
+				item: { count: 1, id: "ars_nouveau:warp_scroll" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -2041,7 +2007,6 @@
 				"60817DF4EBA4164E"
 				"0E2269C7178D613D"
 			]
-			description: [" Создает портал не тратя свиток, в который можно войти и попасть к привязанным координатам."]
 			id: "6F4DF6A9ADCCE602"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2051,11 +2016,7 @@
 			}]
 			tasks: [{
 				id: "6A8BE490EE882781"
-				item: {
-					Count: 1b
-					id: "ars_nouveau:stable_warp_scroll"
-					tag: { }
-				}
+				item: { count: 1, id: "ars_nouveau:stable_warp_scroll" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -2073,50 +2034,25 @@
 			tasks: [
 				{
 					id: "359AD635EDC411D9"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:arcanist_hood" }
 					type: "item"
 				}
 				{
 					id: "3421515238DBDB29"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:arcanist_robes" }
 					type: "item"
 				}
 				{
 					id: "36CC6F61826229C5"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:arcanist_leggings" }
 					type: "item"
 				}
 				{
 					id: "5AB23327CA6D5BF0"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:apprentice_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:arcanist_boots" }
 					type: "item"
 				}
 			]
-			title: "Комплект брони чародея 1 уровня"
 			x: 21.5d
 			y: 1.0d
 		}
@@ -2132,50 +2068,25 @@
 			tasks: [
 				{
 					id: "074F84A239697E13"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:sorcerer_hood" }
 					type: "item"
 				}
 				{
 					id: "48634B5944442143"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:sorcerer_robes" }
 					type: "item"
 				}
 				{
 					id: "43F073DA2B3D9F4C"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:sorcerer_leggings" }
 					type: "item"
 				}
 				{
 					id: "6889E1725FD88FA6"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:novice_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:sorcerer_boots" }
 					type: "item"
 				}
 			]
-			title: "Комплект брони колдуна 1 уровня"
 			x: 21.5d
 			y: 0.0d
 		}
@@ -2191,50 +2102,25 @@
 			tasks: [
 				{
 					id: "2CC0152E27E96BD5"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:battlemage_hood" }
 					type: "item"
 				}
 				{
 					id: "47C7D5317C743959"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:battlemage_robes" }
 					type: "item"
 				}
 				{
 					id: "4B09E64680FD7BE2"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:battlemage_leggings" }
 					type: "item"
 				}
 				{
 					id: "735685F94F637F50"
-					item: {
-						Count: 1b
-						id: "ars_nouveau:archmage_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_nouveau:battlemage_boots" }
 					type: "item"
 				}
 			]
-			title: "Комплект брони боевого мага 1 уровня"
 			x: 21.5d
 			y: -1.0d
 		}
@@ -2244,8 +2130,9 @@
 				"1A815EE1CF604CE6"
 				"2E2B1F298EE407DA"
 			]
-			description: [" Комплекты брони 2 и 3 уровня делаются на чародейском аппарате, подробный рецепт находится в JEI."]
-			icon: "rftoolsbase:manual"
+			icon: {
+				id: "ars_nouveau:battlemage_robes"
+			}
 			id: "523BCDA7CA265EEF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2257,7 +2144,6 @@
 				id: "6370328046FFA55A"
 				type: "checkmark"
 			}]
-			title: "Комплекты брони 2, 3 уровня"
 			x: 24.0d
 			y: 0.0d
 		}
@@ -2276,46 +2162,22 @@
 			tasks: [
 				{
 					id: "12559C284B980A3B"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:fire_hat" }
 					type: "item"
 				}
 				{
 					id: "201AD063833855C9"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:fire_robes" }
 					type: "item"
 				}
 				{
 					id: "13F5902053A4A9B9"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:fire_leggings" }
 					type: "item"
 				}
 				{
 					id: "5C24CB48D4BE501C"
-					item: {
-						Count: 1b
-						id: "ars_elemental:fire_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:fire_boots" }
 					type: "item"
 				}
 			]
@@ -2337,46 +2199,22 @@
 			tasks: [
 				{
 					id: "37E2CC7A76E97495"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:air_hat" }
 					type: "item"
 				}
 				{
 					id: "1DD89EC6C40A57A7"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:air_robes" }
 					type: "item"
 				}
 				{
 					id: "7124518D3E35DF08"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:air_leggings" }
 					type: "item"
 				}
 				{
 					id: "53DC8B8FDAFC7F45"
-					item: {
-						Count: 1b
-						id: "ars_elemental:air_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:air_boots" }
 					type: "item"
 				}
 			]
@@ -2398,46 +2236,22 @@
 			tasks: [
 				{
 					id: "2D5E5246AE84C2CA"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:earth_hat" }
 					type: "item"
 				}
 				{
 					id: "33CAC36C1A3CF0DC"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:earth_robes" }
 					type: "item"
 				}
 				{
 					id: "25F246493F982DEF"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:earth_leggings" }
 					type: "item"
 				}
 				{
 					id: "4A79AB90F64A6BFA"
-					item: {
-						Count: 1b
-						id: "ars_elemental:earth_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:earth_boots" }
 					type: "item"
 				}
 			]
@@ -2459,46 +2273,22 @@
 			tasks: [
 				{
 					id: "294CA493D1C83DC9"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_hat"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:aqua_hat" }
 					type: "item"
 				}
 				{
 					id: "4760957D1202F320"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:aqua_robes" }
 					type: "item"
 				}
 				{
 					id: "78CA480A97761DA0"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:aqua_leggings" }
 					type: "item"
 				}
 				{
 					id: "2CA345252CD6D0E0"
-					item: {
-						Count: 1b
-						id: "ars_elemental:aqua_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: { count: 1, id: "ars_elemental:aqua_boots" }
 					type: "item"
 				}
 			]
@@ -2507,7 +2297,6 @@
 		}
 		{
 			dependencies: ["141440E7A1D1B25B"]
-			description: [" Существует большое разнообразие &l&4ритуалов&r, которые могут помочь вам выжить в этом мире."]
 			id: "3B16BDE5DD0B5503"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2517,7 +2306,7 @@
 			}]
 			tasks: [{
 				id: "6DA0BF5DA696A92D"
-				item: "ars_nouveau:ritual_brazier"
+				item: { count: 1, id: "ars_nouveau:ritual_brazier" }
 				type: "item"
 			}]
 			x: 16.0d
@@ -2525,8 +2314,9 @@
 		}
 		{
 			dependencies: ["3B16BDE5DD0B5503"]
-			description: [" Чтобы призвать Дикого, создайте скрижаль призыва, нажмите ПКМ по ритуальной жаровне и бросьте в неё рог, шип и крыло Дикаря. После этого появится босс, с которого выпадает &l&5дань уважения диким&r."]
-			icon: "ars_nouveau:wilden_tribute"
+			icon: {
+				id: "ars_nouveau:wilden_tribute"
+			}
 			id: "0330479544A13698"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2537,27 +2327,27 @@
 			tasks: [
 				{
 					id: "1286589E52B702B4"
-					item: "ars_nouveau:wilden_tribute"
+					item: { count: 1, id: "ars_nouveau:wilden_tribute" }
 					type: "item"
 				}
 				{
 					id: "681CE6E0282B9DBA"
-					item: "ars_nouveau:ritual_wilden_summon"
+					item: { count: 1, id: "ars_nouveau:ritual_wilden_summon" }
 					type: "item"
 				}
 				{
 					id: "133E87CC205068AD"
-					item: "ars_nouveau:wilden_horn"
+					item: { count: 1, id: "ars_nouveau:wilden_horn" }
 					type: "item"
 				}
 				{
 					id: "1DA2DEEA1871E07C"
-					item: "ars_nouveau:wilden_spike"
+					item: { count: 1, id: "ars_nouveau:wilden_spike" }
 					type: "item"
 				}
 				{
 					id: "7A3906B957D694B0"
-					item: "ars_nouveau:wilden_wing"
+					item: { count: 1, id: "ars_nouveau:wilden_wing" }
 					type: "item"
 				}
 			]
@@ -2572,7 +2362,6 @@
 				"7853CBE3315A3799"
 				"053A9019F048C5E6"
 				"6B01FD5B856190D0"
-				"66945CD7121E8D6B"
 				"2E7B4F86B210B118"
 				"3820281E1408539E"
 			]
@@ -2586,7 +2375,7 @@
 			tasks: [{
 				count: 5L
 				id: "769BA204301CE4DD"
-				item: "ars_elemental:mark_of_mastery"
+				item: { count: 1, id: "ars_elemental:mark_of_mastery" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -2594,7 +2383,6 @@
 		}
 		{
 			dependencies: ["0DEE1EAE195A6D92"]
-			description: [" В нем можно хранить &l&dИсток&r."]
 			id: "33EBC06722DD2077"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2604,7 +2392,7 @@
 			}]
 			tasks: [{
 				id: "7BDEDFDCC85CDDFB"
-				item: "ars_nouveau:source_jar"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -2612,10 +2400,9 @@
 		}
 		{
 			id: "378F86FFCC2A3932"
-			subtitle: "Документация Ars Nouveau"
 			tasks: [{
 				id: "5A1370BBFF1412E1"
-				item: "ars_nouveau:worn_notebook"
+				item: { count: 1, id: "ars_nouveau:worn_notebook" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -2623,7 +2410,6 @@
 		}
 		{
 			dependencies: ["03F7CAC2ED33A645"]
-			description: [" Инструмент для настройки Реле источника и автоматизации существ."]
 			id: "43412BB4DC6EC1DF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2633,11 +2419,7 @@
 			}]
 			tasks: [{
 				id: "700542C1D3B4ECD4"
-				item: {
-					Count: 1b
-					id: "ars_nouveau:dominion_wand"
-					tag: { }
-				}
+				item: { count: 1, id: "ars_nouveau:dominion_wand" }
 				type: "item"
 			}]
 			x: 18.0d
@@ -2654,7 +2436,7 @@
 			}]
 			tasks: [{
 				id: "493E196575409069"
-				item: "ars_elemental:lesser_fire_focus"
+				item: { count: 1, id: "ars_elemental:lesser_fire_focus" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -2671,14 +2453,14 @@
 			}]
 			tasks: [{
 				id: "020A05E8F53BEE81"
-				item: "ars_elemental:fire_focus"
+				item: { count: 1, id: "ars_elemental:fire_focus" }
 				type: "item"
 			}]
 			x: 10.0d
 			y: -3.0d
 		}
 		{
-			dependencies: ["6547200E7CA5E7C5"]
+			dependencies: ["1942EB13C94BB458"]
 			id: "6597962650E25036"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -2688,7 +2470,7 @@
 			}]
 			tasks: [{
 				id: "0BBAB9BD5D1A751F"
-				item: "ars_elemental:necrotic_focus"
+				item: { count: 1, id: "ars_elemental:necrotic_focus" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -2705,7 +2487,7 @@
 			}]
 			tasks: [{
 				id: "46D6942D2B0651C7"
-				item: "ars_elemental:lesser_water_focus"
+				item: { count: 1, id: "ars_elemental:lesser_water_focus" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -2722,7 +2504,7 @@
 			}]
 			tasks: [{
 				id: "15CFB0237C81BD7E"
-				item: "ars_elemental:lesser_earth_focus"
+				item: { count: 1, id: "ars_elemental:lesser_earth_focus" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -2739,7 +2521,7 @@
 			}]
 			tasks: [{
 				id: "47FFF5C2668D3F9A"
-				item: "ars_elemental:earth_focus"
+				item: { count: 1, id: "ars_elemental:earth_focus" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -2756,7 +2538,7 @@
 			}]
 			tasks: [{
 				id: "5B117AE4302611D3"
-				item: "ars_elemental:water_focus"
+				item: { count: 1, id: "ars_elemental:water_focus" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -2773,7 +2555,7 @@
 			}]
 			tasks: [{
 				id: "63EE99B64F8BF6FC"
-				item: "ars_elemental:lesser_air_focus"
+				item: { count: 1, id: "ars_elemental:lesser_air_focus" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -2790,7 +2572,7 @@
 			}]
 			tasks: [{
 				id: "4A794D7D252592A3"
-				item: "ars_elemental:air_focus"
+				item: { count: 1, id: "ars_elemental:air_focus" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -2807,7 +2589,7 @@
 			}]
 			tasks: [{
 				id: "1CF0E4784401889D"
-				item: "ars_nouveau:ring_of_potential"
+				item: { count: 1, id: "ars_nouveau:ring_of_potential" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -2827,7 +2609,7 @@
 			}]
 			tasks: [{
 				id: "7D25B296CB10C308"
-				item: "ars_elemental:base_bangle"
+				item: { count: 1, id: "ars_elemental:base_bangle" }
 				type: "item"
 			}]
 			x: 17.0d
@@ -2847,7 +2629,7 @@
 			}]
 			tasks: [{
 				id: "000A9392027CA400"
-				item: "ars_elemental:fire_bangle"
+				item: { count: 1, id: "ars_elemental:fire_bangle" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -2867,7 +2649,7 @@
 			}]
 			tasks: [{
 				id: "6359022C6F272B58"
-				item: "ars_elemental:water_bangle"
+				item: { count: 1, id: "ars_elemental:water_bangle" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -2887,7 +2669,7 @@
 			}]
 			tasks: [{
 				id: "7D6D7A78958D91AF"
-				item: "ars_elemental:earth_bangle"
+				item: { count: 1, id: "ars_elemental:earth_bangle" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -2907,7 +2689,7 @@
 			}]
 			tasks: [{
 				id: "74DF7A754EC55B7E"
-				item: "ars_elemental:air_bangle"
+				item: { count: 1, id: "ars_elemental:air_bangle" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -2924,7 +2706,7 @@
 			}]
 			tasks: [{
 				id: "2BA1CBE2A688DEBA"
-				item: "ars_nouveau:blank_thread"
+				item: { count: 1, id: "ars_nouveau:blank_thread" }
 				type: "item"
 			}]
 			x: 23.5d
@@ -2941,7 +2723,7 @@
 			}]
 			tasks: [{
 				id: "4A7720AF3A58D0BB"
-				item: "ars_nouveau:thread_magic_capacity"
+				item: { count: 1, id: "ars_nouveau:thread_magic_capacity" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -2958,7 +2740,7 @@
 			}]
 			tasks: [{
 				id: "236928F4E149F788"
-				item: "ars_nouveau:thread_warding"
+				item: { count: 1, id: "ars_nouveau:thread_warding" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -2975,7 +2757,7 @@
 			}]
 			tasks: [{
 				id: "199C84092D034166"
-				item: "ars_nouveau:thread_feather"
+				item: { count: 1, id: "ars_nouveau:thread_feather" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -2992,7 +2774,7 @@
 			}]
 			tasks: [{
 				id: "54C21E8C1008D037"
-				item: "ars_nouveau:thread_undying"
+				item: { count: 1, id: "ars_nouveau:thread_undying" }
 				type: "item"
 			}]
 			x: 23.0d
@@ -3009,7 +2791,7 @@
 			}]
 			tasks: [{
 				id: "26513737CE373844"
-				item: "ars_nouveau:thread_spellpower"
+				item: { count: 1, id: "ars_nouveau:thread_spellpower" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -3026,7 +2808,7 @@
 			}]
 			tasks: [{
 				id: "0E8676FFA22D8CB3"
-				item: "ars_nouveau:thread_drygmy"
+				item: { count: 1, id: "ars_nouveau:thread_drygmy" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -3043,7 +2825,7 @@
 			}]
 			tasks: [{
 				id: "3CDC11DF3B9C3DC8"
-				item: "ars_nouveau:thread_whirlisprig"
+				item: { count: 1, id: "ars_nouveau:thread_whirlisprig" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -3060,7 +2842,7 @@
 			}]
 			tasks: [{
 				id: "333E4E498F57CB6C"
-				item: "ars_nouveau:thread_heights"
+				item: { count: 1, id: "ars_nouveau:thread_heights" }
 				type: "item"
 			}]
 			x: 25.0d
@@ -3077,7 +2859,7 @@
 			}]
 			tasks: [{
 				id: "19F2D6F4842A3549"
-				item: "ars_nouveau:thread_depths"
+				item: { count: 1, id: "ars_nouveau:thread_depths" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -3094,7 +2876,7 @@
 			}]
 			tasks: [{
 				id: "66505A3E1D7AF099"
-				item: "ars_elemental:thread_summon"
+				item: { count: 1, id: "ars_elemental:thread_summon" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -3111,7 +2893,7 @@
 			}]
 			tasks: [{
 				id: "0DF122DD38EA25B6"
-				item: "ars_elemental:thread_shock"
+				item: { count: 1, id: "ars_elemental:thread_shock" }
 				type: "item"
 			}]
 			x: 21.0d
@@ -3128,7 +2910,7 @@
 			}]
 			tasks: [{
 				id: "2EC498679F696448"
-				item: "ars_elemental:thread_spore"
+				item: { count: 1, id: "ars_elemental:thread_spore" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -3145,7 +2927,7 @@
 			}]
 			tasks: [{
 				id: "470F53073330DAF0"
-				item: "ars_nouveau:thread_kindling"
+				item: { count: 1, id: "ars_nouveau:thread_kindling" }
 				type: "item"
 			}]
 			x: 22.0d
@@ -3162,7 +2944,7 @@
 			}]
 			tasks: [{
 				id: "795933A4AAA083F7"
-				item: "ars_nouveau:thread_gliding"
+				item: { count: 1, id: "ars_nouveau:thread_gliding" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -3179,7 +2961,7 @@
 			}]
 			tasks: [{
 				id: "37E0638C21B85B52"
-				item: "ars_nouveau:thread_chilling"
+				item: { count: 1, id: "ars_nouveau:thread_chilling" }
 				type: "item"
 			}]
 			x: 23.0d
@@ -3196,7 +2978,7 @@
 			}]
 			tasks: [{
 				id: "61D0D012E9431D8C"
-				item: "ars_nouveau:thread_starbuncle"
+				item: { count: 1, id: "ars_nouveau:thread_starbuncle" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -3213,7 +2995,7 @@
 			}]
 			tasks: [{
 				id: "6D8C3056F1B823D9"
-				item: "ars_nouveau:thread_life_drain"
+				item: { count: 1, id: "ars_nouveau:thread_life_drain" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -3230,7 +3012,7 @@
 			}]
 			tasks: [{
 				id: "5DAF58145D94901E"
-				item: "ars_nouveau:thread_repairing"
+				item: { count: 1, id: "ars_nouveau:thread_repairing" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -3247,7 +3029,7 @@
 			}]
 			tasks: [{
 				id: "1ECD9C9D46E954A1"
-				item: "ars_nouveau:thread_wixie"
+				item: { count: 1, id: "ars_nouveau:thread_wixie" }
 				type: "item"
 			}]
 			x: 25.0d
@@ -3255,11 +3037,10 @@
 		}
 		{
 			dependencies: ["554B1DBF56D1E32F"]
-			description: [" С помощью этого стола можно применять нити в магические доспехи."]
 			id: "2C43FBF6C4D6F25C"
 			tasks: [{
 				id: "4276EB0AE430A14B"
-				item: "ars_nouveau:alteration_table"
+				item: { count: 1, id: "ars_nouveau:alteration_table" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -3270,12 +3051,457 @@
 			id: "554B1DBF56D1E32F"
 			tasks: [{
 				id: "31A949DB32D2606B"
-				item: "ars_nouveau:blaze_fiber"
+				item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
 				type: "item"
 			}]
 			x: 19.5d
 			y: -1.5d
 		}
+		{
+			dependencies: ["1942EB13C94BB458"]
+			hide_dependency_lines: true
+			id: "46B850E76DB59ADA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56ABAB2DD883FABD"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26684F3CCF67637F"
+				item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["46B850E76DB59ADA"]
+			id: "409F3B424AEBAB17"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71482A5D1772DE5F"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5ADCB7EC71484928"
+				item: { count: 1, id: "ars_nouveau:drygmy_charm" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["409F3B424AEBAB17"]
+			id: "210ED3BBF02269A7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D9CC8038E4760C2"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CA600D567D3976E"
+				item: { count: 1, id: "ars_nouveau:whirlisprig_charm" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["210ED3BBF02269A7"]
+			id: "44A4EBD2066FDDCC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C2E21C56B942B4A"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BB0EBC1655D5C16"
+				item: { count: 1, id: "ars_nouveau:wixie_charm" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["44A4EBD2066FDDCC"]
+			id: "3ADB3DB25DDFB393"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13902C1E3DC5D57F"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "091916A314900387"
+				item: { count: 1, id: "ars_nouveau:amethyst_golem_charm" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3ADB3DB25DDFB393"]
+			id: "2332C2DBDE403DA1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "092DC75C0A24EFEC"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62EDC9F94F6A3D45"
+				item: { count: 1, id: "ars_nouveau:bookwyrm_charm" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["33EBC06722DD2077"]
+			hide_dependency_lines: true
+			id: "3719A43DAE423296"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73CDCA0891BD1C58"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "45BEB936F03508B1"
+				item: { count: 1, id: "ars_nouveau:relay" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3719A43DAE423296"]
+			id: "0987AF035FDF1A13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59E48F2E6A5FDA24"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "706F4E7288115D5E"
+					item: { count: 1, id: "ars_nouveau:relay_splitter" }
+					type: "item"
+				}
+				{
+					id: "47BA09F2BFD9829D"
+					item: { count: 1, id: "ars_nouveau:relay_collector" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3719A43DAE423296"]
+			id: "4656B73C3B983B4C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32CF3682AC086BBA"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2A92981B139BB533"
+				item: { count: 1, id: "ars_nouveau:spell_turret" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4656B73C3B983B4C"]
+			id: "14600C90845B3407"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "232B1B83832BF3DA"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "08D328D324BED781"
+					item: { count: 1, id: "ars_nouveau:timer_spell_turret" }
+					type: "item"
+				}
+				{
+					id: "7F15AF5BF758B091"
+					item: { count: 1, id: "ars_nouveau:rotating_spell_turret" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3719A43DAE423296"]
+			hide_dependency_lines: true
+			id: "33AA5AA94FD612FC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5236A19AB936BADD"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "53C6BCDE8632B7FC"
+					item: { count: 1, id: "ars_nouveau:potion_jar" }
+					type: "item"
+				}
+				{
+					id: "6B694FD1D09A5CC5"
+					item: { count: 1, id: "ars_nouveau:potion_melder" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3B16BDE5DD0B5503"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ars_nouveau:ritual_sunrise"
+			}
+			id: "26CB6F6DE693F3AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "127A6183352D1CDC"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "524AB60BA44C85A2"
+					item: { count: 1, id: "ars_nouveau:ritual_sunrise" }
+					type: "item"
+				}
+				{
+					id: "396B76C70D7A82E8"
+					item: { count: 1, id: "ars_nouveau:ritual_moonfall" }
+					type: "item"
+				}
+				{
+					id: "0BC51DF2A11D673A"
+					item: { count: 1, id: "ars_nouveau:ritual_cloudshaping" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["26CB6F6DE693F3AD"]
+			id: "0125A0B6342EB2BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F31C7E98604145C"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7946ED667AB1888D"
+				item: { count: 1, id: "ars_nouveau:ritual_flight" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["26CB6F6DE693F3AD"]
+			id: "1AB7A9DD31FEF733"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30CECD8CBFF4DC8A"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "6EB5A8DABAA1D7AB"
+					item: { count: 1, id: "ars_nouveau:ritual_scrying" }
+					type: "item"
+				}
+				{
+					id: "17ED00D323E663FB"
+					item: { count: 1, id: "ars_nouveau:scryers_crystal" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6F4DF6A9ADCCE602"]
+			hide_dependency_lines: true
+			id: "0563DA4D947BDB56"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68FB1CCC864150BA"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2348C7074CF903BE"
+				item: { count: 1, id: "ars_nouveau:ritual_warping" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["26CB6F6DE693F3AD"]
+			hide_dependency_lines: true
+			id: "37DEBC588D68A24F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22A29199AFAB5F00"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "633C226E79ACFF4E"
+					item: { count: 1, id: "ars_nouveau:ritual_containment" }
+					type: "item"
+				}
+				{
+					id: "647AC3DCC5E2D623"
+					item: { count: 1, id: "ars_nouveau:ritual_disintegration" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["26CB6F6DE693F3AD"]
+			hide_dependency_lines: true
+			id: "1B761DD95EDC593A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65BE7BEFF5C2E4EB"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "630758C304AE49D0"
+				item: { count: 1, id: "ars_nouveau:ritual_awakening" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["736AA05BA29C5010"]
+			hide_dependency_lines: true
+			id: "6E97C1D6F8593372"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49D4A00898307696"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77883443C3D71F7F"
+				item: { count: 1, id: "ars_elemental:fire_caster_tome" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6E97C1D6F8593372"]
+			id: "2F2822CCD96F1666"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D202B990175175E"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "259C1A832EDFFCD2"
+				item: { count: 1, id: "ars_elemental:spell_mirror" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6E97C1D6F8593372"]
+			id: "6643BB6CB0135739"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "406A39275287D096"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2F6F373DE1E5B36E"
+					item: { count: 1, id: "ars_elemental:advanced_prism" }
+					type: "item"
+				}
+				{
+					id: "33134E565FCE990D"
+					item: { count: 1, id: "ars_elemental:homing_prism_lens" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6E97C1D6F8593372"]
+			id: "7FD05DF170582242"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "275A64D5D5929865"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5EF623D777CBC2FE"
+				item: { count: 1, id: "ars_elemental:everfull_urn" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6E97C1D6F8593372"]
+			id: "1E1B559FCDAC0FD3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4575A3618DD89A93"
+				table_id: 3890329570033458412L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4A7DC1B194108D6D"
+					item: { count: 1, id: "ars_elemental:siren_charm" }
+					type: "item"
+				}
+				{
+					id: "62963555E8F29E52"
+					item: { count: 1, id: "ars_elemental:flashjack_charm" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: 8.0d
+		}
 	]
-	title: "&n&#FF00F8A&#F914D6r&#F228B5s &#E55071N&#DF644Fo&#D8782Eu&#D28C0Cv&#D28C0Ce&#D28C0Ca&#D28C0Cu"
 }

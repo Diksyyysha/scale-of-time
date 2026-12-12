@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PAP", "CXC", "PAP"],
+  "key": {
+    "P": { "item": "sot_solar:solar_panel_1" },
+    "A": { "item": "mekanism:alloy_reinforced" },
+    "C": { "item": "mekanism:advanced_control_circuit" },
+    "X": { "item": "mekanism:ingot_refined_glowstone" }
+  },
+  "result": { "id": "sot_solar:solar_panel_2", "count": 1 }
+}

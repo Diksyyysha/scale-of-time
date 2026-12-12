@@ -3,70 +3,836 @@
 	default_quest_shape: ""
 	filename: "mekanism_3"
 	group: "54209D604C333018"
-	icon: "mekanismgenerators:fission_reactor_casing"
+	icon: {
+		id: "mekanismgenerators:fusion_reactor_controller"
+	}
 	id: "491E207C4858ECFF"
-	images: [{
-		alpha: 155
-		click: ""
-		corner: false
-		dev: false
-		height: 4.0d
-		hover: [ ]
-		image: "mekanism:item/pellet_polonium"
-		rotation: 0.0d
-		width: 4.0d
-		x: 0.0d
-		y: 0.0d
-	}]
-	order_index: 2
+	images: [ ]
+	order_index: 1
 	quest_links: [ ]
-	quests: [{
-		description: [
-			" На первой фотографии показано как выглядит сама структура. А на второй фотографии как выглядит внутри."
-			""
-			"{image:ftbquests:textures/item/reactor.png width:190 height:100 align:1}"
-			"{image:ftbquests:textures/item/reactor2.png width:190 height:100 align:1}"
-			""
-			"&a В дальнейшем можно увеличить в длину, ширину и в высоту."
-			""
-			"&a В один из четырех портов мы вводим воду для того, чтобы остужать реактор. В другой мы вводим ядерное топливо, а из других извлекаем ядерные отходы и пар. Для того, чтобы поменять режим порта ввод/вывод кликаем &4конфигуратором &aSHIFT+ПКМ."
-		]
-		id: "61A04C6152C6D909"
-		rewards: [{
-			exclude_from_claim_all: true
-			id: "10A46FF8774F862D"
-			table_id: 573058633436694511L
-			type: "random"
-		}]
-		size: 2.0d
-		subtitle: "Мультиблочная структура."
-		tasks: [
-			{
-				count: 32L
-				id: "2D92F4AF2DD57540"
-				item: "mekanismgenerators:fission_reactor_casing"
-				type: "item"
+	quests: [
+		{
+			icon: {
+				id: "mekanismgenerators:advanced_solar_generator"
 			}
-			{
-				count: 2L
-				id: "1836FE346C4F9681"
-				item: "mekanismgenerators:fission_reactor_port"
+			id: "470D682564BFFB49"
+			rewards: [{
+				id: "2E2FBD6E8EFC4C0D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5EC8F904F684024B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["470D682564BFFB49"]
+			id: "05DFF1484CF89FB6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CF3AAB216B57D72"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2EFC03732F192606"
+				item: { count: 1, id: "mekanismgenerators:solar_generator" }
 				type: "item"
-			}
-			{
-				id: "635111480FE417FE"
-				item: "mekanismgenerators:fission_fuel_assembly"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["05DFF1484CF89FB6"]
+			id: "29F13368F94BB67A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F2CF21BCCE95643"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "30297E7BF030B52D"
+				item: { count: 1, id: "mekanismgenerators:advanced_solar_generator" }
 				type: "item"
-			}
-			{
-				id: "1878CD682DD2CD4C"
-				item: "mekanismgenerators:control_rod_assembly"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["29F13368F94BB67A"]
+			id: "3F271069D72A9549"
+			rewards: [
+				{
+					id: "4ADA839C9A5353AD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53C6237E90A8B206"
+					table_id: 573058633436694511L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "16307D4C7A16D64B"
+				item: { count: 1, id: "sot_solar:solar_panel_1" }
 				type: "item"
-			}
-		]
-		title: "Ядерный реактор"
-		x: 0.0d
-		y: 0.0d
-	}]
-	title: "&b&nMekanism: Ядерный реактор"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3F271069D72A9549"]
+			id: "1786EF2872EA3EB9"
+			rewards: [
+				{
+					id: "16D66339DA9A8BB6"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2BC8D20F49419625"
+					table_id: 573058633436694511L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [{
+				id: "22795CBC1F2DB882"
+				item: { count: 1, id: "sot_solar:solar_panel_2" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1786EF2872EA3EB9"]
+			id: "2151AA96DDDA7C21"
+			rewards: [
+				{
+					id: "65724D387AC00664"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40EF199F1238A4DD"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1B35A55955C61CC8"
+				item: { count: 1, id: "sot_solar:solar_panel_3" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2151AA96DDDA7C21"
+				"6AA17A278DE1B092"
+			]
+			hide_dependency_lines: true
+			id: "5E1785379695F168"
+			rewards: [
+				{
+					id: "62BAB4BE83B9EFDB"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34C7C6602BB0A91A"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			size: 1.75d
+			tasks: [{
+				id: "029EE74506F3D7A5"
+				item: { count: 1, id: "sot_solar:solar_panel_4" }
+				type: "item"
+			}]
+			x: 10.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["470D682564BFFB49"]
+			id: "2FBC99915D223571"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37E8A6D474C4F2F4"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FDAF84505F63F02"
+				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["470D682564BFFB49"]
+			id: "70689EC967643A64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2AB6A4A00F7B4689"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50ABB469D267D812"
+				item: { count: 1, id: "mekanismgenerators:bio_generator" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["470D682564BFFB49"]
+			id: "568CBD98BC32FFD0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E9655D285FF3726"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "059F5CC966A8A99E"
+				item: { count: 1, id: "mekanism:advanced_energy_cube" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["568CBD98BC32FFD0"]
+			id: "38F72906007FF0FB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C417C3C71C06B68"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "76CCA67A905E3EBF"
+				item: { count: 1, id: "mekanism:elite_energy_cube" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38F72906007FF0FB"]
+			id: "345A3CD668280C43"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62753341ADE35592"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A03BA04646B1CEC"
+				item: { count: 1, id: "mekanism:ultimate_energy_cube" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["345A3CD668280C43"]
+			id: "38A2D5ECA2F16778"
+			rewards: [
+				{
+					id: "75A7C64DE9EAB7EE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24CF5326299BC644"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					count: 16L
+					id: "044DAEA4514619D7"
+					item: { count: 1, id: "mekanism:induction_casing" }
+					type: "item"
+				}
+				{
+					id: "3A8C86A9480A819F"
+					item: { count: 1, id: "mekanism:induction_port" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38A2D5ECA2F16778"]
+			id: "2E9FE710564396F0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60EFB710CC13CF82"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "37660E34633DBF00"
+					item: { count: 1, id: "mekanism:basic_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "063CEF40F3C8AAC7"
+					item: { count: 1, id: "mekanism:basic_induction_provider" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9FE710564396F0"]
+			id: "78AAF3393C458944"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "795F8061443C404D"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "33DFE1906F6CBE69"
+					item: { count: 1, id: "mekanism:advanced_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "59B21E7878938A12"
+					item: { count: 1, id: "mekanism:advanced_induction_provider" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78AAF3393C458944"]
+			id: "4E0D16E8DD7A2153"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31B47EBB78779678"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "529057AF39991A97"
+					item: { count: 1, id: "mekanism:elite_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "04E3E999ABA56C90"
+					item: { count: 1, id: "mekanism:elite_induction_provider" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0D16E8DD7A2153"]
+			id: "6620219E857050E6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04B1C01242583AF8"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7758563C4B1D3E09"
+					item: { count: 1, id: "mekanism:ultimate_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "73A8FC30FDA398A9"
+					item: { count: 1, id: "mekanism:ultimate_induction_provider" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["470D682564BFFB49"]
+			id: "20E62D97CDBAA574"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DDCB4F3CE04380B"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C2B479FC120051B"
+				item: { count: 1, id: "mekanism:advanced_universal_cable" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["20E62D97CDBAA574"]
+			id: "6A91F91DF52DC37A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C4135D9FC575D86"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0638D8DB0C98B45E"
+				item: { count: 1, id: "mekanism:elite_universal_cable" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6A91F91DF52DC37A"]
+			id: "4BC813E494DCCB0A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "38B61FB4CD67FACA"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "437CD052F80373A0"
+				item: { count: 1, id: "mekanism:ultimate_universal_cable" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["470D682564BFFB49"]
+			id: "394B53CFFB413F8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45E9182113648272"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "0CBF404B481D66D4"
+					item: { count: 1, id: "mekanism:thermal_evaporation_controller" }
+					type: "item"
+				}
+				{
+					id: "5898574656A72524"
+					item: { count: 1, id: "mekanism:thermal_evaporation_valve" }
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "5A2DA4DE36E319FD"
+					item: { count: 1, id: "mekanism:thermal_evaporation_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["394B53CFFB413F8C"]
+			id: "7885D9657F025015"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20C78CC293FC575E"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "78E72F57B00899A9"
+					item: { count: 1, id: "mekanism:yellow_cake_uranium" }
+					type: "item"
+				}
+				{
+					id: "4D4BC06DA9C74BF2"
+					item: { count: 1, id: "mekanism:isotopic_centrifuge" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7885D9657F025015"]
+			id: "5D14611B6286E4B3"
+			rewards: [
+				{
+					id: "67D20D839FEA4301"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C134FA781637C71"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 32L
+					id: "35150E512A4AF1DF"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7FB0A929FAAE5458"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }
+					type: "item"
+				}
+				{
+					id: "464F08B28222D853"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					id: "3C0A7FF23760F99B"
+					item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }
+					type: "item"
+				}
+				{
+					id: "5744C2F311828442"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5D14611B6286E4B3"]
+			id: "52B461D9E8BDA2C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "705471BA8341F2F7"
+				table_id: 573058633436694511L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B9269235FA82116"
+				item: { count: 1, id: "mekanism:radioactive_waste_barrel" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["52B461D9E8BDA2C0"]
+			id: "6AA17A278DE1B092"
+			rewards: [
+				{
+					id: "0FA1DD1A5C0D7062"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4280F62D3F59B8F6"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2DF16ACF1677DB6B"
+					item: { count: 1, id: "mekanism:solar_neutron_activator" }
+					type: "item"
+				}
+				{
+					id: "4B9DBA152A58BAA3"
+					item: { count: 1, id: "mekanism:pellet_polonium" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["52B461D9E8BDA2C0"]
+			id: "084221441C64F0B9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FD7907C82D0078E"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [{
+				id: "495FB18A612B888C"
+				item: { count: 1, id: "mekanism:pellet_plutonium" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D14611B6286E4B3"]
+			id: "47F946DF2D85CCD9"
+			rewards: [
+				{
+					id: "0A640216F6CD26C6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3039E45A0F4CBA71"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 40L
+					id: "49A3F0DDB49F214C"
+					item: { count: 1, id: "mekanismgenerators:turbine_casing" }
+					type: "item"
+				}
+				{
+					id: "202E2C4886D7769F"
+					item: { count: 1, id: "mekanismgenerators:turbine_valve" }
+					type: "item"
+				}
+				{
+					id: "3CA17BED61D85EAC"
+					item: { count: 1, id: "mekanismgenerators:turbine_vent" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "050DD98482EEF03A"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3EAD0AF5474FBA06"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					id: "2173C5417857B10C"
+					item: { count: 1, id: "mekanismgenerators:rotational_complex" }
+					type: "item"
+				}
+				{
+					id: "73E3573F3F7A287F"
+					item: { components: { "ftbquests:missing_item": "mekanismgenerators:pressure_disperser" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "7F25713C3C316769"
+					item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["47F946DF2D85CCD9"]
+			id: "3C4EDE61F9C17443"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FA5586B5A5CE3F7"
+				table_id: 2806461768677942413L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 24L
+					id: "503953BF425FD814"
+					item: { count: 1, id: "mekanism:boiler_casing" }
+					type: "item"
+				}
+				{
+					id: "5AE5CBF7E1E72DD1"
+					item: { count: 1, id: "mekanism:boiler_valve" }
+					type: "item"
+				}
+				{
+					id: "76E484573D150A6D"
+					item: { count: 1, id: "mekanism:superheating_element" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"084221441C64F0B9"
+				"47F946DF2D85CCD9"
+			]
+			id: "605E5E6E6E250AA7"
+			rewards: [
+				{
+					id: "538919B81DEBD0A2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51EE1963FA430298"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6E5D5607BE472306"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "0EE6616C52D5D4CF"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_frame" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7BBE613A4E376DDB"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_port" }
+					type: "item"
+				}
+				{
+					id: "3377F2C85F7D09F9"
+					item: { count: 1, id: "mekanism:laser" }
+					type: "item"
+				}
+				{
+					id: "4E196828F70AFF64"
+					item: { count: 1, id: "mekanism:laser_amplifier" }
+					type: "item"
+				}
+				{
+					id: "41AED01183262A90"
+					item: { count: 1, id: "mekanismgenerators:hohlraum" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6AA17A278DE1B092"]
+			id: "4BD46E265B6B6611"
+			rewards: [
+				{
+					id: "4CBAD5DDEB895948"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79350A790B054362"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 40L
+					id: "7FC511249E9D4B0F"
+					item: { count: 1, id: "mekanism:sps_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "518527885CABA4BE"
+					item: { count: 1, id: "mekanism:sps_port" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "05DE08128C033469"
+					item: { count: 1, id: "mekanism:supercharged_coil" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4BD46E265B6B6611"]
+			id: "7D876F3D73790A2B"
+			rewards: [
+				{
+					id: "4198A81C873BAB4D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0941626CE6D9C8C3"
+					table_id: 2806461768677942413L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "186D7E43CC9808DD"
+				item: { count: 1, id: "mekanism:pellet_antimatter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7D876F3D73790A2B"]
+			id: "6AAEE53D941822BF"
+			rewards: [{
+				id: "6D376659C33D2528"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "3A621382EC612F9A"
+				item: { count: 1, id: "mekanism:antiprotonic_nucleosynthesizer" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.5d
+		}
+	]
 }
