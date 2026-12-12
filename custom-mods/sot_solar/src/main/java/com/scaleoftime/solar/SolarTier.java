@@ -3,10 +3,10 @@ package com.scaleoftime.solar;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 public enum SolarTier {
-    ONE(1, 128, 0.0),
-    TWO(2, 512, 0.0),
-    THREE(3, 2048, 0.15),
-    FOUR(4, 8192, 0.40);
+    ONE(1, 512, 0.0),
+    TWO(2, 2048, 0.0),
+    THREE(3, 8192, 0.15),
+    FOUR(4, 32768, 0.40);
 
     public final int level;
     final int defaultGeneration;
