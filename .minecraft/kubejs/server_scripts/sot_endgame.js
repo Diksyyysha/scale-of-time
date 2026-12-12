@@ -358,18 +358,20 @@ BlockEvents.rightClicked('kubejs:altar_heart', event => {
     if (event.item.isEmpty()) player.setStatusMessage('§5Сердце Алтаря ждёт Весы Времени')
     return
   }
-  event.cancel()
-  if (ritualBusy[key]) return
+  // event.cancel() в KubeJS 7 сразу прерывает обработчик, поэтому вызываем его последним
+  if (ritualBusy[key]) { event.cancel(); return }
 
   let res = checkAltar(block)
   if (!res.ok) {
     player.tell('§cАлтарь Равновесия не завершён. Не хватает блоков: §f' + res.missing.length)
     res.missing.slice(0, 5).forEach(m => player.tell(' §7' + m.x + ' ' + m.y + ' ' + m.z + ' §e' + Item.of(m.need).hoverName.string))
     player.tell('§7Схема есть в книге «Хроники Хрономанта», её можно показать голограммой.')
+    event.cancel()
     return
   }
 
   event.item.shrink(1)
   startRitual(event.server, block, player.username)
+  event.cancel()
 })
 
