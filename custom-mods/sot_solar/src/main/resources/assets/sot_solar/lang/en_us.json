@@ -1,0 +1,12 @@
+{
+  "itemGroup.sot_solar": "Scale of Time: Solar Panels",
+  "block.sot_solar.solar_panel_1": "Solar Panel (Level 1)",
+  "block.sot_solar.solar_panel_2": "Solar Panel (Level 2)",
+  "block.sot_solar.solar_panel_3": "Solar Panel (Level 3)",
+  "block.sot_solar.solar_panel_4": "Solar Panel (Level 4)",
+  "tooltip.sot_solar.generation": "Generation: %s FE/t in the sun",
+  "tooltip.sot_solar.night": "At night: %s FE/t",
+  "tooltip.sot_solar.day_only": "Does not work at night",
+  "tooltip.sot_solar.capacity": "Buffer: %s FE",
+  "message.sot_solar.status": "Energy: %s / %s FE | Generating: %s FE/t"
+}

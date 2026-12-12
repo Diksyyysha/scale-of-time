@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PAP", "CXC", "PAP"],
+  "key": {
+    "P": { "item": "sot_solar:solar_panel_2" },
+    "A": { "item": "mekanism:alloy_atomic" },
+    "C": { "item": "mekanism:elite_control_circuit" },
+    "X": { "item": "mekanism:ingot_refined_obsidian" }
+  },
+  "result": { "id": "sot_solar:solar_panel_3", "count": 1 }
+}

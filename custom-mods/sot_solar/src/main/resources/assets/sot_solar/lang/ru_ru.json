@@ -1,0 +1,12 @@
+{
+  "itemGroup.sot_solar": "Scale of Time: Солнечные панели",
+  "block.sot_solar.solar_panel_1": "Солнечная панель (Уровень 1)",
+  "block.sot_solar.solar_panel_2": "Солнечная панель (Уровень 2)",
+  "block.sot_solar.solar_panel_3": "Солнечная панель (Уровень 3)",
+  "block.sot_solar.solar_panel_4": "Солнечная панель (Уровень 4)",
+  "tooltip.sot_solar.generation": "Выработка: %s FE/т на солнце",
+  "tooltip.sot_solar.night": "Ночью: %s FE/т",
+  "tooltip.sot_solar.day_only": "Ночью не работает",
+  "tooltip.sot_solar.capacity": "Буфер: %s FE",
+  "message.sot_solar.status": "Энергия: %s / %s FE | Выработка: %s FE/т"
+}
