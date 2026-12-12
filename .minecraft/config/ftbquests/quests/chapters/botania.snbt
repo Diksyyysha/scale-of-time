@@ -90,7 +90,7 @@
 	quests: [
 		{
 			icon: {
-				id: "rftoolsbase:manual"
+				id: "botania:lexica_botania"
 			}
 			id: "3B59A583494E7FD9"
 			tasks: [{
@@ -232,7 +232,7 @@
 		{
 			dependencies: ["66CD3ED3E3E73CB7"]
 			icon: {
-				id: "rftoolsbase:manual"
+				id: "botania:lexica_botania"
 			}
 			id: "00B8C79C4553F433"
 			tasks: [{

@@ -398,11 +398,29 @@
 				id: "kubejs:scale_of_time"
 			}
 			id: "080232FE1C2B809B"
-			rewards: [{
-				id: "2E0476E66D863923"
-				type: "xp"
-				xp: 5
-			}]
+			rewards: [
+				{
+					id: "7C651A17A82583AD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "50C0E4B54D3D8BC0"
+					item: {
+						count: 1
+						id: "botania:lexica_botania"
+					}
+					type: "item"
+				}
+				{
+					id: "31D0F9149D07D306"
+					item: {
+						count: 1
+						id: "ars_nouveau:worn_notebook"
+					}
+					type: "item"
+				}
+			]
 			shape: "octagon"
 			size: 2.5d
 			tasks: [{
@@ -418,14 +436,12 @@
 				id: "kubejs:scale_of_time_1"
 			}
 			id: "1D6D7DCAF5943B14"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "/title @p title {\"text\":\"Вперед к новым приключениям!!!\",\"color\":\"blue\"}"
-					id: "2FE485454A888320"
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "/title @p title {\"text\":\"Вперед к новым приключениям!!!\",\"color\":\"blue\"}"
+				id: "2FE485454A888320"
+				type: "command"
+			}]
 			shape: "octagon"
 			size: 3.0d
 			tasks: [{

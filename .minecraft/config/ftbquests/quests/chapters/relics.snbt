@@ -1,0 +1,1075 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "relics"
+	group: "3A6C1D2E9B7F4A10"
+	icon: {
+		components: {
+			"relics:data": {
+				abilities: {
+					abilities: {
+						teleport: {
+							extender: {
+								cooldown: 0
+								cooldownCap: 0
+								ticking: 0b
+							}
+							lock: {
+								breaks: 5
+							}
+							points: 0
+							research: {
+								links: { }
+								researched: 0b
+							}
+							stats: {
+								cooldown: {
+									initialValue: 101.91463d
+								}
+								distance: {
+									initialValue: 870.67763d
+								}
+							}
+						}
+					}
+				}
+				leveling: {
+					experience: 0
+					level: 0
+					luck: 0
+					points: 0
+				}
+			}
+		}
+		id: "relics:magic_mirror"
+	}
+	id: "28D9A74670DB3640"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "relics:researching_table"
+			}
+			id: "3B0A8DF8BD0AFF62"
+			rewards: [{
+				id: "7AC10E1242CE5AB6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "120CB3FFE6826F4E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B0A8DF8BD0AFF62"]
+			id: "7FFA67B9FFF72313"
+			rewards: [
+				{
+					id: "100C4C5BE31E65E3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B51A9F67833B31F"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7DE7654EBD982990"
+				item: { count: 1, id: "relics:researching_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FFA67B9FFF72313"]
+			id: "1E580428FC4775E9"
+			rewards: [
+				{
+					id: "5ACF55AA6FF1416D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37F27157C54F6ED1"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5AEB1CBE7E93D3A3"
+				item: { count: 1, id: "relics:relic_experience_bottle" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FFA67B9FFF72313"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								slots: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										charm: {
+											initialValue: 1.09578d
+										}
+									}
+								}
+								training: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										damage: {
+											initialValue: 1.34087d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:hunter_belt"
+			}
+			id: "4D9D77841C4ADBEB"
+			rewards: [{
+				id: "4F7927866FB93B53"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5A89049CBEF9658E"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "06F492DDB469AA03"
+			rewards: [
+				{
+					id: "24D90D606C4A5863"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28324DAB4E646F07"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6DA40B7DB7A876AF"
+				item: { components: { "relics:data": { abilities: { abilities: { slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 2.18374d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:leather_belt" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "59DD74E80DAC78E3"
+			rewards: [
+				{
+					id: "6AD7BA42D8421842"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B7EE71F5C2F55E3"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7CDD8CD853EBCA8B"
+				item: { components: { "relics:data": { abilities: { abilities: { anchor: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { sinking: { initialValue: 3.49166d }, slowness: { initialValue: 0.46659d } } }, pressure: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.67604d } } }, riptide: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 9.44637d } } }, slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 1.36041d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:drowned_belt" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "67D205B7205A3D32"
+			rewards: [
+				{
+					id: "3B2E32A1D139F172"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72EBF958EA4EE630"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7D71B517D899E973"
+				item: { components: { "relics:data": { abilities: { abilities: { slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 1.23575d } } }, training: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.60395d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:hunter_belt" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "06E9B20143EA0CCB"
+			rewards: [
+				{
+					id: "64770B6ABC6AFB08"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "207D35B672FC7282"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7F0F3A8F1C97558A"
+				item: { components: { "relics:data": { abilities: { abilities: { gills: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.08293d } } }, slipping: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 19.70724d }, speed: { initialValue: 0.00619d } } }, swimming: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 31.1406d }, speed: { initialValue: 0.00726d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:amphibian_boot" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "110712647D099219"
+			rewards: [
+				{
+					id: "446EDA78E0146240"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78E7235265F23569"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "002D5C3CD66927E3"
+				item: { components: { "relics:data": { abilities: { abilities: { walking: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { time: { initialValue: 53.69274d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:aqua_walker" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "15171C517186AB90"
+			rewards: [
+				{
+					id: "15AA0BD893FF27BA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "33EFECD70A98B5DC"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "41947632E953045E"
+				item: { components: { "relics:data": { abilities: { abilities: { heat_resistance: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, pace: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { time: { initialValue: 43.17119d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magma_walker" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "510AAB48A6DF37B5"
+			rewards: [
+				{
+					id: "37F0CDF927D8698C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "403E1EEAA190B8AA"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "134AABAAC766C002"
+				item: { components: { "relics:data": { abilities: { abilities: { ram: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.131d } } }, skating: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 26.69205d }, speed: { initialValue: 0.03053d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:ice_skates" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.6d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "7F706EE6200E4D82"
+			rewards: [
+				{
+					id: "5E08049A6559B603"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F1437DAA1E9FD2A"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "733B49D85447D6A1"
+				item: { components: { "relics:data": { abilities: { abilities: { skating: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 26.39344d }, speed: { initialValue: 0.00463d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:roller_skates" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.4000000000000004d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "12FCE7ACA4146366"
+			rewards: [
+				{
+					id: "67A3A22A622F7E8D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6013D928EE6DF368"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6BE92F46E91B6E0A"
+				item: { components: { "relics:data": { abilities: { abilities: { bounce: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { power: { initialValue: 0.40136d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:springy_boot" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: -2.4000000000000004d
+		}
+		{
+			dependencies: ["4D9D77841C4ADBEB"]
+			hide_dependency_lines: true
+			id: "2B1866081E31F3D1"
+			rewards: [
+				{
+					id: "4F04ECE44EE3EBB0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65E5A2DF663E5AE2"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "58162CD6D0150C01"
+				item: { components: { "relics:data": { abilities: { abilities: { bridge: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 0.51056d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:phantom_boot" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.4000000000000004d
+		}
+		{
+			dependencies: ["7FFA67B9FFF72313"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								ascension: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										duration: {
+											initialValue: 0.74783d
+										}
+										max_duration: {
+											initialValue: 13.20791d
+										}
+									}
+								}
+								faith: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										damage: {
+											initialValue: 0.3813d
+										}
+										health: {
+											initialValue: 0.21681d
+										}
+										radius: {
+											initialValue: 8.43594d
+										}
+									}
+								}
+								penitence: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										amount: {
+											initialValue: 0.49268d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:holy_locket"
+			}
+			id: "3C3F5603D798E3CF"
+			rewards: [{
+				id: "0FE877C5441A7735"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "62AEE113DFB99A53"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C3F5603D798E3CF"]
+			hide_dependency_lines: true
+			id: "0F225E4332BAB1D9"
+			rewards: [
+				{
+					id: "3A27A887D79284CA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "234B4D71EE45EECB"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6CAAB3DDC165C90C"
+				item: { components: { "relics:data": { abilities: { abilities: { compass: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, trade: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { rolls: { initialValue: 0.19415d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:bastion_ring" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3C3F5603D798E3CF"]
+			hide_dependency_lines: true
+			id: "0C960B0ABC1DED70"
+			rewards: [
+				{
+					id: "5FBCA8F1D8F26DF9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6032FC71063CC1A1"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1799BBBA8EA93173"
+				item: { components: { "relics:data": { abilities: { abilities: { hide: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { speed: { initialValue: 0.17321d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:leafy_ring" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3C3F5603D798E3CF"]
+			hide_dependency_lines: true
+			id: "09DC87DDD96B1826"
+			rewards: [
+				{
+					id: "031DE1BA1CE5FD17"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79262C1E52397FF2"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "306F5E526AF15BFB"
+				item: { components: { "relics:data": { abilities: { abilities: { explode: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 27.56319d }, damage: { initialValue: 0.42988d }, stun: { initialValue: 0.20378d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:reflection_necklace" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3C3F5603D798E3CF"]
+			hide_dependency_lines: true
+			id: "51408F2F7EE57DB9"
+			rewards: [
+				{
+					id: "269A03AFC25E0D6D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E87E40B58B387B2"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4C610FAB35C0DF8E"
+				item: { components: { "relics:data": { abilities: { abilities: { paralysis: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 1.17089d } } }, shock: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.988d } } }, unsinkable: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:jellyfish_necklace" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: -0.6d
+		}
+		{
+			dependencies: ["3C3F5603D798E3CF"]
+			hide_dependency_lines: true
+			id: "53952261B0E4784D"
+			rewards: [
+				{
+					id: "35C338EC0A70E355"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "684A55DC5E98FC80"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5D1A111A461A2DAD"
+				item: { components: { "relics:data": { abilities: { abilities: { ascension: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 0.75388d }, max_duration: { initialValue: 8.84275d } } }, faith: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.5906d }, health: { initialValue: 0.13283d }, radius: { initialValue: 5.05853d } } }, penitence: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.47054d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:holy_locket" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7FFA67B9FFF72313"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								teleport: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										cooldown: {
+											initialValue: 76.98115d
+										}
+										distance: {
+											initialValue: 954.91233d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:magic_mirror"
+			}
+			id: "6A58CEB266A8FB6C"
+			rewards: [{
+				id: "6DADE68E83A208C8"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2A153377D4CE5B5C"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "10C90643EF17E5BE"
+			rewards: [
+				{
+					id: "0EB939B996E14FA2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4AE30436DCC3F75E"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0918F25FDABE05FE"
+				item: { components: { "relics:data": { abilities: { abilities: { marinade: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 2.74914d } } }, meat_bat: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.35449d }, stun: { initialValue: 0.06597d } } }, regeneration: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 18.32677d }, feed: { initialValue: 1.98796d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:infinity_ham" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "4DF5F927D74C6555"
+			rewards: [
+				{
+					id: "41AE2E9FF3A6E115"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "025A4A9DFE71A94F"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "05C92D0B2A572496"
+				item: { components: { "relics:data": { abilities: { abilities: { neutrality: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, swap: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { distance: { initialValue: 29.32648d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:enders_hand" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "3E2DFF58A2A14389"
+			rewards: [
+				{
+					id: "71483A454B2AA4CA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "169276DD47145978"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "458D49F298112844"
+				item: { components: { "relics:data": { abilities: { abilities: { teleport: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 63.33351d }, distance: { initialValue: 723.15224d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magic_mirror" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "746D3172E7C3B76A"
+			rewards: [
+				{
+					id: "7289A676BD3D80C3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C44A69073B04CDA"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "32B72DB92D7A96B2"
+				item: { components: { "relics:data": { abilities: { abilities: { cloning: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.07765d } } }, mayhem: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { bounces: { initialValue: 2.40002d }, chance: { initialValue: 0.11904d }, damage: { initialValue: 0.17371d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:shadow_glaive" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "64773313F70D8C30"
+			rewards: [
+				{
+					id: "58DC96ABC5397985"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A5C32359F5AAEEF"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E17863CDAD1FCD7"
+				item: { components: { "relics:data": { abilities: { abilities: { bonfire: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { height: { initialValue: 3.0057d }, speed: { initialValue: 0.02242d }, step: { initialValue: 2.01572d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:blazing_flask" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "0005F0BEAB619BA8"
+			rewards: [
+				{
+					id: "040838DF152CE604"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E442E6493F8DA5E"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "503D0F2C0C2F58DD"
+				item: { components: { "relics:data": { abilities: { abilities: { boost: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 92.29081d }, speed: { initialValue: 1.33891d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:elytra_booster" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "36DD52722AAB7F34"
+			rewards: [
+				{
+					id: "2CAF03B288334E9A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19690EFD2906B601"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "00FFFCC6138D3783"
+				item: { components: { "relics:data": { abilities: { abilities: { backstab: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.40739d }, distance: { initialValue: 15.44901d } } }, vanish: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { light: { initialValue: 1.68736d }, speed: { initialValue: 0.3306d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:midnight_robe" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "614D1933CC136F02"
+			rewards: [
+				{
+					id: "3C08BB15FA5CF37C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2F422AFDE5D376F3"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7196C54E2A594C6E"
+				item: { components: { "relics:data": { abilities: { abilities: { spore_mist: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 3.82368d }, damage: { initialValue: 0.12442d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:spore_sack" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "1362DD63771F0AB6"
+			rewards: [
+				{
+					id: "1A2AEC0942D7F5D1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19987D7924810809"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2EF06186230E3B71"
+				item: { components: { "relics:data": { abilities: { abilities: { impact: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 4.14362d }, size: { initialValue: 3.47069d } } }, sustainability: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.7001d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:ice_breaker" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "5833C9184220717A"
+			rewards: [
+				{
+					id: "67C652C5A4FA892D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21BEBC81215954AC"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "070006C4AB603898"
+				item: { components: { "relics:data": { abilities: { abilities: { phlebotomy: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_speed: { initialValue: 0.00508d }, heal: { initialValue: 2.1E-4d }, movement_speed: { initialValue: 0.02052d } } }, rage: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { dealt_damage: { initialValue: 0.02587d }, duration: { initialValue: 3.21691d }, incoming_damage: { initialValue: 0.02601d } } }, spurt: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 16.47098d }, damage: { initialValue: 0.22355d }, distance: { initialValue: 4.03425d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:rage_glove" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "49E8481B8687B4A2"
+			rewards: [
+				{
+					id: "282D4A8904AD8BB7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13D2D17E46060CBC"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "64CD04DF3A49D9FE"
+				item: { components: { "relics:data": { abilities: { abilities: { blink: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 9.91611d }, distance: { initialValue: 24.5134d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:chorus_inhibitor" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "65509F3FC5AFC912"
+			rewards: [
+				{
+					id: "5AFC14856BD571A6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3681FE74FA50B49E"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0394ED4BCC14C997"
+				item: { components: { "relics:data": { abilities: { abilities: { mold: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.20675d }, freeze: { initialValue: 1.70409d }, size: { initialValue: 18.27595d }, stun: { initialValue: 0.04496d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:wool_mitten" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "664A299E6AC1D44A"
+			rewards: [
+				{
+					id: "46C419AEE2B41312"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27BCF048C255FF33"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "48B6F18616CCBB97"
+				item: { count: 1, id: "relics:solid_snowball" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: ["6A58CEB266A8FB6C"]
+			hide_dependency_lines: true
+			id: "66C8D6665808AABC"
+			rewards: [
+				{
+					id: "3D049404F8455D19"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31C7F2783A43A6C4"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "14E96517CBE13DB1"
+				item: { components: { "relics:data": { abilities: { abilities: { dissection: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { distance: { initialValue: 16.87988d }, time: { initialValue: 6.79015d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:space_dissector" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 3.5999999999999996d
+		}
+	]
+}

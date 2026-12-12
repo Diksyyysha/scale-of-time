@@ -1,0 +1,880 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "monsters"
+	group: "3A6C1D2E9B7F4A10"
+	icon: {
+		id: "cataclysm:ignitium_ingot"
+	}
+	id: "1CC6A4CDFD9BD09E"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cataclysm:monstrous_horn"
+			}
+			id: "4B45218DB6A8A29F"
+			rewards: [{
+				id: "1CF42AAFC88501AB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0FBDC64580185038"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B45218DB6A8A29F"]
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "1D9427425314E6F1"
+			rewards: [{
+				id: "1EC71FA136A7370F"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3408DFA7175E11CC"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D9427425314E6F1"]
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "37909FA2DD7DD100"
+			rewards: [
+				{
+					id: "691BA50021252706"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69EDBD66281D51FB"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "731EF1E1DDCF4F27"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D9427425314E6F1"]
+			icon: {
+				id: "mutantmonsters:creeper_shard"
+			}
+			id: "313F8819997D8702"
+			rewards: [
+				{
+					id: "6ADEB4672CCA2454"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					exclude_from_claim_all: true
+					id: "112692AEB1D19136"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				id: "4CDFBB3A62F6A017"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D9427425314E6F1"]
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_chestplate"
+			}
+			id: "51F516F8B62D3EAC"
+			rewards: [
+				{
+					id: "42D73572921D559E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63E8591339D5B132"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "41DA979571D79481"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D9427425314E6F1"]
+			icon: {
+				id: "mutantmonsters:endersoul_hand"
+			}
+			id: "4796917DB861FC55"
+			rewards: [
+				{
+					id: "6587E9DE206C73F9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58DF0712D350CD96"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				id: "78A22E5065D54CF3"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B45218DB6A8A29F"]
+			icon: {
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "51011BF70FA79E54"
+			rewards: [{
+				id: "0E00650311A1D5B3"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "2A1C337DE524AF3E"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51011BF70FA79E54"]
+			icon: {
+				id: "mowziesmobs:wrought_helmet"
+			}
+			id: "33D8DA4BBD8C0C42"
+			rewards: [
+				{
+					id: "418D5778332E0071"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C379FA6935205E1"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "062BE513681CCEB4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51011BF70FA79E54"]
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "796B4437C0ACBE49"
+			rewards: [
+				{
+					id: "46249A215E573743"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6365C5ECB8E8F76B"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "7C6E855824A5018A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51011BF70FA79E54"]
+			icon: {
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "737CC6658160AB34"
+			rewards: [
+				{
+					id: "5F9BE9FE9794E0D8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D97B205DA5FE2DB"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "2131172E407066DD"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51011BF70FA79E54"]
+			icon: {
+				id: "mowziesmobs:naga_fang"
+			}
+			id: "2A663C4DFADD5195"
+			rewards: [
+				{
+					id: "6C40F1ADCE16FA36"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "305562B823308BE0"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "mowziesmobs:naga"
+				id: "01CDD9158A707FB8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51011BF70FA79E54"]
+			icon: {
+				id: "mowziesmobs:earthrend_gauntlet"
+			}
+			id: "27C0DAED848610F9"
+			rewards: [
+				{
+					id: "5D43317B45400013"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E2E974894E0C7C3"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "mowziesmobs:sculptor"
+				id: "3D57F47237493CE0"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B45218DB6A8A29F"]
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "7E975EDD6477BC3A"
+			rewards: [{
+				id: "782C1E3FEC50A1EA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6188B08D7F7DB5E7"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "64F96329AE75B7AE"
+			rewards: [{
+				id: "58CE59117F93912A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3EF0E9E7E6E9AB47"
+				item: { count: 1, id: "cataclysm:monstrous_eye" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["64F96329AE75B7AE"]
+			icon: {
+				id: "cataclysm:monstrous_horn"
+			}
+			id: "23C3A8548D177CC7"
+			rewards: [
+				{
+					id: "7CAB37C3113384DF"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51FB1DE7B3BF7DCB"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "18E40496E28EA0D1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "2C48F0B0A2D6E743"
+			rewards: [{
+				id: "59E153E507DE0B1D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "700B8DF91C6B65C1"
+				item: { count: 1, id: "cataclysm:flame_eye" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2C48F0B0A2D6E743"]
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "3D18DA21F6ED3BBD"
+			rewards: [
+				{
+					id: "7C65AC24F2440935"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "408F0F690477BEC1"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "4C4A4DF6748160AA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "16D3F9083DA764B5"
+			rewards: [{
+				id: "0DD3F386DCBF6546"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7E56B743C5A286C7"
+				item: { count: 1, id: "cataclysm:void_eye" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["16D3F9083DA764B5"]
+			icon: {
+				id: "cataclysm:void_core"
+			}
+			id: "1D5726C7AE5B3BDD"
+			rewards: [
+				{
+					id: "284A6C8AD2901895"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00384A3CE5773281"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "2562B5CC2E04D8CC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "6E8A6C8A07BD4D10"
+			rewards: [{
+				id: "6BDDE98C8C8E85E3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1778106D763B78BC"
+				item: { count: 1, id: "cataclysm:mech_eye" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6E8A6C8A07BD4D10"]
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "7BEE5F4A49D8AA96"
+			rewards: [
+				{
+					id: "10483A12B2B98172"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57687ACD6A302DC8"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "2CE5897DCED3743E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "24F04AC333848A72"
+			rewards: [{
+				id: "3A95E3E536F580A0"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5289E6D9A17D4800"
+				item: { count: 1, id: "cataclysm:abyss_eye" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["24F04AC333848A72"]
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "7F8BC1874AE10328"
+			rewards: [
+				{
+					id: "319CF2DECDC6C070"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54543D8E1D755168"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "491BEC86AD218310"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "387C246B69D40906"
+			rewards: [{
+				id: "271428522F999322"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "736C0A809A296714"
+				item: { count: 1, id: "cataclysm:desert_eye" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["387C246B69D40906"]
+			icon: {
+				id: "cataclysm:ancient_metal_ingot"
+			}
+			id: "5FE7188574B6B8AC"
+			rewards: [
+				{
+					id: "03D9F99DDA5EE7E3"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A076E65C93F4B22"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "0E19CCA9CF63304A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "23892680E8B873EC"
+			rewards: [{
+				id: "6A2AC20BC3ED3786"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7ACC36B982271BD4"
+				item: { count: 1, id: "cataclysm:cursed_eye" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["23892680E8B873EC"]
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			id: "6A593CD922D141B4"
+			rewards: [
+				{
+					id: "53443141FBADF4D2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0674DD821AA46BA7"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "38BFCB9658DB57FF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E975EDD6477BC3A"]
+			hide_dependency_lines: true
+			id: "67ED2D34D5A78EC0"
+			rewards: [{
+				id: "3B3DE20BCBB44A65"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "662DD7C4876A9B36"
+				item: { count: 1, id: "cataclysm:storm_eye" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["67ED2D34D5A78EC0"]
+			icon: {
+				id: "cataclysm:essence_of_the_storm"
+			}
+			id: "2B163EF906F2CE97"
+			rewards: [
+				{
+					id: "18990BD75FABF368"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C79B9EB7E034320"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "69FC88C85A9C7CE8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"23C3A8548D177CC7"
+				"3D18DA21F6ED3BBD"
+				"1D5726C7AE5B3BDD"
+				"7BEE5F4A49D8AA96"
+				"7F8BC1874AE10328"
+				"5FE7188574B6B8AC"
+				"6A593CD922D141B4"
+				"2B163EF906F2CE97"
+				"33D8DA4BBD8C0C42"
+				"796B4437C0ACBE49"
+				"737CC6658160AB34"
+				"2A663C4DFADD5195"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:axis_of_balance"
+			}
+			id: "2D5D57C533915C35"
+			rewards: [{
+				id: "669DED36CBF84E6F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4C232D2A19D1AFEF"
+					item: { count: 1, id: "cataclysm:monstrous_horn" }
+					type: "item"
+				}
+				{
+					id: "14792EFFAF88EC95"
+					item: { count: 1, id: "cataclysm:ignitium_ingot" }
+					type: "item"
+				}
+				{
+					id: "7FA44AFC6F12F65C"
+					item: { count: 1, id: "cataclysm:void_core" }
+					type: "item"
+				}
+				{
+					id: "51C4A4C35E504903"
+					item: { count: 1, id: "cataclysm:witherite_ingot" }
+					type: "item"
+				}
+				{
+					id: "3433A9766FEB60EC"
+					item: { count: 1, id: "cataclysm:tidal_claws" }
+					type: "item"
+				}
+				{
+					id: "245C9B4B31DBE6A3"
+					item: { count: 1, id: "cataclysm:ancient_metal_ingot" }
+					type: "item"
+				}
+				{
+					id: "1601466355DF36CF"
+					item: { count: 1, id: "cataclysm:cursium_ingot" }
+					type: "item"
+				}
+				{
+					id: "31FDC673842483E3"
+					item: { count: 1, id: "cataclysm:essence_of_the_storm" }
+					type: "item"
+				}
+				{
+					id: "24A01B7A2D482C22"
+					item: { count: 1, id: "mowziesmobs:wrought_helmet" }
+					type: "item"
+				}
+				{
+					id: "26E73BA05DFDD765"
+					item: { count: 1, id: "mowziesmobs:ice_crystal" }
+					type: "item"
+				}
+				{
+					id: "3A3DFB8955DAE269"
+					item: { count: 1, id: "mowziesmobs:sol_visage" }
+					type: "item"
+				}
+				{
+					id: "2C382C15804D307C"
+					item: { count: 1, id: "mowziesmobs:naga_fang" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B45218DB6A8A29F"]
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			id: "3494AADC3EEC1947"
+			rewards: [
+				{
+					id: "31698C5A13555588"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0558C3EA43477E01"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "3DD029978E9E387A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B45218DB6A8A29F"]
+			id: "260ABE66B095E54E"
+			rewards: [
+				{
+					id: "3EC32924A39FF9E0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D39684C69F9CB9D"
+					table_id: 8278157768159951841L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "597B1D0E02AA5A15"
+				item: { count: 1, id: "lootr:lootr_chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+	]
+}
