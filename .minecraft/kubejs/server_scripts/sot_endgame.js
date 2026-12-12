@@ -232,10 +232,12 @@ ServerEvents.recipes(event => {
     processingTime: 600
   }).id('kubejs:endgame/weight_machine')
 
-  // Гиря Света: Комбинационный крафт, солнце + Flux
+  // Гиря Света: Комбинационный крафт. Маяк, лазеры, очищенный светокамень и люминесценция
   combination(event, 'weight_light', 'kubejs:weight_light', 'kubejs:hollow_weight', [
-    'sot_solar:solar_panel_4', 'sot_solar:solar_panel_4', 'sot_solar:solar_panel_4', 'sot_solar:solar_panel_4',
-    'fluxnetworks:gargantuan_flux_storage', 'fluxnetworks:flux_core', 'fluxnetworks:flux_core', 'mekanism:ultimate_induction_cell'
+    'minecraft:beacon', 'mekanism:laser_amplifier', 'mekanism:laser', 'mekanism:laser',
+    'mekanism:block_refined_glowstone', 'mekanism:block_refined_glowstone',
+    'extendedcrafting:luminessence_block', 'extendedcrafting:luminessence_block',
+    'sot_solar:solar_panel_4'
   ], 500000000)
 
   // ---------- Ось Равновесия: трофеи боссов, Абсолютный стол 9x9 ----------
