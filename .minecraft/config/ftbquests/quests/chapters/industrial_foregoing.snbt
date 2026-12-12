@@ -1169,5 +1169,104 @@
 			x: 11.5d
 			y: 10.5d
 		}
+		{
+			dependencies: ["41E8550FC36ABCA5"]
+			id: "21FD1C5DE6CD6E5B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D11F65C9DC3C623"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16DB09C99FEED77B"
+				item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_backpack" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21FD1C5DE6CD6E5B"]
+			id: "4485489C848348A7"
+			rewards: [{
+				id: "00D399F549414E00"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "348365378D3E98F1"
+					item: { components: { "industrialforegoing:configuration_action": "RELEASE", "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_launcher" }
+					type: "item"
+				}
+				{
+					id: "48F5AC656B5790F1"
+					item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_nuke" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3514E9C1A8C7400C"]
+			hide_dependency_lines: true
+			id: "3C5B0AD689AD6CD2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35707747EC7E0C5F"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4E5DD9BF56805D16"
+					item: { components: { "ftbquests:missing_item": "industrialforegoing:simple_black_hole_unit" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "2B5E75CAC43C7CB6"
+					item: { components: { "ftbquests:missing_item": "industrialforegoing:simple_black_hole_tank" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C5B0AD689AD6CD2"]
+			id: "737E1F029D349B45"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2BB1BF01D1965124"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A55588F25BBA835"
+				item: { components: { "ftbquests:missing_item": "industrialforegoing:black_hole_controller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["55820773BDD5319D"]
+			id: "76D019DFE9BF6242"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CE257DA5752BDF5"
+				table_id: 8278157768159951841L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A287A742C016586"
+				item: { components: { "ftbquests:missing_item": "industrialforegoing:range_addon" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
 	]
 }
