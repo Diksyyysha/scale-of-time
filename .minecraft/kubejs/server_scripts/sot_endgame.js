@@ -310,7 +310,8 @@ function checkAltar(block) {
   return { ok: false, missing: best }
 }
 
-function startRitual(server, block, name) {
+function startRitual(server, block, player) {
+  let name = player ? player.username : '@a'
   let key = block.x + ',' + block.y + ',' + block.z
   ritualBusy[key] = true
   let x = block.x + 0.5, y = block.y + 1, z = block.z + 0.5
@@ -342,10 +343,15 @@ function startRitual(server, block, name) {
     run(`title ${name} times 20 100 40`)
     run(`title ${name} subtitle {"text":"Весы Времени уравновешены. Путь домой открыт.","color":"aqua"}`)
     run(`title ${name} title {"text":"Равновесие","color":"gold","bold":true}`)
-    let p = server.getPlayer(name)
-    if (p) p.give(Item.of('kubejs:balanced_scales'))
-    else block.popItem(Item.of('kubejs:balanced_scales'))
     delete ritualBusy[key]
+    // Награда: в руки игроку, а если он вышел или что-то пошло не так, выпадает над Сердцем
+    try {
+      if (player && !player.isRemoved()) player.give(Item.of('kubejs:balanced_scales'))
+      else block.popItem(Item.of('kubejs:balanced_scales'))
+    } catch (e) {
+      console.error('Обряд: не удалось выдать награду: ' + e)
+      block.popItem(Item.of('kubejs:balanced_scales'))
+    }
   })
 }
 
@@ -371,7 +377,7 @@ BlockEvents.rightClicked('kubejs:altar_heart', event => {
   }
 
   event.item.shrink(1)
-  startRitual(event.server, block, player.username)
+  startRitual(event.server, block, player)
   event.cancel()
 })
 
